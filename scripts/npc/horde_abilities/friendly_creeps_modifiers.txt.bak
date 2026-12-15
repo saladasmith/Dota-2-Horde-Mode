@@ -1,0 +1,33 @@
+"Friends"
+{
+
+    //=================================================================================================================
+    // Friendly Creeps: Bonus Attributes
+    //=================================================================================================================
+    "creep_enhancer"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "20121"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"					"units/friendly_creeps/creep_enhancer"
+        "AbilityTextureName"			"creep_enhancer"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "20"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_damage" "10"
+            "bonus_attack_speed" "8"
+            "bonus_armor" "4"
+            "bonus_magic_res" "5"
+            "bonus_health" "150"
+            "damage_block" "10"
+        }
+    }
+}

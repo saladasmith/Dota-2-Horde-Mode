@@ -317,7 +317,7 @@ function Spawner:SpawnFriend(keys)
         local hChief = CreateUnitByName(unit, point, true, nil, nil, DOTA_TEAM_GOODGUYS)
         if hChief then
             pcall(function()
-                hChief:SetModelScale(hChief:GetModelScale() * 1.5, 0)
+                hChief:SetModelScale(hChief:GetModelScale() * 1.3, 0)
                 local nm = math.floor(hChief:GetMaxHealth() * 3)
                 hChief:SetBaseMaxHealth(nm); hChief:SetMaxHealth(nm); hChief:SetHealth(nm)
                 hChief:SetBaseDamageMin(math.floor(hChief:GetBaseDamageMin()*2))
