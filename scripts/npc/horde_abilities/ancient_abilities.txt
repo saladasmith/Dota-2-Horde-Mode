@@ -1,0 +1,100 @@
+"Ancients"
+{
+
+    //=================================================================================================================
+    // Ancient: Global Diificulty Modifier
+    //=================================================================================================================
+    "ancient_global_difficulty"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50043"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"				    "units/ancients/ancient_global_difficulty"
+        "AbilityTextureName"            "global_damage"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "3"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "damage_increase_pct" "7 14 21"
+            "damage_decrease_pct" "-7 -14 -21"
+            "aura_radius" "50000"
+            "bonus_armor_building" "4 8 12"
+            "bonus_resist_building" "4 8 12"
+            "bonus_armor_creep" "3 6 9"
+            "bonus_resist_creep" "5 10 15"
+            "bonus_attack_speed_creep" "7 14 21"
+            "bonus_damage_creep" "5 10 15"
+        }
+
+    }
+
+
+    //=================================================================================================================
+    // Ancient: Global Offense Buff
+    //=================================================================================================================
+    "ancient_global_offense"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50044"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"					"units/ancients/ancient_global_offense"
+        "AbilityTextureName"			"global_buff"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "10"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "aura_radius" "50000"
+            "bonus_attack_speed" "3 6 9 12 15 18 21 24 27 30"
+            "bonus_damage" "5 10 15 20 25 30 35 40 45 50"
+        }
+
+    }
+
+    //=================================================================================================================
+    // Ancient: Global Defense Buff
+    //=================================================================================================================
+    "ancient_global_defense"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50045"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"					"units/ancients/ancient_global_defense"
+        "AbilityTextureName"			"global_armor_buff"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "6"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "aura_radius" "50000"
+            "bonus_armor" "1 2 3 4 5 6"
+            "bonus_resist" "3 6 9 12 15 18"
+            "bonus_armor_tower" "3 6 9 12 15 18"
+            "bonus_resist_tower" "5 10 15 20 25 30"
+            "bonus_armor_creep" "3 6 9 12 15 18 21"
+            "bonus_resist_creep" "5 10 15 20 25 30"
+        }
+    }
+}

@@ -1,0 +1,526 @@
+"Creature_modifiers"
+{
+
+    //=================================================================================================================
+    // Creature: Bête Noire Modifier
+    //=================================================================================================================
+    "creature_bete_noire_datadriven"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50012"
+        "BaseClass"                     "ability_datadriven"
+        "AbilityTextureName"            "creature_bete_noire"
+        
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+        "AbilityType"                   "ABILITY_TYPE_BASIC"
+        "FightRecapLevel"               "2"
+        "MaxLevel"                      "1"
+
+        
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "aura_radius" "800"
+            "base_damage_reduction" "-35"
+            "spell_amp_reduction" "-30"
+        }
+
+        "OnOwnerDied"
+        {
+            "RunScript"
+            {
+                "ScriptFile"        "units/modifiers/AttachModifierEffect.lua"
+                "Function"          "RemoveBeteNoire"
+            }
+        }
+
+        "Modifiers"
+        {
+            "modifier_creature_bete_noire_datadriven_owner"
+            {
+                "IsHidden"              "1"
+                "Passive"               "1"
+                "Aura"                  "modifier_creature_bete_noire_datadriven"
+                "Aura_Radius"           "%aura_radius"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                "Aura_Flags"            "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                "Aura_ApplyToCaster"    "0"
+
+                "OnCreated"
+                {
+                    "RunScript"
+                    {
+                        "ScriptFile"        "units/modifiers/AttachModifierEffect.lua"
+                        "Function"          "AttachBeteNoire"
+                    }
+                }
+            }
+            "modifier_creature_bete_noire_datadriven"
+            {
+                "IsDebuff"          "1"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE"   "%base_damage_reduction"
+                    "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE"        "%spell_amp_reduction"
+                }
+            }
+        }
+    }
+
+	//=================================================================================================================
+	// Creature: Corruption Modifier
+	//=================================================================================================================
+	"creature_corruption_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50013"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"creature_corruption"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "armor_reduction" "-10"
+            "magic_resist_reduction" "-20"
+        }
+
+		"OnOwnerDied"
+		{
+			"RunScript"
+            {
+                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+                "Function"			"RemoveCorruption"
+            }
+		}
+
+		"Modifiers"
+        {
+            "modifier_creature_corruption_datadriven_owner"
+            {
+                "IsHidden"              "1"
+                "Passive"               "1"
+                "Aura"                  "modifier_creature_corruption_datadriven"
+                "Aura_Radius"           "%aura_radius"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                "Aura_Flags"            "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                "Aura_ApplyToCaster"    "0"
+
+                "OnCreated"
+				{
+					"RunScript"
+		            {
+		                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+		                "Function"			"AttachCorruption"
+		            }
+				}
+            }
+            "modifier_creature_corruption_datadriven"
+            {
+                "IsDebuff"          "1"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS"    "%magic_resist_reduction"
+                    "MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS"        "%armor_reduction"
+                }
+            }
+        }
+	}
+	
+
+	//=================================================================================================================
+	// Creature: Stupor Modifier
+	//=================================================================================================================
+	"creature_stupor_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50014"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"creature_stupor"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "mana_regen_penalty" "-2"
+            "spell_amp_penalty" "-20"
+        }
+
+		"OnOwnerDied"
+		{
+			"RunScript"
+            {
+                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+                "Function"			"RemoveStupor"
+            }
+		}
+
+		"Modifiers"
+        {
+            "modifier_creature_stupor_datadriven_owner"
+            {
+                "IsHidden"              "1"
+                "Passive"               "1"
+                "Aura"                  "modifier_creature_stupor_datadriven"
+                "Aura_Radius"           "%aura_radius"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                "Aura_Flags"            "DOTA_UNIT_TARGET_FLAG_NONE"
+                "Aura_ApplyToCaster"    "0"
+
+                "OnCreated"
+				{
+					"RunScript"
+		            {
+		                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+		                "Function"			"AttachStupor"
+		            }
+				}
+            }
+            "modifier_creature_stupor_datadriven"
+            {
+                "IsDebuff"          "1"
+
+                "Properties"
+                {
+                    "MODIFIER_PROPERTY_MANA_REGEN_TOTAL_PERCENTAGE"		"%mana_regen_penalty"
+                    "MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE"		"%spell_amp_penalty"
+                }
+            }
+        }
+	}
+
+
+	//=================================================================================================================
+	// Creature: Apathy Modifier
+	//=================================================================================================================
+	"creature_apathy_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50015"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"creature_apathy"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "base_attack_time" "2.1"
+            "movespeed_penalty_pct" "-20"
+            "turn_rate_penalty_pct" "-60"
+            "cast_time_penalty_pct" "-60"
+        }
+
+		"OnOwnerDied"
+		{
+			"RunScript"
+            {
+                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+                "Function"			"RemoveApathy"
+            }
+		}
+
+		"Modifiers"
+        {
+			"modifier_creature_apathy_datadriven_owner"
+            {
+                "IsHidden"              "1"
+                "Passive"               "1"
+                "Aura"                  "modifier_creature_apathy_datadriven"
+                "Aura_Radius"           "%aura_radius"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                "Aura_Flags"            "DOTA_UNIT_TARGET_FLAG_NONE"
+                "Aura_ApplyToCaster"    "0"
+
+                "OnCreated"
+				{
+					"RunScript"
+		            {
+		                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+		                "Function"			"AttachApathy"
+		            }
+				}
+            }
+            "modifier_creature_apathy_datadriven"
+            {
+                "IsDebuff"          "1"
+
+                "Properties"
+                {
+                	"MODIFIER_PROPERTY_BASE_ATTACK_TIME_CONSTANT"			"%base_attack_time"
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"			"%movespeed_penalty_pct"
+                    "MODIFIER_PROPERTY_TURN_RATE_PERCENTAGE"				"%turn_rate_penalty_pct"
+                    "MODIFIER_PROPERTY_CASTTIME_PERCENTAGE"					"%cast_time_penalty_pct"
+                }
+            }
+        }
+	}
+
+
+	//=================================================================================================================
+	// Creature: Frenzy Modifier
+	//=================================================================================================================
+	"creature_frenzy_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50016"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"creature_frenzy"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "bonus_attack_speed" "30"
+            "bonus_move_speed_pct" "25"
+            "bonus_lifesteal" "13"
+        }
+
+		"OnOwnerDied"
+		{
+			"RunScript"
+            {
+                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+                "Function"			"RemoveFrenzy"
+            }
+		}
+
+		"Modifiers"
+        {
+			"modifier_creature_frenzy_datadriven_owner"
+            {
+                "IsHidden"              "1"
+                "Passive"               "1"
+                "Aura"                  "modifier_creature_frenzy_datadriven"
+                "Aura_Radius"           "%aura_radius"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                "Aura_Flags"            "DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+                "Aura_ApplyToCaster"    "1"
+
+                "OnCreated"
+				{
+					"RunScript"
+		            {
+		                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+		                "Function"			"AttachFrenzy"
+		            }
+				}
+            }
+
+            "modifier_creature_frenzy_datadriven"
+            {
+            	"IsBuff"				"1"
+
+                "Properties"
+                {
+                	"MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT"			"%bonus_attack_speed"
+                    "MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"			"%bonus_move_speed_pct"
+                }
+
+                "OnAttackLanded"
+				{
+					"Lifesteal"
+					{
+						"Target"			"ATTACKER"
+						"LifestealPercent"	"%bonus_lifesteal"
+					}
+				}
+            }
+        }
+	}
+
+
+	//=================================================================================================================
+	// Creature: Blight Modifier
+	//=================================================================================================================
+	"creature_blight_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50017"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"undying_decay"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "health_drain" "2"
+            "heal_reduce_pct" "-30"
+            "tick_rate" "0.2"
+        }
+
+		"OnOwnerDied"
+		{
+			"RunScript"
+            {
+                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+                "Function"			"RemoveBlight"
+            }
+		}
+
+		"Modifiers"
+        {
+			"modifier_creature_blight_datadriven_owner"
+            {
+                "IsHidden"              "1"
+                "Passive"               "1"
+                "Aura"                  "modifier_creature_blight_datadriven"
+                "Aura_Radius"           "%aura_radius"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                "Aura_Flags"            "DOTA_UNIT_TARGET_FLAG_NONE"
+                "Aura_ApplyToCaster"    "0"
+
+                "OnCreated"
+				{
+					"RunScript"
+		            {
+		                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+		                "Function"			"AttachBlight"
+		            }
+				}
+            }
+
+            "modifier_creature_blight_datadriven"
+            {
+            	"IsDebuff"				"1"
+            	"ThinkInterval"  		"%tick_rate"
+            	"OnIntervalThink"
+            	{
+            		"RunScript"
+		            {
+		                "ScriptFile"		"units/modifiers/blight_datadriven.lua"
+		                "Function"			"DealDamage"
+		            }
+            	}
+                "Properties"
+                {
+                	"MODIFIER_PROPERTY_HP_REGEN_AMPLIFY_PERCENTAGE"			"%heal_reduce_pct"
+                }
+
+            }
+        }
+	}
+
+
+	//=================================================================================================================
+	// Creature: Darkness Modifier
+	//=================================================================================================================
+	"creature_darkness_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50018"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"night_stalker_darkness"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "vision_penalty_day" "-1400"
+            "vision_penalty_night" "-400"
+            "miss_chance" "20"
+        }
+
+		"OnOwnerDied"
+		{
+			"RunScript"
+            {
+                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+                "Function"			"RemoveDarkness"
+            }
+		}
+
+		"Modifiers"
+        {
+			"modifier_creature_darkness_datadriven_owner"
+            {
+                "IsHidden"              "1"
+                "Passive"               "1"
+                "Aura"                  "modifier_creature_darkness_datadriven"
+                "Aura_Radius"           "%aura_radius"
+                "Aura_Teams"            "DOTA_UNIT_TARGET_TEAM_ENEMY"
+                "Aura_Types"            "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+                "Aura_Flags"            "DOTA_UNIT_TARGET_FLAG_NONE"
+                "Aura_ApplyToCaster"    "0"
+
+                "OnCreated"
+				{
+					"RunScript"
+		            {
+		                "ScriptFile"		"units/modifiers/AttachModifierEffect.lua"
+		                "Function"			"AttachDarkness"
+		            }
+				}
+            }
+
+            "modifier_creature_darkness_datadriven"
+            {
+            	"IsDebuff"				"1"
+                "Properties"
+                {
+                	"MODIFIER_PROPERTY_BONUS_DAY_VISION"			"%vision_penalty_day"
+                	"MODIFIER_PROPERTY_BONUS_NIGHT_VISION"			"%vision_penalty_night"
+                	"MODIFIER_PROPERTY_MISS_PERCENTAGE"				"%miss_chance"
+                }
+
+            }
+        }
+	}
+}

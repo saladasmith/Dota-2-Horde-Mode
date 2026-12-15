@@ -1,0 +1,177 @@
+"HeroSpectre"
+{
+	//=================================================================================================================
+	// Spectre: Desolate
+	//=================================================================================================================
+	"spectre_desolate"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"				"0"
+		}
+	}
+
+	//=================================================================================================================
+	// Spectre: Spectral Dagger
+	//=================================================================================================================
+	"spectre_spectral_dagger"
+	{
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"							"13.0 12.0 11.0 10.0"
+				"special_bonus_unique_spectre"	"-4"
+			}
+		}
+	}
+
+	
+	//=================================================================================================================
+	// Spectre: Haunt
+	//=================================================================================================================
+	"spectre_horde_haunt"
+	{
+		"ID"							"50142"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_spectre/spectre_horde_haunt"
+		"AbilityTextureName"			"spectre_haunt"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Hero_Spectre.Haunt"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"50"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"125 150 175"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"											"70 60 50"
+				"special_bonus_scepter"							"-15"
+			}
+
+			"tooltip_outgoing"
+			{
+				"value"								"60 70 80"
+				"special_bonus_unique_spectre_4"	"+30"
+			}						
+			"tooltip_illusion_total_damage_incoming"	"150"
+			"attack_delay"						"0"
+			"minimum_towers"					"2"	
+			"duration"							"16 22 28"
+			"fear_duration"		
+			{
+				"value"			"0"
+				"special_bonus_scepter"		"=1.5"
+			}
+			"fear_aoe"
+			{
+				"value"			"0"
+				"special_bonus_scepter"		"=400"
+			}
+			"fear_movespeed_slow"
+			{
+				"value"			"0"
+				"special_bonus_scepter"		"50"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Spectre: Haunt Single
+	//=================================================================================================================
+	"spectre_horde_haunt_single"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50143"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"                    "heroes/hero_spectre/spectre_horde_haunt_single"
+		"AbilityTextureName"            "spectre_haunt_single"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"3"
+		"AbilitySound"					"Hero_Spectre.Haunt"
+
+		"LinkedAbility"					"spectre_reality"
+		
+
+		"AbilityDraftPreAbility"		"spectre_reality"
+		"AbilityDraftUltScepterAbility"	"spectre_haunt"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"150"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"							"16 22 28"
+			"tooltip_outgoing"
+			{
+				"value"								"60 70 80"
+				"special_bonus_unique_spectre_4"	"+30"
+			}						
+			"tooltip_illusion_total_damage_incoming"	"150"
+			"attack_delay"							"0"
+			"AbilityCooldown"
+			{
+				"value"							"45 35 25"
+				"special_bonus_unique_spectre_shadow_step_cd"	"-4"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_spectre_shadow_step_cd"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"special_bonus_base"
+	}
+
+	//=================================================================================================================
+	// Spectre: Shadow Step
+	//=================================================================================================================
+	"spectre_shadow_step"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityCooldown"				"22 18 14 10"
+	}
+}

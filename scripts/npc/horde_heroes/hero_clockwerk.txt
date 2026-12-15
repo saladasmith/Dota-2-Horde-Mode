@@ -1,0 +1,139 @@
+"HeroClockwerk"
+{
+	//=================================================================================================================
+	// Rattletrap: Battery Assault
+	//=================================================================================================================
+	"rattletrap_horde_battery_assault"
+	{
+		"ID"							"50072"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_clockwerk/rattletrap_horde_battery_assault"
+		"AbilityTextureName"			"rattletrap_battery_assault"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Rattletrap.Battery_Assault_Impact"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"18 16 14 12"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"			
+			{
+				"value"		"275 275 275 275"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"					"10.5 10.5 10.5 10.5"
+			"interval"
+			{	
+				"value"									"0.7 0.7 0.7 0.7"
+				"special_bonus_unique_clockwerk"		"-0.35"
+			}
+			"damage"
+			{	
+				"value"									"20 45 70 95"
+				"special_bonus_unique_clockwerk_3"		"+24"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+
+	//=================================================================================================================
+	// Rattletrap: Rocket Flare
+	//=================================================================================================================
+	"rattletrap_rocket_flare"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"
+			{
+				"value"								"100 190 280 370"
+				"special_bonus_unique_clockwerk_flare_damage"	"+75"
+				"CalculateSpellDamageTooltip" 		"1"
+			}
+			
+			"AbilityCooldown"				
+			{
+				"value"								"13 12 11 10"
+				"special_bonus_unique_clockwerk_7" 	"-2"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Rattletrap: Hookshot
+	//=================================================================================================================
+	"rattletrap_hookshot"
+	{
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"40 30 20"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"					"2 3 4"
+			"damage"
+			{
+				"value"							"400 650 900"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Rattletrap: Power Cogs
+	//=================================================================================================================
+	"rattletrap_power_cogs"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"					"7.0 8.0 9.0 10.0"
+			"mana_burn"		
+			{
+				"value"									"200 300 400 500"
+				"special_bonus_unique_clockwerk_8"		"+150"
+			}
+			"attacks_to_destroy"	
+			{
+				"value"									"2 3 4 5"
+				"special_bonus_unique_clockwerk_5"		"+2"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Rattletrap: Jetpack (Shard ability)
+	//=================================================================================================================
+	"rattletrap_jetpack"
+	{
+		"AbilityValues"
+		{
+			"bonus_speed"
+			{
+				"value" "35"
+			}
+			"turn_rate"
+			{
+				"value" "250"
+			}
+		}
+	}
+}

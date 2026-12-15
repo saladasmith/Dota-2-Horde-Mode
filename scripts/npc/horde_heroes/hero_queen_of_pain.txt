@@ -1,0 +1,138 @@
+"HeroQueenOfPain"
+{
+	//=================================================================================================================
+	// Queen of Pain: Shadow Strike 
+	//=================================================================================================================
+	"queenofpain_horde_shadow_strike"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50123"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_queen_of_pain/queenofpain_horde_shadow_strike"
+		"AbilityTextureName"			"queenofpain_shadow_strike"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"450 500 550 600"
+		"AbilityCastPoint"				"0.4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"13.0 10.0 7.0 4.0"
+	
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"125 135 145 155"
+
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"strike_damage"			
+			{
+				"value"									"50 75 100 125"
+				"special_bonus_scepter"					"+80"
+			}
+			"duration_damage"			"20 40 60 80"
+			"movement_slow"				"-20 -35 -50 -65"
+			"projectile_speed"			"900"
+			"attack_speed"	
+			{
+				"special_bonus_unique_queen_of_pain_1"	"+35"
+			}
+			"damage_interval"		
+			{
+				"value"									"1.6"
+				"special_bonus_unique_queen_of_pain_4"	"-0.7"
+			}
+			"generate_scream"
+			{
+				"value"									"0"
+				"special_bonus_scepter"					"+1"
+			}
+			"radius"
+			{
+				"value"								"250"
+				"special_bonus_scepter"				"+200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"					"8"
+			"scream_multiplier"
+			{
+				"value"									"0"
+				"special_bonus_scepter"					"+50"
+			}
+		}
+
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Queen of Pain: Scream of Pain
+	//=================================================================================================================
+	"queenofpain_scream_of_pain"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"									"7.0 6.0 5.0 4.0"
+			}
+			"damage"										
+			{
+				"value"											"120 200 280 360"
+				"special_bonus_unique_queen_of_pain_2" 			"+120"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Queen of Pain: Blink
+	//=================================================================================================================
+	"queenofpain_blink"
+	{	
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"shard_damage"			
+			{
+				"special_bonus_shard"		"175"
+			}								
+		}
+	}
+
+	//=================================================================================================================
+	// Queen of Pain: Sonic Wave
+	//=================================================================================================================
+	"queenofpain_sonic_wave"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"			
+			{
+				"value"											"450 700 950"
+				"special_bonus_unique_queen_of_pain_7"			"+250"
+			}
+			"AbilityCooldown"
+			{	
+				"value"											"40"
+				"special_bonus_unique_queen_of_pain_3"			"-12"
+			}
+		}
+	}
+}

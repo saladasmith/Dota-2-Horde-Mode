@@ -1,0 +1,346 @@
+"HeroMerlin"
+{
+	//=================================================================================================================
+	// Merlin: Light of Annihilation 
+	//=================================================================================================================
+	"merlin_light_of_annihilation"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50252"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_merlin/merlin_light_of_annihilation"
+		"AbilityTextureName"			"merlin_light_of_annihilation"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+	
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1150"
+		"AbilityCastPoint"				"0.45"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90 110 125 140"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"								"16 15 14 13"
+				"special_bonus_unique_merlin_3"		"-3"
+			}
+            "damage_per_sec"
+			{
+				"value"								"25 45 65 85"
+				"special_bonus_unique_merlin_5"		"+40"
+			}
+			"width"						"175"
+			"interval"					"0.5"
+            "blind_pct"					"35 45 55 65"
+            "blind_duration"            "5"
+			"duration"					"4"
+        }
+    }
+
+    //=================================================================================================================
+	// Merlin: Purgatory Orb
+	//=================================================================================================================
+	"merlin_purgatory_orb"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50253"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_merlin/merlin_purgatory_orb"
+		"AbilityTextureName"			"merlin_purgatory_orb"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+	
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.45"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75 90 105 120"
+
+		// Upgrades
+		//-------------------------------------------------------------------------------------------------------------
+		"HasShardUpgrade"               "1"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"					"20 19 18 17"
+				"special_bonus_shard"	"-3"
+			}
+            "damage_heal"				"22 34 46 58"
+			"int_as_bonus"
+			{
+				"value"							"35 45 55 65"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_MAGICAL"
+				"special_bonus_unique_merlin_1"	"+5"
+			}
+            "pulses"
+			{
+				"value"								"4"
+				"special_bonus_unique_merlin_2"		"+1"
+			}
+			"interval"					"1"
+			"radius"					"600"
+			"shard_root_duration"
+			{
+				"value"					"0.6"
+				"RequiresShard"			"1"
+			}
+        }
+    }
+
+	//=================================================================================================================
+	// Merlin: Absolute Cancel
+	//=================================================================================================================
+	"merlin_absolute_cancel"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50255"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_merlin/merlin_absolute_cancel"
+		"AbilityTextureName"			"merlin_absolute_cancel"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+	
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"850"
+		"AbilityCastPoint"				"0.25"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"20 19 18 17"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75 90 105 120"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"push_duration"				"0.25"
+			"damage"					"105 175 245 315"
+			"stun_duration"				"0.8 1.2 1.6 2.0"
+			"duration"					"4"
+			"push_radius"
+			{
+				"value"								"350"
+				"special_bonus_unique_merlin_4"		"+250"
+			}
+        }
+    }
+	
+	//=================================================================================================================
+	// Merlin: Infinity
+	//=================================================================================================================
+	"merlin_infinity"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50256"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_merlin/merlin_infinity"
+		"AbilityTextureName"			"merlin_infinity"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+		"MaxLevel"						"1"
+
+		// Upgrades
+		//-------------------------------------------------------------------------------------------------------------
+		"HasScepterUpgrade"				"1"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+            "chance"					"25"
+			"cooldown"					"50"
+			"scepter_chance"
+			{
+				"value"					"25"
+				"RequiresScepter"		"1"
+			}
+			"scepter_self_chance"
+			{
+				"value"					"15"
+				"RequiresScepter"		"1"
+			}
+			"scepter_duration"
+			{
+				"value"					"10"
+				"RequiresScepter"		"1"
+			}
+			"AbilityCooldown"
+			{
+				"value"					"0"
+				"special_bonus_scepter"	"+30"
+				"RequiresScepter"		"1"
+			}
+        }
+    }
+
+	//=================================================================================================================
+	// Merlin: Mystic Field
+	//=================================================================================================================
+	"merlin_mystic_field"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50257"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_merlin/merlin_mystic_field"
+		"AbilityTextureName"			"merlin_mystic_field"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1150"
+		"AbilityCastPoint"				"0.45"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"90"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"200 400 600"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+            "bonus_spell_amp_int"		"0.4 0.5 0.6"
+			"cooldown_reduction"		"15 25 35"
+			"spell_lifesteal"			"15 20 25"
+			"apply_passive"
+			{
+				"value"						"0"
+				"talent"					"+1"
+			}
+			"duration"
+			{
+				"value"								"10"
+				"special_bonus_unique_merlin_6"		"+6"
+			}
+			"radius"					"800"
+        }
+    }
+
+	//=================================================================================================================
+	// Ability: Merlin Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_merlin_1"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50264"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Merlin Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_merlin_2"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50265"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Merlin Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_merlin_3"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50266"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Merlin Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_merlin_4"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50267"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Merlin Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_merlin_5"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50268"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Merlin Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_merlin_6"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50269"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

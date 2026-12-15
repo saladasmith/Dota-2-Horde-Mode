@@ -1,0 +1,226 @@
+"HeroTinker"
+{
+	//=================================================================================================================
+	// Tinker: Laser
+	//=================================================================================================================
+	"tinker_horde_laser"
+	{
+		"ID"							"50146"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_tinker/tinker_horde_laser"
+		"AbilityTextureName"			"tinker_laser"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"450"
+		"AbilityCastPoint"				"0.4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"22 20 18 16"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"95 110 125 140"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"miss_rate"				"100 100 100 100"
+			"duration_creep"
+			{
+				"value"					"3 3.5 4 4.5"
+			}
+			"laser_damage"
+			{
+				"value"					"100 175 250 325"
+				"LinkedSpecialBonus"	"special_bonus_unique_tinker"
+			}
+			"bounce_range"			"400"
+			"bounces"
+			{
+				"value"						"5 6 7 8"
+				"special_bonus_scepter"		"+4"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Tinker: Heat Seeking Missile
+	//=================================================================================================================
+	"tinker_horde_heat_seeking_missile"
+	{
+		"ID"							"50147"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_tinker/tinker_horde_heat_seeking_missile"
+		"AbilityTextureName"			"tinker_heat_seeking_missile"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_FOW_VISIBLE | DOTA_UNIT_TARGET_FLAG_NOT_CREEP_HERO"
+		"FightRecapLevel"				"1"
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0 0 0 0"
+		"AbilityCastRange"				"2000"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"18"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"95 105 115 125"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{ 
+			"damage"			"120 200 280 360"
+			"radius"			
+			{
+				"value"	"10000"//"2500"
+				"affected_by_aoe_increase"	"1"
+			}
+			"targets"			
+			{
+				"value"					"5 6 7 8"
+				//"LinkedSpecialBonus"	"special_bonus_unique_tinker_6"
+				"special_bonus_scepter"	"+4"
+			}
+			"speed"					"700"
+			"radius_explosion"		"0"
+			"splash_pct"			"0"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus (Missile Count)
+	//=================================================================================================================
+	"special_bonus_unique_tinker_6"
+	{	
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value"
+            {
+                "value" "2"
+                "ad_linked_abilities" "tinker_heat_seeking_missile"
+            }
+        }
+	}
+
+	//=================================================================================================================
+	// Tinker: Defense Matrix ( shard ability )
+	//=================================================================================================================
+	"tinker_defense_matrix"
+	{		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage_absorb"
+			{
+				"value"							"150 300 450 600"
+				"special_bonus_unique_tinker_7"	"+200"
+			}
+			"status_resistance"		"20 30 40 50"
+		}
+	}
+
+	//=================================================================================================================
+	// Tinker: Keen Teleport (Keen Conveyance)
+	//=================================================================================================================
+	"tinker_keen_teleport"
+	{
+		"AbilityChannelTime"			"4 3 2"
+		
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "channel_time_tooltip"
+            {
+                "value" "4 3 2"
+                "LinkedSpecialBonus" "special_bonus_unique_tinker_5"
+                "LinkedSpecialBonusOperation" "SPECIAL_BONUS_SUBTRACT"
+            }
+        }
+	}
+
+
+	//=================================================================================================================
+	// Tinker: Rearm (Lua version)
+	//=================================================================================================================
+	"tinker_rearm_lua"
+	{
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50148"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_tinker/tinker_rearm_lua"
+		"AbilityTextureName"			"tinker_rearm"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"3"
+
+		// Ability General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+
+		// Ability Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0"
+		"AbilityChannelTime"			"3.25 2.25 1.25"
+
+		// Ability Resource
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"8 7 6"
+		"AbilityManaCost"				"140 195 250"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"magic_resistance"		"15 20 25"
+			"armor_duration"	"4"
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Tinker Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_tinker_missile"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50149"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "1"
+        }
+	}
+
+}

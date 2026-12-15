@@ -1,0 +1,106 @@
+"HeroEarthshaker"
+{
+	//=================================================================================================================
+	// Ability: Earthshaker Fissure
+	//=================================================================================================================
+	"earthshaker_fissure"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"						"18 16 14 12"
+				"special_bonus_shard"		"-2"
+			}
+			"fissure_damage"
+			{
+				"value"				"120 200 280 360"
+				"special_bonus_unique_earthshaker_4"		"+90"
+			}
+			"fissure_duration"			"5.0 5.5 6.0 6.5"
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Earthshaker Totem
+	//=================================================================================================================
+	"earthshaker_enchant_totem"
+	{
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.6 0.5 0.4 0.3"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"			"5.5 5.0 4.5 4.0"
+				"special_bonus_unique_earthshaker"			"-1.5"
+			}
+			"totem_damage_percentage"	
+			{
+				"value"		"150 250 350 450"
+				"CalculateSpellDamageTooltip"	"0"
+				"special_bonus_unique_earthshaker_totem_damage"	"+50"
+			}
+		}
+	}
+
+
+	//=================================================================================================================
+	// Ability: Earthshaker Aftershock
+	//=================================================================================================================
+	"earthshaker_aftershock"
+	{
+		"AbilityValues"
+		{
+			"aftershock_range"			
+			{
+				"value"						"300 400 500 600"
+				"affected_by_aoe_increase"	"1"
+			}
+			"aftershock_damage"			
+			{
+				"value"									"100 150 200 250"
+				"special_bonus_unique_earthshaker_6"	"+50"
+			}
+		}
+	}
+	//=================================================================================================================
+	// Ability: Earthshaker Echo Slam
+	//=================================================================================================================
+	"earthshaker_echo_slam"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"										"80 70 60"
+				"special_bonus_unique_earthshaker_echo_cd"	"-25%"
+			}
+			"echo_slam_damage_range"	
+			{	
+				"value"							"600 750 900"
+				"CalculateSpellDamageTooltip"	"0"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_NONE"
+				"affected_by_aoe_increase"	"1"
+			}
+			"echo_slam_echo_search_range" 
+			{
+				"value"							"600 750 900"
+				"affected_by_aoe_increase"		"1"
+			}
+			"echo_slam_echo_range"		
+			{
+				"value"			"600 750 900"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+}

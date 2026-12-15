@@ -1,0 +1,3839 @@
+#base "items/neutrals.txt"
+
+#base "horde_abilities/ancient_abilities.txt"
+#base "horde_abilities/barracks_abilities.txt"
+#base "horde_abilities/boss_abilities.txt"
+#base "horde_abilities/tower_abilities.txt"	
+#base "horde_abilities/creep_abilities.txt"
+#base "horde_abilities/creature_modifiers.txt"
+#base "horde_abilities/creature_modifiers_datadriven.txt"
+#base "horde_abilities/friendly_creeps_modifiers.txt"
+#base "horde_abilities/datadriven_abilities.txt"
+#base "horde_abilities/endless_abilities.txt"
+
+#base "horde_heroes/hero_accursed_demon.txt"
+#base "horde_heroes/hero_ceres.txt"
+#base "horde_heroes/hero_merlin.txt"
+#base "horde_heroes/hero_undead_bandit.txt"
+
+#base "horde_heroes/hero_abaddon.txt"
+#base "horde_heroes/hero_alchemist.txt"
+#base "horde_heroes/hero_ancient_apparition.txt"
+#base "horde_heroes/hero_antimage.txt"
+#base "horde_heroes/hero_arc_warden.txt"
+#base "horde_heroes/hero_axe.txt"
+#base "horde_heroes/hero_bane.txt"
+#base "horde_heroes/hero_batrider.txt"
+#base "horde_heroes/hero_beastmaster.txt"
+#base "horde_heroes/hero_bloodseeker.txt"
+#base "horde_heroes/hero_bounty_hunter.txt"
+#base "horde_heroes/hero_brewmaster.txt"
+#base "horde_heroes/hero_bristleback.txt"
+#base "horde_heroes/hero_broodmother.txt"
+#base "horde_heroes/hero_centaur.txt"
+#base "horde_heroes/hero_chaos_knight.txt"
+#base "horde_heroes/hero_chen.txt"
+#base "horde_heroes/hero_clinkz.txt"
+#base "horde_heroes/hero_clockwerk.txt"
+#base "horde_heroes/hero_crystal_maiden.txt"
+#base "horde_heroes/hero_dark_seer.txt"
+#base "horde_heroes/hero_dark_willow.txt"
+#base "horde_heroes/hero_dawnbreaker.txt"
+#base "horde_heroes/hero_dazzle.txt"
+#base "horde_heroes/hero_death_prophet.txt"
+#base "horde_heroes/hero_disruptor.txt"
+#base "horde_heroes/hero_doom.txt"
+#base "horde_heroes/hero_dragon_knight.txt"
+#base "horde_heroes/hero_drow_ranger.txt"
+#base "horde_heroes/hero_earth_spirit.txt"
+#base "horde_heroes/hero_earthshaker.txt"
+#base "horde_heroes/hero_elder_titan.txt"
+#base "horde_heroes/hero_ember_spirit.txt"
+#base "horde_heroes/hero_enchantress.txt"
+#base "horde_heroes/hero_enigma.txt"
+#base "horde_heroes/hero_faceless_void.txt"
+#base "horde_heroes/hero_grimstroke.txt"
+#base "horde_heroes/hero_gyrocopter.txt"
+#base "horde_heroes/hero_hoodwink.txt"
+#base "horde_heroes/hero_huskar.txt"
+#base "horde_heroes/hero_invoker.txt"
+#base "horde_heroes/hero_jakiro.txt"
+#base "horde_heroes/hero_juggernaut.txt"
+#base "horde_heroes/hero_kotl.txt"
+#base "horde_heroes/hero_kunkka.txt"
+#base "horde_heroes/hero_legion_commander.txt"
+#base "horde_heroes/hero_leshrac.txt"
+#base "horde_heroes/hero_lich.txt"
+#base "horde_heroes/hero_lifestealer.txt"
+#base "horde_heroes/hero_lina.txt"
+#base "horde_heroes/hero_lion.txt"
+#base "horde_heroes/hero_lone_druid.txt"
+#base "horde_heroes/hero_luna.txt"
+#base "horde_heroes/hero_lycan.txt"
+#base "horde_heroes/hero_magnus.txt"
+#base "horde_heroes/hero_marci.txt"
+#base "horde_heroes/hero_mars.txt"
+#base "horde_heroes/hero_medusa.txt"
+#base "horde_heroes/hero_meepo.txt"
+#base "horde_heroes/hero_mirana.txt"
+#base "horde_heroes/hero_monkey_king.txt"
+#base "horde_heroes/hero_morphling.txt"
+#base "horde_heroes/hero_naga_siren.txt"
+#base "horde_heroes/hero_natures_prophet.txt"
+#base "horde_heroes/hero_necrolyte.txt"
+#base "horde_heroes/hero_night_stalker.txt"
+#base "horde_heroes/hero_nyx_assassin.txt"
+#base "horde_heroes/hero_obsidian_destroyer.txt"
+#base "horde_heroes/hero_ogre_magi.txt"
+#base "horde_heroes/hero_omniknight.txt"
+#base "horde_heroes/hero_oracle.txt"
+#base "horde_heroes/hero_pangolier.txt"
+#base "horde_heroes/hero_phantom_assassin.txt"
+#base "horde_heroes/hero_phantom_lancer.txt"
+#base "horde_heroes/hero_phoenix.txt"
+#base "horde_heroes/hero_primal_beast.txt"
+#base "horde_heroes/hero_puck.txt"
+#base "horde_heroes/hero_pudge.txt"
+#base "horde_heroes/hero_pugna.txt"
+#base "horde_heroes/hero_queen_of_pain.txt"
+#base "horde_heroes/hero_razor.txt"
+#base "horde_heroes/hero_riki.txt"
+#base "horde_heroes/hero_ringmaster.txt"
+#base "horde_heroes/hero_rubick.txt"
+#base "horde_heroes/hero_sand_king.txt"
+#base "horde_heroes/hero_shadow_demon.txt"
+#base "horde_heroes/hero_shadow_fiend.txt"
+#base "horde_heroes/hero_shadow_shaman.txt"
+#base "horde_heroes/hero_silencer.txt"
+#base "horde_heroes/hero_skeleton_king.txt"
+#base "horde_heroes/hero_skywrath_mage.txt"
+#base "horde_heroes/hero_slardar.txt"
+#base "horde_heroes/hero_slark.txt"
+#base "horde_heroes/hero_snapfire.txt"
+#base "horde_heroes/hero_sniper.txt"
+#base "horde_heroes/hero_spectre.txt"
+#base "horde_heroes/hero_spirit_breaker.txt"
+#base "horde_heroes/hero_storm_spirit.txt"
+#base "horde_heroes/hero_sven.txt"
+#base "horde_heroes/hero_techies.txt"
+#base "horde_heroes/hero_templar_assassin.txt"
+#base "horde_heroes/hero_terrorblade.txt"
+#base "horde_heroes/hero_tidehunter.txt"
+#base "horde_heroes/hero_timbersaw.txt"
+#base "horde_heroes/hero_tinker.txt"
+#base "horde_heroes/hero_tiny.txt"
+#base "horde_heroes/hero_treant.txt"
+#base "horde_heroes/hero_troll_warlord.txt"
+#base "horde_heroes/hero_tusk.txt"
+#base "horde_heroes/hero_underlord.txt"
+#base "horde_heroes/hero_undying.txt"
+#base "horde_heroes/hero_ursa.txt"
+#base "horde_heroes/hero_vengefulspirit.txt"
+#base "horde_heroes/hero_venomancer.txt"
+#base "horde_heroes/hero_viper.txt"
+#base "horde_heroes/hero_visage.txt"
+#base "horde_heroes/hero_void_spirit.txt"
+#base "horde_heroes/hero_warlock.txt"
+#base "horde_heroes/hero_weaver.txt"
+#base "horde_heroes/hero_windranger.txt"
+#base "horde_heroes/hero_winter_wyvern.txt"
+#base "horde_heroes/hero_wisp.txt"
+#base "horde_heroes/hero_witch_doctor.txt"
+#base "horde_heroes/hero_zuus.txt"
+
+
+"DOTAAbilities"
+{
+
+	//=================================================================================================================
+	// Misc: Spray
+	//=================================================================================================================
+	"horde_spray"
+	{
+		"ID"							"50239"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_cosmetic/horde_spray"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityCastAnimation"			"ACT_INVALID"
+		"MaxLevel"						"1"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"30"
+		"AbilityDamage"					"0"
+		"AbilityManaCost"				"0"
+	}
+
+	//=================================================================================================================
+	// Misc: High Five
+	//=================================================================================================================
+	"horde_high_five"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50168"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_cosmetic/horde_high_five"
+		"AbilityTextureName"			"horde_high_five"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"AbilityCastAnimation"			"ACT_INVALID"
+		"MaxLevel"						"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.0"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"60"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "think_interval" "0.2"
+            "acknowledge_range" "900"
+            "request_duration" "10.0"
+            "high_five_speed" "700.0"
+            "acknowledged_cooldown" "1.0"
+        }
+	}
+
+
+	//=================================================================================================================
+	// Summoner: Creep Cleave
+	//=================================================================================================================
+	"summoner_cleave"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50169"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/summoner_cleave"
+		"AbilityTextureName"			"summoner_cleave_lv1"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"MaxLevel"						"2"
+				
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "cleave_starting_width" "150"
+            "cleave_ending_width" "360"
+            "cleave_distance" "700"
+            "cleave_damage" "25 50"
+        }
+	}
+
+	//=================================================================================================================
+	// Summoner: Creep Splash
+	//=================================================================================================================
+	"summoner_splash"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50170"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/summoner_splash"
+		"AbilityTextureName"			"summoner_splash_lv1"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"MaxLevel"						"2"
+				
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "splash_damage" "25 50"
+            "splash_radius" "240"
+        }
+	}
+
+	//=================================================================================================================
+	// Ancient Apparition: Ice Blast
+	//=================================================================================================================
+	"creature_ice_blast"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50171"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/creature_ice_blast"
+		"AbilityTextureName"			"ancient_apparition_ice_blast"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+		"AbilitySound"					"Hero_Ancient_Apparition.IceBlast.Target"
+
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.01"
+		"AbilityCastRange"				"0"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"15.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "damage" "800"
+            "duration" "6"
+        }
+	}
+
+	//=================================================================================================================
+	// Chen: Holy Persuasion Enhancer
+	//=================================================================================================================
+	"chen_summoner_check"
+	{
+		"ID"							"50175"
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/hero_chen/chen_summoner_check"
+		"AbilityTextureName"		"chen_holy_persuasion"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"MaxLevel"					"1"
+	}
+
+	//=================================================================================================================
+	// Hyperion: Timewalk
+	//=================================================================================================================
+	"hyperion_timewalk"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50178"
+		"BaseClass"						"faceless_void_time_walk"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+		"AbilitySound"					"Hero_FacelessVoid.TimeWalk"
+		"HasScepterUpgrade"				"1"
+		"HasShardUpgrade"               "1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0.3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"40"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.25"	// mostly about the blink
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"speed"					"3000"
+			"range"					
+			{
+				"value"					"675"
+				"special_bonus_shard"		"+150"
+			}
+			"AbilityCooldown"
+			{
+				"value"										"10"
+				"special_bonus_unique_faceless_void_5"		"-1"
+			}
+			"backtrack_duration"
+			{
+				"value"										"2.0"
+				"special_bonus_unique_faceless_void_7"		"+0.5"
+			}
+			"radius"
+			{
+				"value"								"0"
+				"special_bonus_scepter"				"+400"
+				"affected_by_aoe_increase"			"1"
+				"RequiresScepter"					"1"
+			}
+			"backtrack_time_walk_duration"
+			{
+				"value"						"0"
+				"special_bonus_facet_faceless_void_temporal_impunity"	"+1"				
+			}
+			"dodge_chance_pct"			"100"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Lifeform: Torrents
+	//=================================================================================================================
+	"lifeform_torrents"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50240"
+		"BaseClass"                     "ability_lua"
+		"ScriptFile"                    "bosses/lifeform/lifeform_torrents.lua"
+		"AbilityTextureName"            "kunkka_torrent"
+
+		"AbilityType"                   "ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"   
+		"SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+		"MaxLevel"			"4"
+		"FightRecapLevel"               "2"
+
+		"AbilityCastAnimation"          "ACT_DOTA_DIE"
+		"IsOnCastBar"                   "0"
+
+		// Time     
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"               "0"//"40"
+		"AbilityChannelTime"            "8.0"
+		"AbilityCastPoint"              "1.0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "effect_radius" "3000"
+            "torrent_delay" "1.5"
+            "torrent_radius" "225"
+            "torrent_damage" "1300"
+            "channel_duration" "8.0"
+            "interval" "0.0266"
+            "knockback_duration" "1.0"
+            "knockback_distance" "200"
+            "knockback_height" "500"
+        }
+	}
+
+	//=================================================================================================================
+	// Lifeform: Portal
+	//=================================================================================================================
+	"lifeform_portal"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50241"
+		"BaseClass"					"void_spirit_dissimilate"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"AbilityUnitTargetTeam"				"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"				"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"				"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		//"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_VoidSpirit.Dissimilate.Cast"
+
+		"IsOnCastBar"                   "0"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.2"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"0"//"25"
+
+		// Damage
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"2500"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "phase_duration" "3.3"
+            "destination_fx_radius" "275"
+            "portals_per_ring" "0"
+            "angle_per_ring_portal" "60"
+            "first_ring_distance_offset" "950"
+            "damage_radius" "500"
+        }
+		"AbilityCastAnimation"		"ACT_DOTA_DIE"
+	}
+
+
+
+	//=================================================================================================================
+	// Lifeform: Summon Sentinel
+	//=================================================================================================================
+	"lifeform_summon_sentinel"
+	{
+		"ID"							"50242"
+		"BaseClass"					"ability_lua"
+		"ScriptFile"					"bosses/lifeform/lifeform_summon_sentinel.lua"
+		"AbilityTextureName"				"lifeform_gammaray"
+		"AbilityCastAnimation"         			"ACT_DOTA_SPAWN"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"		
+		"MaxLevel"					"4"
+		"FightRecapLevel"				"2"
+
+		"AbilityCastPoint"             	 		"0.8"
+		"AbilityCooldown"				"0"//"35"
+		"AbilityManaCost"				"0"
+
+		"IsOnCastBar"                   "0"
+
+		"AbilityValues"
+        {
+            "spawn_interval" "0.9"
+            "sentinels" "4"
+        }
+	}
+
+	//=================================================================================================================
+	// Sentinel Sphere
+	//=================================================================================================================
+	"sentinel_sphere"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50243"
+		"BaseClass"						"faceless_void_chronosphere"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Hero_FacelessVoid.Chronosphere"
+
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1000"
+		"AbilityCastPoint"				"0.35 0.35 0.35"
+		"AbilityCastAnimation"				"ACT_DOTA_FLAIL"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"50"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"300"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportBonus"		"50"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"				
+			{
+				"value"		"150"
+				"special_bonus_unique_faceless_void_2" "+140"
+				"affected_by_aoe_increase"	"1"
+			}
+			"duration"				"3"
+			"vision_radius"			
+			{
+				"value"	"475"
+				"affected_by_aoe_increase"	"1"
+
+			}
+			"bonus_attack_speed"
+			{
+				"value"		"0"
+				"special_bonus_unique_faceless_void" "+80"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Balance Keeper: Shield
+	//=================================================================================================================
+	"balance_keeper_shield"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50245"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/balance_keeper_shield"
+		"AbilityTextureName"			"arc_warden_magnetic_field"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_ArcWarden.MagneticField.Cast"
+
+		"HasShardUpgrade"               "1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_3"
+		"AbilityCastGestureSlot"		"DEFAULT"
+		"AbilityCastPoint"				"0.3"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"20"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90"
+
+		// Cast Range
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"900"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"					
+			{
+				"value"		"300"
+				"affected_by_aoe_increase"	"1"	
+			}
+			"duration"					"4"
+			"attack_speed_bonus"		"100"
+			"evasion_chance"			"99"			
+		}
+	}
+
+	//=================================================================================================================
+	// Anansi: Bind
+	//=================================================================================================================
+	"anansi_bind"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50246"
+		"BaseClass"						"grimstroke_soul_chain"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+
+		"HasScepterUpgrade"					"1"
+		"AbilityDraftUltScepterAbility"		"grimstroke_dark_portrait"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastAnimation"				"ACT_DOTA_SPAWN"
+		"AbilityCastGestureSlot"			"DEFAULT"
+		"AbilityCooldown"					"15"
+		"AbilityCastRange"					"700"
+		"AbilityCastPoint"					"0.15"
+		"AbilityManaCost"					"50"
+
+		"AbilityModifierSupportValue"			"0.75"
+
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"chain_duration"		"8.0"
+			"chain_latch_radius"	
+			{
+				"value"						"650"
+				"affected_by_aoe_increase"	"1"		
+			}
+			"chain_break_distance"	"500"
+			"leash_limit_multiplier"	"1.3"
+			"leash_radius_buffer"		"50"
+			"creep_duration_pct"		"100.0"
+			"bonus_reflected_spell_damage"
+			{
+				"value"							"0"
+				"special_bonus_unique_grimstroke_soul_chain_reflect_damage"		"+20.0"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Anansi: Hunger
+	//=================================================================================================================
+	"anansi_hunger"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"broodmother_insatiable_hunger"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"2"
+		"HasShardUpgrade"               "1"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.2 0.2 0.2"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		"AbilityCooldown"				"18"
+		"AbilityManaCost"				"60"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_damage"			
+			{
+				"value"					"100"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"lifesteal_pct"			
+			{
+				"value"					"125"
+			}
+			"creep_lifesteal_reduction_pct"		"40"
+			"duration"				
+			{
+				"value"					"8"
+				"special_bonus_shard"	"+2"
+			}
+			"bat_bonus"				
+			{
+				"value"								"0"
+				"special_bonus_unique_broodmother_1" "+0.3"
+			}
+			"shard_damage_per_tick"
+			{
+				"value"								"0"
+				"special_bonus_shard"				"+4"
+			}
+			"shard_damage_tick_interval"
+			{
+				"value"				"1"
+				"RequiresShard"		"1"
+			}
+			"aura_radius"		
+			{
+				"value"				"0"
+				"special_bonus_facet_broodmother_feeding_frenzy"					"=800"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Zombie King: Rot
+	//=================================================================================================================
+	"zombie_king_rot"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"							"ability_lua"
+		"AbilityBehavior"					"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitTargetTeam"        	 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitDamageType"				"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"					"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"					"1"
+		"AbilityTextureName"				"zombie_king_rot"
+		"MaxLevel"							"1"
+		"ScriptFile"						"bosses/mini_boss/zombie_king/zombie_king_rot.lua"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_pudge.vsndevts"
+			"particle"					"particles/units/heroes/hero_pudge/pudge_rot.vpcf"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "rot_radius" "250"
+            "rot_tick" "0.2"
+            "rot_slow" "-30"
+            "rot_damage" "65"
+            "stack_damage" "2"
+        }
+	}
+
+
+
+	//=================================================================================================================
+	// Lifeform: Mind Control
+	//=================================================================================================================
+	"lifeform_mind_control"
+	{
+		"BaseClass"                     "ability_lua"
+		"ScriptFile"                    "bosses/lifeform/lifeform_mind_control"
+		"AbilityTextureName"            "lifeform_mind_control"
+
+		"AbilityCastAnimation"          "ACT_DOTA_ATTACK2"
+		"AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"         "DAMAGE_TYPE_NONE"
+		"SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+		"MaxLevel"			"4"
+		"FightRecapLevel"               "1"
+		"AbilitySound"                  "Hero_Winter_Wyvern.ColdEmbrace"
+		"IsOnCastBar"                   "0"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"              "1500"
+		"AbilityCastPoint"              "0.8"
+
+		// Time     
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"               "0"//"30"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"               "0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "projectile_speed" "1000"
+            "projectile_radius" "100"
+            "projectile_distance" "2500"
+            "projectile_expire_time" "3"
+            "movespeed_bonus" "90"
+            "attackspeed_bonus" "250"
+            "charm_duration" "5.5"
+            "model_scale_perc" "110"
+            "target_search_radius" "7000"
+        }
+	}
+
+
+	//=================================================================================================================
+	// Lifeform: Gamma Ray
+	//=================================================================================================================
+	"lifeform_gamma_ray"
+	{
+		"BaseClass"							"ability_lua"
+		"ScriptFile"						"bosses/lifeform/lifeform_gamma_ray.lua"
+		"AbilityTextureName"				"lifeform_gammaray"
+		"AbilityCastAnimation"         		"ACT_DOTA_SPAWN"
+		"AbilityBehavior"					"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitDamageType"				"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"					"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"				"SPELL_DISPELLABLE_NO"
+		"IsOnCastBar"                  	 	"0"
+
+		"MaxLevel"							"4"
+		"FightRecapLevel"					"1"
+
+		"AbilityCastRange"					"1250"
+		"AbilityCastPoint"             	 	"0.8"
+		"AbilityCooldown"					"0"//"45"
+		"AbilityManaCost"					"0"
+
+		"AbilityValues"
+        {
+            "ray_duration" "3"
+            "base_damage" "50"
+            "percent_damage" "20"
+            "rays" "11"
+            "seekSpeed" "290"
+            "seekRange" "2000"
+            "interval" "0.72"
+            "radius" "150"
+        }
+	}
+
+
+	//=================================================================================================================
+	// Corpselord: Decay
+	//=================================================================================================================
+	"corpselord_decay"
+	{
+		"BaseClass"					"ability_lua"
+		"ScriptFile"		           	 	"bosses/corpselord_decay.lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"				"DAMAGE_TYPE_MAGICAL"
+		"AbilityUnitTargetTeam"				"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"				"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"				"undying_decay"
+		"AbilityCastAnimation"				"ACT_DOTA_UNDYING_DECAY"
+		"AbilityCastGestureSlot"			"DEFAULT"
+		"AbilityCastRange"				"500"
+		"AbilityCastPoint"				"0.45"
+		"AbilityCooldown"				"4"
+		"AbilityManaCost"				"125"
+		"precache"
+		{
+			"particle"				"particles/econ/items/undying/undying_pale_augur/undying_pale_augur_decay_strength_xfer.vpcf"
+			"particle"				"particles/units/heroes/hero_undying/undying_decay.vpcf"
+			"soundfile"				"soundevents/game_sounds_heroes/game_sounds_undying.vsndevts"
+		}
+
+		"AbilityValues"
+        {
+            "damage" "200"
+            "duration" "45"
+            "radius" "325"
+            "strength_stolen" "4"
+            "tooltip_hp" "40"
+        }
+	}	
+
+	//=================================================================================================================
+	// Boss respawning script
+	//=================================================================================================================
+	"map_boss_revive"
+	{
+		"BaseClass"             			"ability_datadriven"
+		"AbilityTextureName"				"summon3"
+		"AbilityBehavior"					"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		
+		"OnOwnerDied"
+		{
+			"RunScript"
+			{
+				"ScriptFile"		"bosses/revive_boss"
+				"Function"			"revive_boss"
+			}
+		}
+	}	
+
+	"broodmother_spawn_spiderlings2"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"FightRecapLevel"				"1"
+		"AbilityTextureName"			"broodmother_spawn_spiderlings"
+
+		// Unit Targeting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1000"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCooldown"				"10.0"
+		"AbilityManaCost"				"120"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"			"soundevents/game_sounds_heroes/game_sounds_broodmother.vsndevts"
+			"particle"			"particles/units/heroes/hero_broodmother/broodmother_spiderlings_debuff.vpcf"
+			"particle"			"particles/units/heroes/hero_broodmother/broodmother_web_cast.vpcf"
+			"particle"			"particles/units/heroes/hero_broodmother/broodmother_spiderlings_spawn.vpcf"
+		}
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "buff_duration" "20.0"
+            "spiderling_duration" "120.0"
+            "damage" "220"
+            "count" "6"
+            "projectile_speed" "900"
+        }
+
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+
+		"OnSpellStart"
+		{
+			"FireSound"
+			{
+				"EffectName"	"Hero_Broodmother.SpawnSpiderlingsCast"
+				"Target"		"CASTER"
+			}	
+			"TrackingProjectile"
+			{
+				"Target" "TARGET"
+				"EffectName" "particles/units/heroes/hero_broodmother/broodmother_web_cast.vpcf"
+				"Dodgeable" "1"
+				"ProvidesVision" "0"
+				"MoveSpeed" "%projectile_speed"
+				"SourceAttachment" "DOTA_PROJECTILE_ATTACHMENT_ATTACK_1"
+			}
+		}
+
+		"OnProjectileHitUnit"
+		{	
+			"RunScript"
+			{
+				"ScriptFile"	"units/spawn_spiderlings.lua"
+				"Function"		"SpawnSpiderlings"
+			}
+		}
+
+		"Modifiers"
+		{
+			"modifier_spawn_spiderlings_datadriven"
+			{
+				"Duration"	"%buff_duration"
+				"IsDebuff"	"1"
+
+				"EffectName"	"particles/units/heroes/hero_broodmother/broodmother_spiderlings_debuff.vpcf"
+				"EffectAttachType"	"follow_origin"
+
+				"OnDeath"
+				{
+
+					"FireEffect"
+					{
+						"EffectName"        "particles/units/heroes/hero_broodmother/broodmother_spiderlings_spawn.vpcf"
+						"EffectAttachType"  "follow_origin"
+						"Target"
+						{
+							"Center"	"UNIT"
+							"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+						}
+					}
+
+					"SpawnUnit"
+					{
+						"UnitName"	"npc_dota_medium_spiders"
+						"UnitCount"	"%count"
+						"SpawnRadius"	"50"
+						"Target"
+						{
+							"Center"	"UNIT"
+							"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+						}
+						"GrantsGold"	"1"
+						"GrantsXP"		"1"
+					}
+				}
+			}
+		}
+	}
+	"broodmother_spawn_spiderlings_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"FightRecapLevel"				"1"
+		"AbilityTextureName"			"broodmother_spawn_spiderlings"
+
+		// Unit Targeting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700"
+		"AbilityCastPoint"				"0.2 0.2 0.2 0.2"
+		"AbilityCooldown"				"10"
+		"AbilityManaCost"				"120"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"			"soundevents/game_sounds_heroes/game_sounds_broodmother.vsndevts"
+			"particle"			"particles/units/heroes/hero_broodmother/broodmother_spiderlings_debuff.vpcf"
+			"particle"			"particles/units/heroes/hero_broodmother/broodmother_web_cast.vpcf"
+			"particle"			"particles/units/heroes/hero_broodmother/broodmother_spiderlings_spawn.vpcf"
+		}
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.0"	// Modifier has no support value
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "buff_duration" "3"
+            "spiderling_duration" "60"
+            "damage" "150 300 450 600"
+            "count" "4"
+            "projectile_speed" "1200"
+            "bonus_damage" "5 20 35 50"
+            "bonus_armor" "0 1 2 3"
+            "bonus_health" "0 100 200 300"
+        }
+
+		"OnSpellStart"
+		{
+			"FireSound"
+			{
+				"EffectName"	"Hero_Broodmother.SpawnSpiderlingsCast"
+				"Target"		"CASTER"
+			}
+
+			"TrackingProjectile"
+			{
+				"Target" "TARGET"
+				"EffectName" "particles/units/heroes/hero_broodmother/broodmother_web_cast.vpcf"
+				"Dodgeable" "1"
+				"ProvidesVision" "0"
+				"MoveSpeed" "%projectile_speed"
+				"SourceAttachment" "DOTA_PROJECTILE_ATTACHMENT_ATTACK_1"
+			}
+		}
+
+		"OnProjectileHitUnit"
+		{
+			"RunScript"
+			{
+				"ScriptFile"	"units/spawn_spiderlings.lua"
+				"Function"		"SpawnSpiderlings"
+			}
+		}
+
+		"Modifiers"
+		{
+			"modifier_spawn_spiderlings_datadriven"
+			{
+				"Duration"	"%buff_duration"
+				"IsDebuff"	"1"
+
+				"EffectName"	"particles/units/heroes/hero_broodmother/broodmother_spiderlings_debuff.vpcf"
+				"EffectAttachType"	"follow_origin"
+
+				"OnDeath"
+				{
+					"FireSound"
+					{
+						"EffectName"	"Hero_Broodmother.SpawnSpiderlings"
+						"Target"
+						{
+							"Center"	"UNIT"
+							"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+						}
+					}
+
+					"FireEffect"
+					{
+						"EffectName"        "particles/units/heroes/hero_broodmother/broodmother_spiderlings_spawn.vpcf"
+						"EffectAttachType"  "follow_origin"
+						"Target"
+						{
+							"Center"	"UNIT"
+							"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+						}
+					}
+
+					"SpawnUnit"
+					{
+						"UnitName"	"npc_dota_broodmother_spiderling"
+						"UnitCount"	"%count"
+						"SpawnRadius"	"50"
+						"Duration"	"%spiderling_duration"
+						"Target"
+						{
+							"Center"	"UNIT"
+							"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+						}
+
+						"OnSpawn"
+						{
+							"ApplyModifier"
+							{
+								"ModifierName"	"modifier_phased"
+								"Target"		"TARGET"
+								"Duration"		"0.03"
+							}
+
+							"ApplyModifier"
+							{
+								"ModifierName"	"modifier_broodmother_spawn_spiderlings_datadriven_buff"
+								"Target"		"TARGET"
+								"Duration"		"%spiderling_duration"
+							}
+						}
+
+						"GrantsGold"	"1"
+						"GrantsXP"		"1"
+					}
+				}
+			}
+
+			"modifier_broodmother_spawn_spiderlings_datadriven_buff"
+			{
+				"Passive"			"0"
+				"IsHidden"			"1"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_BASEATTACK_BONUSDAMAGE"			"%bonus_damage"
+					"MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS"			"%bonus_armor"
+					"MODIFIER_PROPERTY_HEALTH_BONUS"				"%bonus_health"
+				}
+			}
+		}
+	}
+	//=================================================================================================================
+	// Creature: Acid Spray
+	//=================================================================================================================
+	"creature_acid_spray"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass" 					"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"alchemist_acid_spray"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastRange"				"900"
+
+		"OnOwnerDied"
+		{
+			"CreateThinker"
+			{
+				"ModifierName"			"creature_acid_spray_thinker"
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+			}
+
+			"FireEffect"
+			{
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+				"EffectName"			"particles/econ/generic/generic_aoe_explosion_sphere_1/generic_aoe_explosion_sphere_1.vpcf"
+				"EffectAttachType"		"follow_origin"
+				"EffectRadius"			"%radius"
+				"EffectDurationScale"	"1"
+				"EffectLifeDurationScale" "1"
+				"EffectColorA"			"25 150 25"
+				"EffectColorB"			"25 150 25"
+			}
+
+			"Damage"
+			{
+				"Type"					"DAMAGE_TYPE_MAGICAL"
+				"Damage"				"%damage_explode"
+				"Target"
+				{
+					"Center"			"CASTER"
+					"Radius"			"%radius"
+					"Teams"				"DOTA_UNIT_TARGET_TEAM_NONE"
+					"Types"				"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				}
+			}
+
+			"Knockback"
+			{
+				"Target"
+				{
+					"Center"	"CASTER"
+					"Teams"		"DOTA_UNIT_TARGET_TEAM_NONE"
+					"Radius"	"%radius"
+				}
+				"Center"	"CASTER"
+				"Duration"	"0.75"
+				"Distance"	"%radius + 25"
+				"Height"	"175"
+			}
+
+			"FireSound"
+			{
+				"EffectName"		"Ability.AcidSpray"
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+			}
+		}
+
+		"Modifiers"
+		{
+			"creature_acid_spray_thinker"
+			{
+				"Aura"					"create_acid_spray_armor_reduction_aura"
+				"Aura_Radius"			"%radius"
+				"Aura_Teams"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+				"Aura_Types"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				"Aura_Flags"			"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+				"Duration"				"%duration"
+
+				"OnCreated"
+				{
+					"AttachEffect"
+					{
+						"EffectName"		"particles/units/heroes/hero_alchemist/alchemist_acid_spray.vpcf"
+						"EffectAttachType"	"follow_origin"
+						"Target"			"TARGET"
+						"ControlPoints"
+						{
+							"00" "0 0 0"
+							"01" "%radius 1 1"
+							"15" "28 225 28"
+							"16" "1 0 0"
+						}
+					}
+				}
+			}
+
+			"create_acid_spray_armor_reduction_aura"
+			{
+				"IsDebuff"		"1"
+				"IsPurgable"	"0"
+				"EffectName"	"particles/units/heroes/hero_alchemist/alchemist_acid_spray_debuff.vpcf"
+				"ThinkInterval"	"%tick_rate"
+				"OnIntervalThink"
+				{
+					"Damage"
+					{
+						"Type"		"DAMAGE_TYPE_MAGICAL"
+						"Damage"	"%damage"
+						"Target"	"TARGET"
+					}
+				}
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS" "%armor_reduction"
+				}
+			}
+
+			"acid_spray_fx"
+			{
+				"Passive"			"1"
+				"IsHidden"			"1"
+				"OnCreated"
+				{
+					"AttachEffect"
+					{
+						"Target"					"CASTER"
+						"EffectName"				"particles/econ/generic/generic_buff_1/generic_buff_1.vpcf"
+						"EffectAttachType"			"follow_overhead"
+						"EffectLifeDurationScale"	"1"
+						"EffectColorA"				"28 255 28"
+						"EffectAlphaScale"			"1"
+					}
+				}
+			}
+		}
+
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "radius" "250"
+            "duration" "16.0"
+            "damage" "118 128 138 158"
+            "armor_reduction" "-3 -4 -5 -6"
+            "tick_rate" "1.0"
+            "damage_explode" "450 650 850 1050"
+        }
+	}
+	//=================================================================================================================
+	// Creature: Health Regen Passive
+	//=================================================================================================================
+	"creature_aura_health_regen"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"witch_doctor_voodoo_restoration"
+
+		"OnSpellStart"
+		{
+			"ApplyModifier"
+			{
+				"ModifierName"			"aura_health_regen"
+				"Target"
+				{
+					"Center"			"CASTER"
+					"Radius"			"%health_radius"
+					"Teams"				"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+					"Types"				"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP | DOTA_UNIT_TARGET_OTHER"
+				}
+			}
+		}
+
+		// Modifiers
+		//-------------------------------------------------------------------------------------------------------------
+		"Modifiers"
+		{
+			"fx_heal_aura"
+			{
+				"Passive"				"1"
+				"IsHidden"				"1"
+				"OnCreated"
+				{
+					"AttachEffect"
+					{
+						"Target"			"CASTER"
+						"EffectName"		"particles/units/heroes/hero_witchdoctor/witchdoctor_voodoo_restoration.vpcf"
+						"EffectAttachType"	"follow_origin"
+
+						"ControlPoints"
+						{
+							"00"	"0 0 0"
+							"01"	"%health_radius 0 0"
+							"02"	"0 0 -200"
+						}
+					}
+				}
+			}
+
+			"aura_health_regen"
+			{
+				"IsHidden"				"0"
+				"Passive"				"1"
+
+				"Aura"					"health_regen"
+				"Aura_Radius"			"%health_radius"
+				"Aura_Teams"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+				"Aura_Types"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				"Aura_ApplyToCaster"	"0"
+			}
+
+			"health_regen"
+			{
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT"	"%health_regen_amount"
+					"MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS"	"%armor_buff"
+				}
+			}
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "health_radius" "650"
+            "health_regen_amount" "65.0"
+            "armor_buff" "15"
+        }
+	}
+	
+	//=================================================================================================================
+	// Forest Prophet: Force of Nature
+	//=================================================================================================================
+	"creature_force_of_nature"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName" 			"furion_force_of_nature"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_3"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"750"
+		"AbilityCastPoint"				"0.3"
+		"AbilityCooldown"				"2.0"
+		"AbilityManaCost"				"20"
+
+		"OnSpellStart"
+		{
+			"SpawnUnit"
+			{
+				"UnitName"			"npc_dota_creature_treant"
+				"UnitCount"			"%max_treants"
+				"SpawnRadius"		"100"
+				"Target"			"POINT"
+			}
+
+			"DestroyTrees"
+			{
+				"Radius"			"%area_of_effect"
+				"Target"			"POINT"
+			}
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "area_of_effect" "100"
+            "max_treants" "3"
+            "duration" "80"
+        }
+	}
+	//=================================================================================================================
+	// Creature: Splitter A
+	//=================================================================================================================
+	"creature_split_a"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass" 					"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"			"dark_seer_wall_of_replica"
+
+		"OnOwnerDied"
+		{
+			"FireEffect"
+			{
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+				"EffectName" "particles/units/heroes/hero_life_stealer/life_stealer_infest_cast_mid.vpcf"
+				"EffectAttachType" "follow_origin"
+				"EffectRadius" "100"
+				"EffectDurationScale" "1"
+				"EffectLifeDurationScale" "1"
+				"EffectColorA" "100 100 100"
+				"EffectColorB" "200 200 200"
+			}
+
+			"FireSound"
+			{
+				"EffectName"			"Ability.SplitA"
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+			}
+
+			"SpawnUnit"
+			{
+				"UnitName"		"npc_dota_splitter_medium"
+				"UnitCount"		"2"
+				"SpawnRadius"	"25"
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+				"GrantsGold"	"1"
+				"GrantsXP"		"1"
+				"OnSpawn"
+				{
+					"Knockback"
+					{
+						"Target"	"TARGET"
+						"Center"	"CASTER"
+						"Duration"	"0.7"
+						"Distance"	"200"
+						"Height"	"200"
+					}
+				}
+			}
+		}
+	}
+	//=================================================================================================================
+	// Creature: Splitter B
+	//=================================================================================================================
+	"creature_split_b"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass" 					"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"			"dark_seer_wall_of_replica"
+
+		"OnOwnerDied"
+		{
+			"FireEffect"
+			{
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+				"EffectName" "particles/units/heroes/hero_life_stealer/life_stealer_infest_cast_mid.vpcf"
+				"EffectAttachType" "follow_origin"
+				"EffectRadius" "100"
+				"EffectDurationScale" "1"
+				"EffectLifeDurationScale" "1"
+				"EffectColorA" "100 100 100"
+				"EffectColorB" "200 200 200"
+			}
+
+			"FireSound"
+			{
+				"EffectName"			"Ability.SplitA"
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+			}
+
+			"SpawnUnit"
+			{
+				"UnitName"		"npc_dota_splitter_baby"
+				"UnitCount"		"2"
+				"SpawnRadius"	"25"
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD"
+				}			
+				"GrantsGold"	"1"
+				"GrantsXP"		"1"
+				"OnSpawn"
+				{
+					"Knockback"
+					{
+						"Target"	"TARGET"
+						"Center"	"CASTER"
+						"Duration"	"0.7"
+						"Distance"	"200"
+						"Height"	"200"
+					}
+				}
+			}
+		}
+	}
+	//=================================================================================================================
+	// Ability: Summon Undead
+	//=================================================================================================================
+	"creature_summon_undead"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityTextureName" 			"undying_soul_rip"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"2"
+		"AbilityCastAnimation"			"ACT_DOTA_VICTORY"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"23.0 23.0 23.0 23.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 100 100 100"
+
+		"OnSpellStart"
+		{
+			"ApplyModifier"
+			{
+				"Target"				"CASTER"
+				"ModifierName"			"Effect"
+				"Duration"				"2.0"
+			}
+
+			"FireSound"
+			{
+				"EffectName"			"Ability.SummonUndead"
+				"Target"				"CASTER"
+			}
+
+			"SpawnUnit"
+			{
+				"UnitName"			"npc_dota_creature_berserk_zombie"
+				"UnitCount"			"%number_of_zombies"
+				"UnitLimit"			"16"
+				"SpawnRadius"		"300"
+				"Target"			"CASTER"
+				"GrantsGold"		"1"	
+				"OnSpawn"
+				{
+					"AttachEffect"
+					{
+						"EffectName"		"particles/econ/generic/generic_aoe_explosion_sphere_1/generic_aoe_explosion_sphere_1.vpcf"
+						"EffectAttachType"	"follow_origin"
+						"Target"			"TARGET"
+
+						"ControlPoints"
+						{
+							"00"		"0 0 0"
+							"01"		"50 100 0"
+							"02"		"4 10 .5"
+							"03"		"20 200 0"
+							"04"		"0 0 0"
+							"05"		"0 0 0"
+						}
+					}
+
+					"FireSound"
+					{
+						"EffectName"		"Ability.SummonUndeadSuccess"
+						"Target"			"CASTER"
+					}
+				}
+			}
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "number_of_zombies" "4"
+        }
+	}
+	//=================================================================================================================
+	// Ability: Summon Undead
+	//=================================================================================================================
+	"creature_summon_undead2"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityTextureName" 			"undying_soul_rip"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"2.0"
+		"AbilityCastAnimation"			"ACT_DOTA_VICTORY"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"17.0 17.0 17.0 17.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50 50 50 50"
+
+		"OnSpellStart"
+		{
+			"ApplyModifier"
+			{
+				"Target"				"CASTER"
+				"ModifierName"			"Effect"
+				"Duration"				"2.0"
+			}
+
+			"FireSound"
+			{
+				"EffectName"			"Ability.SummonUndead"
+				"Target"				"CASTER"
+			}
+
+			"SpawnUnit"
+			{
+				"UnitName"			"npc_dota_creature_spooki"
+				"UnitCount"			"%number_of_zombies"
+				"UnitLimit"			"16"
+				"SpawnRadius"		"175"
+				"Target"			"CASTER"
+				"GrantsGold"		"1"
+				"OnSpawn"
+				{
+					"AttachEffect"
+					{
+						"EffectName"		"particles/econ/generic/generic_aoe_explosion_sphere_1/generic_aoe_explosion_sphere_1.vpcf"
+						"EffectAttachType"	"follow_origin"
+						"Target"			"TARGET"
+
+						"ControlPoints"
+						{
+							"00"		"0 0 0"
+							"01"		"50 100 0"
+							"02"		"4 10 .5"
+							"03"		"20 200 0"
+							"04"		"0 0 0"
+							"05"		"0 0 0"
+						}
+					}
+
+					"FireSound"
+					{
+						"EffectName"		"Ability.SummonUndeadSuccess"
+						"Target"			"CASTER"
+					}
+				}
+			}
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "number_of_zombies" "5"
+        }
+	}
+	//=================================================================================================================
+	// Ability: Summon Undead
+	//=================================================================================================================
+	"creature_summon_undead3"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+		"AbilityTextureName" 			"summon3"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0"
+		"AbilityChannelTime"			"2"
+		"AbilityCastAnimation"			"ACT_DOTA_VICTORY"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"40"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"150"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "radius" "10000 10000 10000 10000"
+            "number_of_zombies" "2 3 4 5"
+            "duration" "40"
+            "bonus_damage" "10 20 30 40"
+            "think_interval" "3"
+            "bonus_armor" "0 3 6 9"
+        }
+
+		"precache"
+		{
+			"particle" 	"particles/econ/generic/generic_aoe_explosion_sphere_1/generic_aoe_explosion_sphere_1.vpcf"
+		}
+
+		"OnSpellStart"
+		{
+			"FireSound"
+			{
+				"EffectName"			"Ability.SummonUndead"
+				"Target"				"CASTER"
+			}
+		}
+
+		"OnChannelSucceeded"
+		{
+			"SpawnUnit"
+			{
+				"UnitName"			"npc_dota_creature_zombie2"
+				"UnitCount"			"%number_of_zombies"
+				"UnitLimit"			"5"
+				"SpawnRadius"		"300"
+				"Duration"	"%duration"
+				"Target"			"CASTER"
+				"GrantsGold"		"1"
+				"OnSpawn"
+				{
+					"AttachEffect"
+					{
+						"EffectName"		"particles/econ/generic/generic_aoe_explosion_sphere_1/generic_aoe_explosion_sphere_1.vpcf"
+						"EffectAttachType"	"follow_origin"
+						"Target"			"TARGET"
+
+						"ControlPoints"
+						{
+							"00"		"0 0 0"
+							"01"		"50 100 0"
+							"02"		"4 10 .5"
+							"03"		"20 200 0"
+							"04"		"10 0 0"
+							"05"		"80 0 0"
+						}
+					}
+					"ApplyModifier"
+					{
+						"ModifierName"	"modifier_phased"
+						"Target"		"TARGET"
+						"Duration"		"2"
+					}
+
+					"FireSound"
+					{
+						"EffectName"		"Ability.SummonUndeadSuccess"
+						"Target"			"CASTER"
+					}
+				}
+			}
+		}
+
+		// Modifiers
+		//-------------------------------------------------------------------------------------------------------------
+		"Modifiers"
+		{
+			"modifier_creature_summon_undead3_aura"
+			{
+				"Passive" 	"1"
+
+				"OnCreated"
+				{
+					"ActOnTargets"
+					{
+						"Target"
+						{
+							"Center"  	"CASTER"
+							"Radius" 	"%radius"
+							"Teams" 	"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+							"Types" 	"DOTA_UNIT_TARGET_BASIC"
+						}
+
+						"Action"
+						{
+							"RunScript"
+							{
+								"ScriptFile"	"heroes/hero_lycan/feral_impulse.lua"
+								"Function"		"FeralImpulse"
+								"modifier"		"modifier_feral_impulse_unit_datadriven"
+							}
+						}
+					}
+				}
+
+				"ThinkInterval"  "%think_interval"
+				"OnIntervalThink"
+				{
+					"ActOnTargets"
+					{
+						"Target"
+						{
+							"Center"  	"CASTER"
+							"Radius" 	"%radius"
+							"Teams" 	"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+							"Types" 	"DOTA_UNIT_TARGET_BASIC"
+						}
+
+						"Action"
+						{
+							"RunScript"
+							{
+								"ScriptFile"	"heroes/hero_lycan/feral_impulse.lua"
+								"Function"		"FeralImpulse"
+								"modifier"		"modifier_creature_summon_undead3_aura_buff"
+							}
+						}
+					}
+				}
+			}
+
+			"modifier_creature_summon_undead3_aura_buff"
+			{
+				"IsBuff"		"1"
+				"IsPurgable"	"0"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_BASEATTACK_BONUSDAMAGE"	"%bonus_damage"
+					"MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS"	"%bonus_armor"
+				}
+			}
+		}
+	}
+	//=================================================================================================================
+	// Zombie: Berserk
+	//=================================================================================================================
+	"creature_zombie_berserk"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityName"					"zombie_berserk"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"BaseClass" 					"ability_datadriven"
+		"AbilityTextureName"            "life_stealer_rage"
+		"MaxLevel"						"1"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"17"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		"OnSpellStart"
+		{
+			"ApplyModifier"
+			{
+				"Target" "CASTER"
+				"ModifierName" "zombie_berserk"
+			}
+			"ApplyModifier"
+			{
+				"ModifierName"	"modifier_phased"
+				"Target"		"TARGET"
+				"Duration"		"5.0"
+			}
+		}
+
+		"Modifiers"
+		{
+			"zombie_berserk"
+			{
+				"Duration" "%berserk_duration"
+				"EffectName" "particles/items2_fx/mask_of_madness.vpcf"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT" "%berserk_bonus_attack_speed"
+					"MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE" "%berserk_bonus_movement_speed"
+				}
+			}
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "berserk_bonus_attack_speed" "200"
+            "berserk_bonus_movement_speed" "100"
+            "berserk_duration" "5.0"
+        }
+	}
+	
+	"furion_force_of_nature_hoard"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityTextureName"			"furion_force_of_nature"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"750"
+		"AbilityCastPoint"				"0.5 0.5 0.5 0.5"
+		"AbilityCooldown"				"25 25 25 25"
+		"AbilityManaCost"				"100 100 100 100"
+		"AOERadius"						"%area_of_effect"
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "area_of_effect" "150 225 300 375"
+            "max_treants" "1 2 3 4"
+            "duration" "60 60 60 60"
+            "check_trees_precast" "0"
+        }
+
+		"precache"
+		{
+			"particle" 	"particles/units/heroes/hero_furion/furion_force_of_nature_cast.vpcf"
+			"particle" 	"particles/units/heroes/hero_furion/furion_wrath_of_nature.vpcf"
+			"soundfile" "soundevents/game_sounds_heroes/game_sounds_furion.vsndevts"
+			"model"		"models/heroes/furion/treant.vmdl"
+		}
+
+		"OnAbilityPhaseStart"
+		{
+			"RunScript"
+			{
+				"ScriptFile"	"units/force_of_nature"
+				"Function"		"CheckTrees"
+				"Target"		"POINT"
+			}
+		}
+
+		"OnSpellStart"
+		{
+			"RunScript"
+			{
+				"ScriptFile"	"units/force_of_nature"
+				"Function"		"ForceOfNature"
+				"Target"		"POINT"
+				"UnitName"		"npc_dota_creature_treant"
+			}
+
+			"DestroyTrees"
+			{
+				"Target" 		"POINT"
+				"Radius"		"%area_of_effect"
+			}
+
+			"FireSound"
+			{
+				"EffectName"	"Hero_Furion.ForceOfNature"
+				"Target" 		"CASTER"
+			}
+		}
+	}
+	//=================================================================================================================
+	// Generic: Spawn Upgrade Orb
+	//=================================================================================================================
+	"spawn_upgrade_orb"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"item_upgrade_orb"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "orb_count" "2"
+            "additional_chance" "50"
+        }
+
+		"OnOwnerDied"
+		{
+			"RunScript"
+			{
+				"ScriptFile"		"bosses/revive_boss"
+				"Function"			"DropRewards"
+				"item_name"			"item_upgrade_orb"
+				"count"				"%orb_count"
+				"additional_chance"	"%additional_chance"
+				"drop_sound"		"DOTA_Item.DustOfAppearance.Activate"
+			}
+		}
+	}
+
+
+
+	//=================================================================================================================
+	// Generic: Spawn Arcane Matter
+	//=================================================================================================================
+	"spawn_arcane_matter"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"item_arcane_matter"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "matter_count" "2"
+            "additional_chance" "50"
+        }
+
+		"OnOwnerDied"
+		{
+			"RunScript"
+			{
+				"ScriptFile"		"bosses/revive_boss"
+				"Function"			"DropRewards"
+				"item_name"			"item_arcane_matter"
+				"count"				"%matter_count"
+				"additional_chance"	"%additional_chance"
+				"drop_sound"		"arcane_orb_drop"
+			}			
+		}
+	}
+
+
+
+	//=================================================================================================================
+	// Generic: Gold Coin Fountain
+	//=================================================================================================================
+	"generic_gold_coin_fountain"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"item_hand_of_midas"
+
+		"OnOwnerDied"
+		{
+			"CreateItem"
+			{
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE | DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD"
+				}
+				"ItemName"			"item_gold_coin_datadriven"
+				"ItemCount"			"%bag_count"
+				"SpawnRadius"		"10"
+				"ItemChargeCount"	"%gold_value"
+				//"AutoUse"			"1"
+				"LaunchHeight"		"200"
+				"LaunchDistance"	"10"
+				"LaunchDuration"	"0.5"
+			}
+			"RunScript"
+			{
+				"ScriptFile"	"itemfunctions.lua"
+				"Function"		"AddBags"
+				"max_distance" 	"350"
+				"max_duration" 	"0.6"
+			}
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "gold_value" "400"
+            "bag_count" "1"
+        }
+	}
+	//=================================================================================================================
+	// Generic: Gold Bag Fountain
+	//=================================================================================================================
+	"generic_gold_bag_fountain"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"item_hand_of_midas"
+
+		"OnOwnerDied"
+		{
+			"CreateItem"
+			{
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE | DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD"
+				}
+				"ItemName"			"item_gold_bag_datadriven"
+				"ItemCount"			"%bag_count"
+				"SpawnRadius"		"10"
+				"ItemChargeCount"	"%gold_value"
+				//"AutoUse"			"1"
+				"LaunchHeight"		"200"
+				"LaunchDistance"	"10"
+				"LaunchDuration"	"0.5"
+			}
+			"RunScript"
+			{
+				"ScriptFile"	"itemfunctions.lua"
+				"Function"		"AddBags"
+				"max_distance" 	"350"
+				"max_duration" 	"0.6"
+			}
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "gold_value" "1000"
+            "bag_count" "1"
+        }
+	}
+	//=================================================================================================================
+	// Generic: Gold Chest Fountain
+	//=================================================================================================================
+	"generic_gold_chest_fountain"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"item_hand_of_midas"
+
+		"OnOwnerDied"
+		{
+			"CreateItem"
+			{
+				"Target"
+				{
+					"Center" 	"CASTER"
+					"Flags"		"DOTA_UNIT_TARGET_FLAG_DEAD | DOTA_UNIT_TARGET_FLAG_INVULNERABLE | DOTA_UNIT_TARGET_FLAG_OUT_OF_WORLD"
+				}
+				"ItemName"			"item_gold_chest_datadriven"
+				"ItemCount"			"%bag_count"
+				"SpawnRadius"		"10"
+				"ItemChargeCount"	"%gold_value"
+				//"AutoUse"			"1"
+				"LaunchHeight"		"200"
+				"LaunchDistance"	"10"
+				"LaunchDuration"	"0.5"
+			}
+			"RunScript"
+			{
+				"ScriptFile"	"itemfunctions.lua"
+				"Function"		"AddBags"
+				"max_distance" 	"350"
+				"max_duration" 	"0.6"
+			}
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "gold_value" "2500"
+            "bag_count" "1"
+        }
+	}
+	//=================================================================================================================
+	// Blue Dragonspawn Overseer: Devotion Aura
+	//=================================================================================================================
+	"golem_armour_aura"
+	{
+		"BaseClass"						"blue_dragonspawn_overseer_devotion_aura"
+		"AbilityValues"
+		{
+			"bonus_armor"
+			{
+				"value" "3"
+			}
+			"radius"
+			{
+				"value" "1000"
+			}
+		}
+	}
+	//=================================================================================================================
+	// Omni Knight: Degeneration Aura
+	//=================================================================================================================
+	"omniknight_degen_aura_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"omniknight_degen_aura"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"275"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "speed_bonus" "-10 -18 -26 -34"
+            "attack_bonus_tooltip" "-10 -18 -26 -34"
+            "radius" "275"
+            "crit_multiplier" "150 200 250 300"
+            "crit_chance" "15"
+        }
+
+		"precache"
+		{
+			"soundfile"	"soundevents/game_sounds_heroes/game_sounds_omniknight.vsndevts"
+			"particle"	"particles/units/heroes/hero_omniknight/omniknight_degen_aura_debuff.vpcf"
+			"soundfile"	"soundevents/game_sounds_heroes/game_sounds_skeletonking.vsndevts"
+			"particle"	"particles/units/heroes/hero_skeletonking/skeleton_king_weapon_blur_critical.vpcf"
+		}
+
+		"Modifiers"
+		{
+			"modifier_degen_aura"
+			{
+				"Passive" 			"1"
+				"IsHidden" 			"1"
+				"IsBuff"			"1"
+
+				"Aura" 				"modifier_degen_aura_effect"
+				"Aura_Radius" 		"%radius"
+				"Aura_Teams" 		"DOTA_UNIT_TARGET_TEAM_ENEMY"
+				"Aura_Types" 		"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+			}
+
+			"modifier_degen_aura_effect"
+			{
+				"IsDebuff"			"1"
+				"EffectName"		"particles/units/heroes/hero_omniknight/omniknight_degen_aura_debuff.vpcf"
+				"EffectAttachType"	"follow_origin"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"	"%speed_bonus"
+					"MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT"	"%attack_bonus_tooltip"
+				}
+			}
+
+			"modifier_mortal_strike"
+			{
+				"Passive"   "1"
+				"IsHidden"  "1"
+				"OnAttackStart"
+				{
+					"RemoveModifier"
+					{
+						"ModifierName" 	"modifier_mortal_strike_crit"
+						"Target" 		"CASTER"
+					}
+
+					"Random"
+					{
+						"Chance" "%crit_chance"
+						"OnSuccess"
+						{
+							"FireSound"
+							{
+								"EffectName"	"Hero_SkeletonKing.CriticalStrike"
+								"Target"		"CASTER"
+							}
+
+							"FireEffect"
+							{
+								"EffectName" 		"particles/units/heroes/hero_skeletonking/skeleton_king_weapon_blur_critical.vpcf"
+								"EffectAttachType"  "follow_origin"
+								"Target"    		"CASTER"
+							}
+
+							"ApplyModifier"
+							{
+								"ModifierName" 	"modifier_mortal_strike_crit"
+								"Target"    	"CASTER"
+							}
+						}
+					}
+				}
+			}
+
+			"modifier_mortal_strike_crit"
+			{
+				"IsHidden"  "1"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_PREATTACK_CRITICALSTRIKE" "%crit_multiplier"
+				}
+
+				"OnAttackLanded"
+				{
+					"RemoveModifier"
+					{
+						"ModifierName"  "modifier_mortal_strike_crit"
+						"Target"   		"CASTER"
+					}
+				}
+			}
+
+		}
+	}
+	
+	//=================================================================================================================
+	// Holdout: Glacier Arrows
+	//=================================================================================================================
+	"holdout_glacier_arrows"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"holdout_glacier_arrows"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"625"
+		"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"0.0 0.0 0.0 0.0"
+		//"AbilityDuration"				"0.25 0.5 0.75 1.0"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"0 0 0 0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"6"
+
+		// Data-Driven
+		//-------------------------------------------------------------------------------------------------------------
+		"Modifiers"
+		{
+			"modifier_holdout_glacier_arrow_owner"
+			{
+				"Passive"               "1"
+				"IsHidden"				"1"
+				"Orb"
+				{
+					"Priority"			"DOTA_ORB_PRIORITY_ABILITY"
+					"ProjectileName"	"drow_frost_arrow"
+					"CastAttack"		"1"
+				}
+
+				"OnOrbFire"
+				{
+					"SpendMana"
+					{
+						"Mana"	"%AbilityManaCost"
+					}
+					"FireSound"
+					{
+						"EffectName"			"Hero_DrowRanger.FrostArrows"
+						"Target"				"CASTER"
+					}
+				}
+
+				"OnOrbImpact"
+				{
+					"RemoveModifier"
+					{
+						"Target"			"TARGET"
+						"ModifierName"		"modifier_knockback"
+					}
+
+					"ApplyModifier"
+					{
+						"Target"			"TARGET"
+						"ModifierName"		"modifier_drow_ranger_frost_arrows_slow"
+						"Duration"			"%slow_duration"
+					}
+
+					"Knockback"
+					{
+						"Target"		"TARGET"
+						"Center"		"CASTER"
+						"Duration"		"%duration"
+						"Distance"		"%knockback_distance"
+						"Height"		"0"
+						"ShouldStun"	"0"
+					}
+				}
+			}
+		}
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "1"
+            "knockback_distance" "100 120 140 160"
+            "slow_duration" "1.0 1.5 2.0 2.5"
+            "frost_arrows_movement_speed" "-11 -15 -18 -20"
+        }
+	}
+
+	
+	//=================================================================================================================
+	// Skeleton Boss: Scorched Earth
+	//=================================================================================================================
+	"holdout_scorched_earth"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"95340"														// unique ID number for this ability.  Do not change this once established or it will invalidate collected stats.
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_DoomBringer.ScorchedEarthAura"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600 600 600 600"
+		"AbilityCooldown"				"35"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"60 70 80 90"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "damage_per_second"
+            {
+                "value" "18 32 46 60"
+                "LinkedSpecialBonus" "special_bonus_unique_doom_4"
+            }
+            "radius" "600 600 600 600"
+            "bonus_movement_speed_pct"
+            {
+                "value" "9 11 13 15"
+                "LinkedSpecialBonus" "special_bonus_unique_doom_6"
+            }
+            "duration" "10.0 12.0 14.0 16.0"
+            "damage_per_hero" "0"
+        }
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	
+	//=================================================================================================================
+	// Lesser Nightcrawler: Pounce
+	//=================================================================================================================
+	"lesser_nightcrawler_pounce"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityName"					"lesser_nightcrawler_pounce"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"AbilityTextureName"			"slark_pounce"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"4.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		"precache"
+		{
+			"particle_folder"				"particles/units/heroes/hero_slark"
+			"soundfile"						"soundevents/game_sounds_heroes/game_sounds_slark.vsndevts"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "pounce_distance" "700"
+            "pounce_speed" "933.33"
+            "pounce_acceleration" "7000.0"
+            "pounce_radius" "95"
+            "pounce_damage" "35 50 65 80"
+            "leash_duration" "3.5"
+            "leash_radius" "325"
+        }
+	}
+
+
+	"necronomicon_warrior_last_will_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"necronomicon_warrior_last_will"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"explosion"
+			{
+				"value" "135"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+
+	"queenofpain_shadow_strike_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		"AbilityTextureName"			"poison_flurry"
+
+		"AOERadius"						"%radius"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"			"soundevents/game_sounds_heroes/game_sounds_queenofpain.vsndevts"
+			"particle"			"particles/units/heroes/hero_queenofpain/queen_shadow_strike.vpcf"
+			"particle"			"particles/units/heroes/hero_queenofpain/queen_shadow_strike_body.vpcf"
+			"particle"			"particles/units/heroes/hero_queenofpain/queen_shadow_strike_debuff.vpcf"
+		}
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"450 500 550 600"
+		"AbilityCastPoint"				"0.452 0.452 0.452 0.452"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"16.0 12.0 8.0 4.0"
+		"AbilityDuration"				"15.0 15.0 15.0 15.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"110"
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "strike_damage" "50 75 100 125"
+            "duration_damage" "30 50 70 90"
+            "movement_slow" "-20 -30 -40 -50"
+            "projectile_speed" "900"
+            "cast_range_tooltip" "450 475 500 525"
+            "movement_slow_small" "-1.33 -2 -2.67 -3.33"
+            "radius" "250 250 250 250"
+            "slow_stacks" "15"
+        }
+
+		"OnSpellStart"
+		{
+			"TrackingProjectile"
+			{
+				"Target"           "TARGET"
+				"EffectName"       "particles/units/heroes/hero_queenofpain/queen_shadow_strike.vpcf"
+				"Dodgeable"        "1"
+				"ProvidesVision"   "0"
+				"MoveSpeed"        "%projectile_speed"
+				"SourceAttachment"  "DOTA_PROJECTILE_ATTACHMENT_ATTACK_1"
+			}
+
+			"FireSound"
+			{
+				"EffectName"		"Hero_QueenOfPain.ShadowStrike"
+				"Target"			"CASTER"
+			}
+
+			"AttachEffect"
+			{
+				"Target"			"CASTER"
+				"EffectAttachType"	"attach_origin"
+				"EffectName"		"particles/units/heroes/hero_queenofpain/queen_shadow_strike_body.vpcf"
+			}
+			"ActOnTargets"
+			{
+				"Target"
+				{
+					"Center"  	"TARGET"
+					"Radius" 	"%radius"
+					"Teams" 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+					"Types" 	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				}
+
+				"Action"
+				{
+					"TrackingProjectile"
+					{
+						"Target"           "TARGET"
+						"EffectName"       "particles/units/heroes/hero_queenofpain/queen_shadow_strike_body.vpcf"
+						"Dodgeable"        "1"
+						"ProvidesVision"   "1"
+						"VisionRadius"     "300"
+						"MoveSpeed"        "%projectile_speed"
+						"SourceAttachment"  "DOTA_PROJECTILE_ATTACHMENT_ATTACK_1"
+					}
+
+				}
+			}
+		}
+
+		"OnProjectileHitUnit"
+		{
+			"RunScript"
+			{
+				"ScriptFile"	"heroes/hero_queen_of_pain/shadow_strike.lua"
+				"Function"		"ShadowStrike"
+			}
+		}
+
+		"Modifiers"
+		{
+			"modifier_shadow_strike_debuff_datadriven"
+			{
+				"Duration"	"%AbilityDuration"
+				"IsDebuff"	"1"
+				"Attributes"	"MODIFIER_ATTRIBUTE_MULTIPLE"
+
+				"EffectName"	"particles/units/heroes/hero_queenofpain/queen_shadow_strike_debuff.vpcf"
+				"EffectAttachType"	"follow_chest"
+
+				"ThinkInterval"	"3.0"
+
+				"OnIntervalThink"
+				{
+					"Damage"
+					{
+						"Target"		"TARGET"
+						"Type"			"DAMAGE_TYPE_MAGICAL"
+						"Damage"		"%duration_damage"
+					}
+				}
+			}
+
+			"modifier_shadow_strike_thinker_datadriven"
+			{
+				"IsHidden"	"1"
+				"Duration"	"%AbilityDuration"
+				"Attributes"	"MODIFIER_ATTRIBUTE_MULTIPLE"
+
+				"ThinkInterval"	"1.0"
+				"OnIntervalThink"
+				{
+					"RemoveModifier"
+					{
+						"ModifierName"	"modifier_shadow_strike_slow_datadriven"
+						"Target"		"TARGET"
+					}
+				}
+			}
+
+			"modifier_shadow_strike_slow_datadriven"
+			{
+				"IsHidden"		"1"
+				"Attributes"	"MODIFIER_ATTRIBUTE_MULTIPLE"
+
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"		"%movement_slow_small"
+				}
+			}
+		}
+	}
+	
+	//=================================================================================================================
+	// Spooki HP Aura
+	//=================================================================================================================
+	"spooki_hp_aura"
+	{
+		"BaseClass"						"granite_golem_hp_aura"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityValues"
+		{
+			"bonus_hp"
+			{
+				"value" "250"
+			}
+			"radius"
+			{
+				"value" "2000"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Chicken Squad, Attack!
+	//=================================================================================================================
+	"chicken_suicide"
+	{
+		"ID"							"50294"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/chicken_suicide"
+		"AbilityTextureName"			"techies_suicide"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1000"
+		"AbilityCastPoint"				"0.1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"10"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"				
+			{
+				"value"						"500"
+				"affected_by_aoe_increase"	"1"	
+			}
+			"damage"
+			{
+				"value"						"450"
+			}
+			"stun_duration"				"0.8"
+			"duration"					"1.1"
+			"jump_max_height"			"140.554"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+	
+	"techies_suicide_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"FightRecapLevel"				"1"
+		"AbilityTextureName"			"techies_suicide"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"		"soundevents/game_sounds_heroes/game_sounds_techies.vsndevts"
+			"particle"		"particles/units/heroes/hero_techies/techies_suicide_base.vpcf"
+		}
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"100"
+		"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"10.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 125 150 175"
+	}
+	
+	"venomancer_plague_ward_horde"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityTextureName"			"venomancer_plague_ward"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"			"soundevents/game_sounds_heroes/game_sounds_venomancer.vsndevts"
+		}
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"850"
+		"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"5.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"20 20 20 20"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "300.0"
+            "ward_hp_tooltip" "75 200 325 450"
+            "ward_damage_tooltip" "50 80 110 140"
+            "ward_1_count" "6 0 0 0"
+            "ward_2_count" "0 6 0 0"
+            "ward_3_count" "0 0 6 0"
+            "ward_4_count" "0 0 0 6"
+        }
+
+		"OnSpellStart"
+		{
+			"RunScript"
+			{
+				"ScriptFile"		"heroes/hero_venomancer/plague_ward.lua"
+				"Function"			"venomancer_plague_ward_datadriven_on_spell_start"
+				"Target"			"POINT"
+				"Duration"			"%duration"
+			}
+		}
+	}
+
+	"warlock_command_aura"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"			"warlock_burning_flesh"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "bonus_damage" "40 60 80 100"
+            "radius" "1000"
+            "bonus_armor" "5 10 15 20"
+        }
+		"Modifiers"
+		{
+			"modifier_warlock_command_aura"
+			{
+				"Passive" 	"1"
+
+				"Aura"        "warlock_command_aura"
+				"Aura_Radius" 	"%radius"
+				"Aura_Teams" 	"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+				"Aura_Types" 	"DOTA_UNIT_TARGET_ALL"
+				"Aura_Flags"  "DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+				"Aura_ApplyToCaster" "0"
+			}
+			"warlock_command_aura"
+			{
+				"IsBuff"		"1"
+				"IsPurgable"	"0"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_BASEATTACK_BONUSDAMAGE"	"%bonus_damage"
+					"MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS"	"%bonus_armor"
+				}
+			}
+		}
+	}
+	//=================================================================================================================
+	// Alpha Wolf: Command Aura
+	//=================================================================================================================
+	"wolf_damage_aura"
+	{
+		"BaseClass"						"alpha_wolf_command_aura"
+		"MaxLevel"						"1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_damage_pct"	"15"
+			"radius"			
+			{
+				"value"		"450"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+	//=================================================================================================================
+	// Slowing Poison attack zombie
+	//=================================================================================================================
+	"zombie_boar_poison"
+	{
+
+		"BaseClass"						"beastmaster_boar_poison"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"attack_speed"			"-10"
+			"movement_speed"		"-50"
+			"duration"				"2.0"
+		}
+	}
+
+
+	//=================================================================================================================
+	// Bloodseeker: Thirst
+	//=================================================================================================================
+	"bloodseeker_thirst_datadriven"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				"ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityTextureName"			"bloodseeker_thirst"
+
+		"precache"
+		{
+			"particle"			"particles/units/heroes/hero_bloodseeker/bloodseeker_thirst_owner.vpcf"
+			"particle"			"particles/status_fx/status_effect_thirst_vision.vpcf"
+			"particle"			"particles/units/heroes/hero_bloodseeker/bloodseeker_vision.vpcf"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "max_movespeed" "600 700 800 900"
+            "bonus_movespeed" "12 24 36 48"
+            "bonus_attack_speed" "30 45 60 75"
+        }
+
+		"OnUpgrade"
+		{
+			"RunScript"
+			{
+				"ScriptFile"    "units/thirst.lua"
+				"Function"      "RemoveMovespeed"
+			}
+		}
+
+		"Modifiers"
+		{
+			"modifier_thirst_datadriven"
+			{
+				"Passive"						"1"
+				"IsHidden"						"1"
+				"IsPurgable"					"0"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT"		"%bonus_attack_speed"
+					"MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE"		"%bonus_movespeed"
+				}
+
+				"OnRespawn"
+				{
+					"RunScript"
+					{
+						"ScriptFile"    "units/thirst.lua"
+						"Function"      "RemoveMovespeed"
+					}
+				}
+			}
+
+			"modifier_thirst_visual"
+			{
+				"Passive"						"1"
+				"IsHidden"						"1"
+				"IsPurgable"					"0"
+
+				"EffectName" "particles/units/heroes/hero_bloodseeker/bloodseeker_thirst_owner.vpcf"
+				"EffectAttachType" "follow_origin"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Hulk: Arcane Armor
+	//=================================================================================================================
+	"hulk_arcane_armor"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"95526"														// unique ID number for this ability.  Do not change this once established or it will invalidate collected stats.
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"shredder_reactive_armor"
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "bonus_armor" "8"
+            "magic_resistance_pct" "50"
+        }
+
+		"Modifiers"
+		{
+			"modifier_arcane_armor"
+			{
+				"Passive"   "1"
+				"IsHidden"  "1"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS" "%bonus_armor"
+					"MODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS"	"%magic_resistance_pct"
+				}
+			}
+		}
+	}
+
+
+		//=================================================================================================================
+		// Creep: Dizzy
+		//=================================================================================================================
+		"creep_dizzy"
+		{
+			// General
+			//-------------------------------------------------------------------------------------------------------------
+			"BaseClass"						"sniper_headshot"
+
+			"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+			"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+			"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+
+
+			// Special
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityValues"
+			{
+				"damage"
+				{
+					"value"	"25"
+					"special_bonus_unique_sniper_headshot_damage"	"+30"
+				}
+				"proc_chance"					"30"
+				"knockback_distance"
+				{
+					"value"					"10"
+					"special_bonus_unique_sniper_3"			"+28"
+				}
+				"slow"			"-100"
+				"slow_duration"					"0.5"		
+			}
+			"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+		}
+
+
+		//=================================================================================================================
+		// Night Stalker: Crippling Fear
+		//=================================================================================================================
+		"night_stalker_crippling_fear_datadriven"
+		{
+			// General
+			//-------------------------------------------------------------------------------------------------------------
+			"BaseClass"				"ability_datadriven"
+			"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+			"FightRecapLevel"				"1"
+			"AbilityTextureName"			"night_stalker_crippling_fear"
+
+			// Unit Targeting
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+			"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+			"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+
+			// Stats
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityCastRange"				"500"
+			"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+			"AbilityCooldown"				"20 20 20 20"
+			"AbilityManaCost"				"90 90 90 90"
+			"AOERadius"						"%radius"
+
+			// Precache
+			//-------------------------------------------------------------------------------------------------------------
+			"precache"
+			{
+				"soundfile"			"soundevents/game_sounds_heroes/game_sounds_nightstalker.vsndevts"
+				"particle"			"particles/units/heroes/hero_night_stalker/nightstalker_crippling_fear.vpcf"
+			}
+
+			// Special
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityValues"
+        {
+            "duration_day" "3.0 3.0 3.0 3.0"
+            "duration_night" "5.0 6.0 7.0 8.0"
+            "miss_rate_day" "10 10 10 10"
+            "miss_rate_night" "50"
+            "radius" "250"
+        }
+
+			"OnSpellStart"
+			{
+				"RunScript"
+				{
+					"ScriptFile"	"scripts/vscripts/heroes/hero_night_stalker/crippling_fear.lua"
+					"Function"		"CripplingFear"
+					"modifier_day"		"modifier_crippling_fear_day_datadriven"
+					"modifier_night"	"modifier_crippling_fear_night_datadriven"
+				}
+			}
+
+			"Modifiers"
+			{
+				"modifier_crippling_fear_day_datadriven"
+				{
+					"Duration"	"%duration_day"
+					"IsDebuff"	"1"
+
+					"EffectName"	"particles/units/heroes/hero_night_stalker/nightstalker_crippling_fear.vpcf"
+					"EffectAttachType"	"follow_overhead"
+
+					"Properties"
+					{
+						"MODIFIER_PROPERTY_MISS_PERCENTAGE"		"%miss_rate_day"
+					}
+
+					"States"
+					{
+						"MODIFIER_STATE_SILENCED"	"MODIFIER_STATE_VALUE_ENABLED"
+					}
+				}
+
+				"modifier_crippling_fear_night_datadriven"
+				{
+					"Duration"	"%duration_night"
+					"IsDebuff"	"1"
+
+					"EffectName"	"particles/units/heroes/hero_night_stalker/nightstalker_crippling_fear.vpcf"
+					"EffectAttachType"	"follow_overhead"
+
+					"Properties"
+					{
+						"MODIFIER_PROPERTY_MISS_PERCENTAGE"		"%miss_rate_night"
+					}
+
+					"States"
+					{
+						"MODIFIER_STATE_SILENCED"	"MODIFIER_STATE_VALUE_ENABLED"
+					}
+				}
+			}
+		}
+
+		//=================================================================================================================
+		// Arc Warden: Flux
+		//=================================================================================================================
+		"arc_warden_flux_datadriven"
+		{
+			// General
+			//-------------------------------------------------------------------------------------------------------------
+			"BaseClass"                     "ability_datadriven"
+			"ID"							"95677"														// unique ID number for this ability.  Do not change this once established or it will invalidate collected stats.
+			"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+			"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+			"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+			"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+			"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+			"FightRecapLevel"				"1"
+			"AbilityTextureName"			"arc_warden_flux"
+			"AOERadius"                     "%radius"
+
+			// Casting
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityCastRange"				"500 600 700 800"
+			"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+
+			// Time
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityCooldown"				"16.0"
+
+			// Cost
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityManaCost"				"75"
+
+			"precache"
+			{
+				"particle"	"particles/units/heroes/hero_arc_warden/arc_warden_flux_cast.vpcf"
+				"soundfile" "soundevents/game_sounds_heroes/game_sounds_arc_warden.vsndevts"
+			}
+
+			// Special
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityValues"
+        {
+            "duration"
+            {
+                "value" "6.0"
+                "LinkedSpecialBonus" "special_bonus_unique_arc_warden_2"
+            }
+            "damage_per_second" "25 50 75 100"
+            "search_radius" "0"
+            "think_interval" "0.5"
+            "move_speed_slow_pct" "35 40 45 50"
+            "cast_range_tooltip" "600 700 800 900"
+            "radius" "300"
+        }
+
+			"OnSpellStart"
+			{
+				"FireSound"
+				{
+					"EffectName"	"Hero_ArcWarden.Flux.Cast"
+					"Target"		"CASTER"
+				}
+
+				"TrackingProjectile"
+				{
+					"Target" "TARGET"
+					"EffectName" "particles/units/heroes/hero_arc_warden/arc_warden_flux_cast.vpcf"
+					"Dodgeable" "0"
+					"ProvidesVision" "0"
+					"MoveSpeed" "1000"
+					"SourceAttachment" "DOTA_PROJECTILE_ATTACHMENT_ATTACK_1"
+				}
+
+				"RunScript"
+				{
+					"ScriptFile"	"heroes/hero_arc_warden/flux.lua"
+					"Function"		"Flux"
+				}
+			}
+		}
+
+
+		// Rewrite of the Drow Ranger Frost Arrows
+		// Author: kritth
+		// Date: January 27, 2016
+		// Version: 6.86
+		// Type: Datadriven
+		"drow_ranger_frost_arrows_datadriven"
+		{
+			// General
+			//-------------------------------------------------------------------------------------------------------------
+			"BaseClass"						"ability_datadriven"
+			"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK | DOTA_ABILITY_BEHAVIOR_AOE"
+			"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+			"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+			"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+			"AbilityTextureName"			"drow_ranger_frost_arrows"
+			"AOERadius"                     "%radius"
+
+			// Casting
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityCastRange"				"625"
+			"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+
+			// Time
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityCooldown"				"0.0 0.0 0.0 0.0"
+			"AbilityDuration"				"1.5 1.5 1.5 1.5"
+
+			// Damage.
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityDamage"					"15 25 35 45"
+
+			// Cost
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityManaCost"				"3 6 9 12"
+
+			// Special
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityValues"
+        {
+            "frost_arrows_movement_speed" "-16 -32 -48 -64"
+            "frost_arrows_hero_duration_tooltip" "1.5"
+            "frost_arrows_creep_duration" "7.0"
+            "radius" "175"
+        }
+
+			// Data driven
+			//-------------------------------------------------------------------------------------------------------------
+			"precache"
+			{
+				"soundfile"				"soundevents/game_sounds_heroes/game_sounds_drowranger.vsndevts"
+				"particle"				"particles/units/heroes/hero_drow/drow_frost_arrow.vpcf"
+				"particle"				"particles/generic_gameplay/generic_slowed_cold.vpcf"
+			}
+
+			"Modifiers"
+			{
+				"modifier_frost_arrows_caster_datadriven"
+				{
+					"Passive"               		"1"
+					"IsHidden"						"1"
+					"IsPurgable"					"0"
+
+					"Orb"
+					{
+						"Priority"					"DOTA_ORB_PRIORITY_ABILITY"
+						"ProjectileName"			"particles/units/heroes/hero_drow/drow_frost_arrow.vpcf"
+						"CastAttack"				"1"
+					}
+
+					"OnOrbFire"
+					{
+						"SpendMana"
+						{
+							"Mana"					"%AbilityManaCost"
+						}
+						"FireSound"
+						{
+							"EffectName"			"Hero_DrowRanger.FrostArrows"
+							"Target"				"CASTER"
+						}
+					}
+
+					"OnOrbImpact"
+					{
+						"ActOnTargets"
+						{
+							"Target"
+							{
+								"Center"  	"TARGET"
+								"Radius" 	"%radius"
+								"Teams" 	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+								"Types" 	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+							}
+
+							"Action"
+							{
+								"Damage"
+								{
+									"Target"		"TARGET"
+									"Type"			"DAMAGE_TYPE_MAGICAL"
+									"Damage"		"%AbilityDamage"
+								}
+								"ApplyModifier"
+								{
+									"Target"
+									{
+										"Center"			"TARGET"
+										"Type"				"DOTA_UNIT_TARGET_BASIC"
+									}
+									"ModifierName"			"modifier_drow_ranger_frost_arrows_slow"
+									"Duration"				"%frost_arrows_creep_duration"
+								}
+
+								"ApplyModifier"
+								{
+									"Target"
+									{
+										"Center"			"TARGET"
+										"Type"				"DOTA_UNIT_TARGET_HERO"
+									}
+									"ModifierName"			"modifier_drow_ranger_frost_arrows_slow"
+									"Duration"				"%frost_arrows_hero_duration"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+
+
+		"splash_attack_datadriven"
+		{
+			// General
+			//-------------------------------------------------------------------------------------------------------------
+			"BaseClass"					"black_dragon_splash_attack"
+			"MaxLevel"					"1"
+			"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+			"AbilityValues"
+			{
+				"range"
+				{
+					"value"			"250"
+					"affected_by_aoe_increase"		"1"
+				}
+				"damage_percent"			"60"
+			}
+			"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+		}
+
+		//=================================================================================================================
+		// Ghost Bane: Nightmare
+		//=================================================================================================================
+		"ghost_bane_nightmare"
+		{
+			"BaseClass"						"bane_nightmare"
+			"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+			"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH"
+			"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+			"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_NOT_MAGIC_IMMUNE_ALLIES"
+			"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_NO"
+			"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+			"AbilitySound"					"Hero_Bane.Nightmare"
+
+			// Casting
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityCastRange"				"425 500 575 650"
+			"AbilityCastPoint"				"0.4"
+
+			// Time		
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityDuration"				"6.0"
+
+			// Cost
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityManaCost"				"120 130 140 150"	
+			
+			// Stats
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityModifierSupportValue"	"0.5"	// Applies two modifiers
+
+			// Special
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityValues"
+			{
+				"nightmare_invuln_time"		"1.0"
+				"duration"					"6.0"
+				"animation_rate"			"0.2 0.2 0.2 0.2"
+				"AbilityCooldown"
+				{
+					"value"							"20"
+					"special_bonus_unique_bane_5" 	"-3"
+				}
+				"bonus_attack_speed"		"50"
+			}
+			"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+		}
+
+		//=================================================================================================================
+		// Kappapult's Liquid Fire
+		//=================================================================================================================
+		"kappapult_liquid_fire"
+		{
+			// General
+			//-------------------------------------------------------------------------------------------------------------
+			"BaseClass"                     "ability_lua"
+			"ScriptFile"					"units/kappapult_liquid_fire"
+			"AbilityTextureName"            "jakiro_liquid_fire"
+
+			"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+			"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+			"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+			"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC | DOTA_UNIT_TARGET_BUILDING"
+			"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_DEAD"
+			"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+			"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+			"AbilitySound"					"Hero_Jakiro.LiquidFire"
+
+			// Stats
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityCooldown"				"0"
+			"AbilityDuration"				"5.0"
+			"AbilityCastRange"				"600"
+			"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+						
+			// Special
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityValues"
+			{
+				"slow_attack_speed_pct"
+				{
+					"value" 						"-30"
+				}
+				"radius"				
+				{
+					"value"		"300"
+					"affected_by_aoe_increase"	"1"
+				}
+				"damage"
+				{
+					"value"				"25"
+				}
+				"tick_rate"				"0.5"
+				"building_dmg_pct"		"75"
+			}		
+			"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+		}
+
+		//=================================================================================================================
+		// Brewmaster: Storm Cyclone for horde
+		//=================================================================================================================
+		"brewmaster_storm_cyclone_horde"
+		{
+			"BaseClass"				        "brewmaster_storm_cyclone"  
+			"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+			"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+			"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+			"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+			"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+
+			"AbilityCastRange"				"600 600 600 600"
+
+			// Time		
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityCooldown"				"19.0"
+			"AbilityCastPoint"				"0.4"
+
+			// Cost
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityManaCost"				"150 150 150 150"		
+
+			// Special
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityValues"
+			{
+				"duration_hero"
+				{
+					"value" "6"
+				}
+				"duration_unit"
+				{
+					"value" "20"
+				}
+			}
+			"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_5"
+		}
+		//=================================================================================================================
+		// Ability: Slardar Bash for Horde mobs
+		//=================================================================================================================
+		"slardar_bash_horde"
+		{
+			// General
+			//-------------------------------------------------------------------------------------------------------------
+			"BaseClass"				        "slardar_bash" 
+			"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+			"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+			"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+			"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+			"AbilitySound"					"Hero_Slardar.Bash"
+
+			// Special
+			//-------------------------------------------------------------------------------------------------------------
+			"AbilityValues"
+			{
+				"bonus_damage"			
+				{
+					"value"								"75 125 175 225"
+					"special_bonus_unique_slardar_2"	"+50"
+				}
+				"duration"				"0.35"
+				"attack_count"			"3"
+			}
+			"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+		}
+
+	//=================================================================================================================
+	// Ghost: Frost Attack
+	//=================================================================================================================
+	"ghost_frost_attack"
+	{
+		"AbilityValues"
+		{
+			"movespeed_slow"
+			{
+				"value" "-25"
+			}
+			"attackspeed_slow"
+			{
+				"value" "-40"
+			}
+			"duration"
+			{
+				"value" "2.5"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Mud Golem: Hurl Boulder
+	//=================================================================================================================
+	"mud_golem_hurl_boulder"
+	{
+		"AbilityCastRange"				"500"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"23"	
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"					"100"
+			"damage_creeps"				"250"
+			"duration"					"0.25"
+			"speed"						"600"
+		}
+	}
+
+	//=================================================================================================================
+	// Gnoll Assassin: Envenomed Weapon
+	//=================================================================================================================
+	"gnoll_assassin_envenomed_weapon"
+	{	
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage_per_second"
+			{
+				"value" "5"
+			}
+			"non_hero_duration"
+			{
+				"value" "20"
+			}
+			"hero_duration"
+			{
+				"value" "2"
+			}
+			"regen_reduction"
+			{
+				"value" "50"
+			}
+		}
+	}
+
+	//=================================================================================================================
+    // assault_commander_hypnosis
+    //=================================================================================================================
+    "assault_commander_hypnosis"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+		"ID"							"50244"
+		"BaseClass"                     "ability_lua"
+        "ScriptFile"					"units/assault_commander_hypnosis"
+        "AbilityTextureName"            "hypnosis"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_DONT_CANCEL_CHANNEL"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "FightRecapLevel"               "1"
+        "HasScepterUpgrade"         	"1"
+
+        // Time     
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "20"
+        
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "150"
+        
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+			"AbilityChannelTime"
+			{
+				"value" 						"2"
+			}
+			"destination"			"33"
+			"mana_drain"			"33"
+			"aoe"
+			{
+				"value" 					"0"
+				"affected_by_aoe_increase"	"1"
+			}
+			"cast_range"        	"1000"
+        }
+        "AbilityCastAnimation"				"ACT_DOTA_SPAWN"
+    }
+
+	//=================================================================================================================
+	// AoE Bonus Handler
+	//=================================================================================================================
+	"aoe_bonus"
+	{
+		"ID"							"50302"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"generic/aoe_bonus"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"MaxLevel"						"1"
+
+		// Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+			"bonus_aoe"				"0"
+		}
+	}
+}

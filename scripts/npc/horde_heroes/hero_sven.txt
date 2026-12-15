@@ -1,0 +1,105 @@
+"HeroSven"
+{
+	//=================================================================================================================
+	// Sven: Storm Bolt (Storm Hammer)
+	//=================================================================================================================
+	"sven_horde_storm_bolt"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50235"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_sven/sven_horde_storm_bolt"
+		"AbilityTextureName"			"sven_storm_bolt"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Sven.StormBoltImpact"
+
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.2 0.2 0.2 0.2"			
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"95 170 245 320"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"110 115 120 125"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"							"18 16 14 12"
+				"special_bonus_unique_sven_4"	"-6"
+			}
+			"bolt_speed"				"1000"
+			"bolt_stun_duration"		"1.0 1.2 1.4 1.6"
+			"bolt_aoe"			
+			{
+				"value"						"270"
+				"affected_by_aoe_increase"	"1"
+			}
+			"vision_radius"		
+			{
+				"value"						"225"
+				"affected_by_aoe_increase"	"1"
+			}
+			"cast_range_bonus_scepter"	
+			{
+				"value"						"350"		
+				"RequiresScepter"			"1"
+			}
+			"mana_cost_scepter"
+			{
+				"value"						"30"		
+				"RequiresScepter"			"1"
+			}
+			"scepter_bonus_damage"			"180"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Sven: Warcry
+	//=================================================================================================================
+	"sven_warcry"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"25 22 19 16"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"		
+			{
+				"value"			"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: God's Strength
+	//=================================================================================================================
+	"sven_gods_strength"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"80 70 60"
+	}
+}

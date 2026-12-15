@@ -1,0 +1,236 @@
+"HeroBloodseeker"
+{
+	//=================================================================================================================
+	// Ability: Bloodseeker's Thirst
+	//=================================================================================================================
+	"bloodseeker_sanguivore"
+	{
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"base_heal"							"30"
+			"heal_hp_pct"				
+			{
+				"hero_levelup"	"0.35"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Bloodseeker: Bloodrage
+	//=================================================================================================================
+	"bloodseeker_horde_bloodrage"
+	{
+		"ID"							"50062"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_bloodseeker/bloodseeker_horde_bloodrage"
+		"AbilityTextureName"			"bloodseeker_bloodrage"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"FightRecapLevel"				"1"
+
+		"HasShardUpgrade"				"1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"14 12 10 8"		
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"					"8"
+			"attack_speed"				
+			{
+				"value"		"55 80 105 130"
+				"special_bonus_unique_bloodseeker_5"	"+30"
+			}
+			"spell_amp"				
+			{
+				"value"		"15 20 25 30"
+			}
+			"damage_pct"				
+			{
+				"value"					"1.2"
+				"special_bonus_unique_bloodseeker"		"-0.7"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_PURE"
+			}
+			"damage_pct_enemies"	// NOTE: Separate value here so that the talent doesn't buff it for enemies
+			{
+				"value"		"1.4"
+				"DamageTypeTooltip"			"DAMAGE_TYPE_PURE"
+			}
+			"max_health_dmg_pct"	
+			{
+				"value"			"0"
+				"special_bonus_shard"				"+1.5"
+			}
+			"max_health_dmg_pct_max"	
+			{
+				"value"						"0"
+				"special_bonus_shard"		"+500"
+			}
+		}
+		"AbilityCastAnimation"				"ACT_DOTA_CAST_ABILITY_1"
+		"AbilityCastGestureSlot"			"DEFAULT"
+	}
+
+	//=================================================================================================================
+	// Bloodseeker: Blood Frenzy
+	//=================================================================================================================
+	"bloodseeker_blood_frenzy_lua"
+	{
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50063"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_bloodseeker/bloodseeker_blood_frenzy_lua"
+		"AbilityTextureName"			"bloodseeker_thirst"
+
+		// Ability General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"FightRecapLevel"				"1"
+		"MaxLevel"						"4"
+		
+		"precache"
+		{
+			"particle"					"particles/units/heroes/hero_bloodseeker/bloodseeker_thirst_owner.vpcf"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"				"25"
+			"bonus_move_speed"		"2.0 4.0 6.0 8.0"
+			"max_stacks"			"12"
+			"active_max_movespeed"	"1000"
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Bloodseeker's Blood Rite/Bath
+	//=================================================================================================================
+	"bloodseeker_blood_bath"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"			"15 14 13 12"
+			}
+			"damage"					
+			{
+				"value"			"115 190 265 340"
+				"special_bonus_unique_bloodseeker_2"	"+120"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Bloodseeker's Rupture
+	//=================================================================================================================
+	"bloodseeker_rupture"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"movement_damage_pct"		
+			{
+				"value"	"115 180 245"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"hp_pct"
+			{
+				"value"	"2"
+				"CalculateSpellDamageTooltip"	"0"
+				"special_bonus_unique_bloodseeker_7"		"+3"		
+				"DamageTypeTooltip"				"DAMAGE_TYPE_PURE"		
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Bloodseeker: Bloodrage
+	//=================================================================================================================
+	"bloodseeker_horde_blood_mist"
+	{
+		"ID"							"50238"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_bloodseeker/bloodseeker_horde_blood_mist"
+		"AbilityTextureName"			"bloodseeker_blood_mist"
+
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_TOGGLE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"		
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"1"
+		"FightRecapLevel"				"1"
+		"IsGrantedByScepter"			"1"
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.5"
+		"AbilityCooldown"				"3.0"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+	
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+			
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"hp_cost_per_second"	
+			{
+				"value"					"3"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_MAGICAL"
+			}
+			"max_damage"			"1000"
+			"radius"				"450"
+			"movement_slow"			"30"
+			"thirst_bonus_pct"		"50"
+			"shield_maxhp_pct"		"50"
+			"decay"					"0.5"
+			"interval"				"0.5"
+			"decay_interval"		"0.1"
+		}
+	}
+
+
+	//=================================================================================================================
+	// Ability: Bloodseeker Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_bloodseeker_frenzy"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50064"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "2.5"
+        }
+	}
+}

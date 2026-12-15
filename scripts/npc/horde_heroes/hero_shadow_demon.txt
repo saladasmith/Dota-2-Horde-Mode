@@ -1,0 +1,87 @@
+"HeroShadowDemon"
+{
+	//=================================================================================================================
+	// Shadow Demon: Shadow Demon Disruption
+	//=================================================================================================================
+	"shadow_demon_disruption"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDuration"				"2"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+			"AbilityCooldown"				
+			{
+				"value"			"22 20 18 16"
+				"special_bonus_unique_shadow_demon_7"			"=0.25"
+			}
+			"AbilityCharges"	
+			{
+				"value"				""
+				"special_bonus_unique_shadow_demon_7" "+2"
+			}
+			"AbilityChargeRestoreTime"		"22 20 18 16"
+            "disruption_duration"
+            {
+                "value" "2"
+            }
+            "illusion_duration" "22"
+            "illusion_outgoing_damage" "-45.0 -30.0 -15.0 -0.0"
+            "illusion_outgoing_tooltip" "55.0 70.0 85.0 100.0"
+            "illusion_incoming_damage" "100"
+            "tooltip_total_illusion_incoming_damage" "200"
+        }
+	}
+
+	//=================================================================================================================
+	// Shadow Demon: Shadow Demon Shadow Poison
+	//=================================================================================================================
+	"shadow_demon_shadow_poison"
+	{
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"max_multiply_stacks"				"6"
+			"bonus_stack_damage"
+			{
+				"value"							"100"
+				"special_bonus_unique_shadow_demon_4" "+15%"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Shadow Demon: Shadow Demon Demonic Purge
+	//=================================================================================================================
+	"shadow_demon_demonic_purge"
+	{	
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "purge_damage"
+            {
+                "value" "450 700 950"
+                "special_bonus_unique_shadow_demon_1" "+150"
+            }
+
+			"AbilityCooldown"
+			{
+				"value"									"60 55 50"
+				"special_bonus_unique_shadow_demon_9"	"-12"
+			}
+			"charge_restore_time"
+			{
+				"special_bonus_scepter"					"50 40 30"
+				"special_bonus_unique_shadow_demon_9"	"-12"
+			}
+            "min_slow" "40.0"
+        }
+	}
+}

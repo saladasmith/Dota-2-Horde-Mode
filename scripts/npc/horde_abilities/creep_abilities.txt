@@ -1,0 +1,178 @@
+"Enemies"
+{
+    //=================================================================================================================
+    // Misc: High Five
+    //=================================================================================================================
+    "horde_reactive_armor"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50010"
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "units/horde_reactive_armor"
+        "AbilityTextureName"            "shredder_reactive_armor"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+        
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_armor"                       "3"
+            "bonus_hp_regen"                    "3"
+            "stack_limit"                       "5"
+            "stack_duration"                    "15"
+        }
+    }
+
+
+    //=================================================================================================================
+    // Centaur: Double Edge
+    //=================================================================================================================
+    "creature_craggy_exterior"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50011"
+        "BaseClass"                     "tiny_craggy_exterior"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"   
+        "AbilitySound"                  "Hero_Tiny.CraggyExterior.Stun"
+
+        "MaxLevel"						"4"
+		"FightRecapLevel"				"1"
+		"Innate"						"1"
+
+        // Stats
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityModifierSupportBonus"       "35"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+		{
+			"debuff_duration"						"5"
+			"damage"								"0"
+			"max_stacks"							"10"
+			"damage_reduction_per_stack"			"5"
+		}
+    }
+
+
+    //=================================================================================================================
+    // Roshan: Bash (Roshan Mob)
+    //=================================================================================================================
+    "roshan_mob_bash"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50184"
+        "BaseClass"                     "roshan_bash"
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES_STRONG"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+		{
+			"bash_chance"
+			{
+				"value" "15"
+			}
+			"bonus_damage"
+			{
+				"value" "50"
+			}
+			"stun_duration"
+			{
+				"value" "1.1"
+			}
+		}
+        "AbilityCastAnimation"      "ACT_DOTA_CAST_ABILITY_2"
+    }
+
+    //=================================================================================================================
+    // Creature: Wolf Crit/Maim
+    //=================================================================================================================
+    "creature_wolf_critical_strike"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50263"
+        "BaseClass"                     "lycan_summon_wolves_critical_strike"
+
+        "MaxLevel"						"1"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		
+	
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"maim_chance"				"20"
+			"maim_duration"				"4.0"
+			"maim_movement_speed"				
+			{
+				"value"			"10"
+				"special_bonus_unique_lycan_3"	"+10"
+			}
+			"maim_attack_speed"			"10"
+			"maim_damage"				"14"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+    }
+
+    //=================================================================================================================
+    // Creature: Fire Breath
+    //=================================================================================================================
+    "creature_fire_breath"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50311"
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"                    "units/creature_fire_breath"
+        "AbilityTextureName"            "ogre_magi_fireblast"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"MaxLevel"					    "1"
+        "AbilitySound"					"Creature.FireBreath.Cast"    
+        "precache"
+		{
+			"soundfile"				"sounds/mini_rosh_firebreath.vsnd"
+		}
+
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"10.0"
+		"AbilityChannelTime"			"2.3"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"500 600 700 800 900"
+		"AbilityCastPoint"				"1.3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "radius"				"200.0"
+            "speed"					"1000"
+            "damage"				"75.0 75.0 75.0 75.0 75.0"
+            "rotation_angle"		"90.0"
+            "projectile_count"		"12"
+        }
+    }
+}

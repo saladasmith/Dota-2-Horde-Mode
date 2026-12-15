@@ -1,0 +1,262 @@
+"HeroBountyHunter"
+{
+	//=================================================================================================================
+	// Ability: Stalkers Share (bonus gold from killstreaks)
+	//=================================================================================================================
+	"bounty_hunter_horde_big_game_hunter"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50300"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"bounty_hunter_big_game_hunter"
+		"ScriptFile"					"heroes/hero_bounty_hunter/bounty_hunter_horde_big_game_hunter"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_INNATE_UI"
+		"DependentOnAbility"			"bounty_hunter_horde_track"
+		"MaxLevel"						"1"
+		"Innate"						"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"gold_chance"				"10 15 20"
+			"gold_value"				"30"
+			"range"						"1200"
+		}
+	}
+
+	//=================================================================================================================
+	// Bounty Hunter: Shuriken Toss
+	//=================================================================================================================
+	"bounty_hunter_horde_shuriken_toss"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50065"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"bounty_hunter_shuriken_toss"
+		"ScriptFile"					"heroes/hero_bounty_hunter/bounty_hunter_horde_shuriken_toss"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"FightRecapLevel"				"1"
+
+		// Unit Targeting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"375 425 475 525"
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+		"AbilityCooldown"				"5"
+		"AbilityManaCost"				"50 60 70 80"
+
+		"HasScepterUpgrade"				"1"
+			
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_damage"			
+			{
+				"value"					"100 170 240 310"
+				//"special_bonus_unique_bounty_hunter_2"	"+50"
+			}
+			"speed"					"1000"
+			"bounce_aoe"			"1200"
+			"scepter_cast_range"
+			{
+				"value"				"600"
+				"RequiresScepter"	"1"
+			}
+			"scepter_jinada_effect"
+			{
+				"value"				"15"
+				"RequiresScepter"	"1"
+			}
+			"slow"					"100"
+			"slow_duration"			
+			{
+				"value"				"0.35"
+				"special_bonus_unique_bounty_hunter_5"		"+0.65"
+			}
+			"bounce_count"			"3 4 5 6"
+			"passthrough_damage"
+			{				
+				"special_bonus_facet_bounty_hunter_shuriken" "1"
+			}
+			"passthrough_width"
+			{
+				"special_bonus_facet_bounty_hunter_shuriken" "175"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+
+	//=================================================================================================================
+	// Bounty Hunter: Jinada
+	//=================================================================================================================
+	"bounty_hunter_horde_jinada"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50066"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"bounty_hunter_jinada"
+		"ScriptFile"					"heroes/hero_bounty_hunter/bounty_hunter_horde_jinada"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"9 7 5 3"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_damage"
+			{
+				"value"			"60 100 140 180"
+				"special_bonus_unique_bounty_hunter_4"	"+40"
+			}
+			"gold_steal"
+			{
+				"value"			"12 16 20 24"
+				"special_bonus_unique_bounty_hunter"		"+20"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Bounty Hunter: Track
+	//=================================================================================================================
+	"bounty_hunter_horde_track"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50067"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"bounty_hunter_track"
+		"ScriptFile"					"heroes/hero_bounty_hunter/bounty_hunter_horde_track"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+
+		// Unit Targeting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1200"
+		"AbilityCastPoint"				"0.3 0.3 0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		"AbilityCooldown"				"6 5 4"
+		"AbilityManaCost"				"60"
+			
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"				"6 5 4"
+				"special_bonus_unique_bounty_hunter_track_cooldown"		"-3"
+			}
+			"target_damage_amp"	"6 12 18"
+			"bonus_gold_radius"		
+			{
+				"value"		"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"bonus_gold_self"		
+			{
+				"value"		"130 225 320"
+				"special_bonus_unique_bounty_hunter_3"	"+50"
+			}
+			"bonus_gold"			
+			{
+				"value"		"40 80 120"
+				"special_bonus_unique_bounty_hunter_3"	"+50"
+			}
+			"duration"				"25"
+			"gold_steal"			"0.3 0.4 0.5"		
+			"active_move_speed_pct"
+			{
+				"value"					"8 10 12"
+				"LinkedSpecialBonus"	"special_bonus_unique_bounty_hunter_track_movespeed"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Bounty Hunter Special Bonus (Track Bonus Movement Speed)
+	//=================================================================================================================
+	"special_bonus_unique_bounty_hunter_track_movespeed"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50187"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "6"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Bounty Hunter Special Bonus (Chance for Shuriken Toss on Jinada)
+	//=================================================================================================================
+	"special_bonus_unique_bounty_hunter_jinada_toss"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50188"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "50"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Bounty Hunter Special Bonus (Track Cooldown)
+	//=================================================================================================================
+	"special_bonus_unique_bounty_hunter_track_cooldown"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50189"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

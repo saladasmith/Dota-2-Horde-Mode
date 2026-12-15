@@ -1,0 +1,358 @@
+"HeroUndeadBandit"
+{
+    //=================================================================================================================
+	// Undead Bandit: Assault Hunt
+	//=================================================================================================================
+	"undead_bandit_assault_hunt"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50270"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_undead_bandit/undead_bandit_assault_hunt"
+		"AbilityTextureName"			"undead_bandit_assault_hunt"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+
+        // Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"18 16 14 12"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75 85 95 105"
+
+		// Upgrades
+		//-------------------------------------------------------------------------------------------------------------
+		"HasShardUpgrade"               "1"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"base_damage"				"30 70 110 150"
+			"damage_pct"
+			{
+				"value"									"60"
+				"special_bonus_unique_undead_bandit_3"	"+15"
+			}
+			"heal"						"30"
+            "mark_duration" 			"8"
+			"mark_crit"
+			{
+				"value"									"150 175 200 225"
+				"special_bonus_unique_undead_bandit_6"	"+50"
+			} 				
+			"radius"					"200"
+			"speed"						"1000"
+			"duration"					"2 3 4 5"
+			"shard_mark_armor_reduction"
+			{
+				"value"						"-8"
+				"RequiresShard"				"1"
+			}
+        }
+    }
+
+	//=================================================================================================================
+	// Undead Bandit: Assault Hunt End
+	//=================================================================================================================
+	"undead_bandit_assault_hunt_end"	
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50275"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_undead_bandit/undead_bandit_assault_hunt_end"
+		"AbilityTextureName"			"undead_bandit_assault_hunt_end"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+		
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.0"
+ 		"AbilityCastAnimation"			"ACT_DOTA_INVALID"
+ 		"MaxLevel"						"4"
+	}
+
+    //=================================================================================================================
+	// Undead Bandit: Zero Sign
+	//=================================================================================================================
+	"undead_bandit_zero_sign"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50271"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_undead_bandit/undead_bandit_zero_sign"
+		"AbilityTextureName"			"undead_bandit_zero_sign"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+
+        // Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"21 18 15 12"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50 60 70 80"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+            "attack_count"
+			{
+				"value"									"3 4 5 6"
+				"special_bonus_unique_undead_bandit_2"	"+1"
+			}
+			"pure_damage_pct"
+			{
+				"value"									"30"
+				"special_bonus_unique_undead_bandit_5"	"+12"
+			}
+            "duration"                  "5 6 7 8"
+        }
+    }
+
+	//=================================================================================================================
+	// Undead Bandit: Banishing Kill
+	//=================================================================================================================
+	"undead_bandit_banishing_kill"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50272"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_undead_bandit/undead_bandit_banishing_kill"
+		"AbilityTextureName"			"undead_bandit_banishing_kill"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"FightRecapLevel"				"1"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"20 25 30 35"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"									"5"
+				"special_bonus_unique_undead_bandit_1"	"-1"
+			}
+            "damage_per_stack"
+			{
+				"value"									"4 5 6 7"
+				"special_bonus_unique_undead_bandit_7"	"+3"
+			}           	
+			"duration"						"4"
+        }
+    }
+
+	//=================================================================================================================
+	// Undead Bandit: Profaned Flame
+	//=================================================================================================================
+	"undead_bandit_profaned_flame"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50273"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_undead_bandit/undead_bandit_profaned_flame"
+		"AbilityTextureName"			"undead_bandit_profaned_flame"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+		"MaxLevel"						"1"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+            "status_resistance"			"33"
+			"damage_resistance"			"20"
+            "respawn_time_reduction"	"35"
+        }
+    }
+
+    //=================================================================================================================
+	// Undead Bandit: Snatch
+	//=================================================================================================================
+	"undead_bandit_snatch"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50274"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_undead_bandit/undead_bandit_snatch"
+		"AbilityTextureName"			"undead_bandit_snatch"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_VICTORY"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"80 70 60"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 175 250"
+
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+            "dmg_per_stack"		        "1.5 2.25 3"
+			"attack_speed_per_stack"	"1 1.75 2.5"
+			"boss_multiplier"			"3"
+			"active_duration"
+			{
+				"value"									"10"
+				"special_bonus_unique_undead_bandit_4"	"+2"
+			}
+			"duration"
+			{
+				"value"									"15 22 30"
+				"special_bonus_unique_undead_bandit_8"	"+8"
+			}					
+        }
+    }
+
+	//=================================================================================================================
+	// Ability: Undead Bandit Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_undead_bandit_1"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50276"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Undead Bandit Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_undead_bandit_2"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50277"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Undead Bandit Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_undead_bandit_3"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50278"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Undead Bandit Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_undead_bandit_4"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50279"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Undead Bandit Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_undead_bandit_5"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50280"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Undead Bandit Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_undead_bandit_6"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50281"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Undead Bandit Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_undead_bandit_7"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50282"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Undead Bandit Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_undead_bandit_8"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50283"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

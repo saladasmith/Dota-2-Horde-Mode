@@ -1,0 +1,118 @@
+"HeroTechies"
+{
+	//=================================================================================================================
+	// Techies: Land Mines
+	//=================================================================================================================
+	"techies_land_mines"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityChargeRestoreTime"
+			{
+				"value"								"16 13 10"
+				"special_bonus_unique_techies_3"	"-3"
+			}
+			"activation_delay"			
+			{
+				"value"								"0.5"
+				"special_bonus_unique_techies_4"	"-0.4"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Techies: Reactive Taser
+	//=================================================================================================================
+	"techies_reactive_tazer"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"19 16 13 10"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"shard_damage"	
+			{
+				"value"					"450"
+				"RequiresShard"			"1"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_MAGICAL"
+			}	
+		}
+	}
+
+	//=================================================================================================================
+	// Techies: Suicide Squad, Attack!
+	//=================================================================================================================
+	"techies_horde_suicide"
+	{
+		"ID"							"50145"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_techies/techies_horde_suicide"
+		"AbilityTextureName"			"techies_suicide"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_NORMAL_WHEN_STOLEN"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1000"
+		"AbilityCastPoint"				"1.0"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"26 22 18 14"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 125 150 175"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"			"26 22 18 14"
+				"special_bonus_unique_techies_5"	"-5"
+			}
+			"radius"				
+			{
+				"value"						"400"
+				"affected_by_aoe_increase"	"1"	
+			}
+			"damage"
+			{
+				"value"						"140 220 300 380"
+				"special_bonus_unique_techies" "+200"
+			}
+			"stun_duration"				"0.8 1.0 1.2 1.4"
+			"hp_cost"
+			{
+				"value"												"35"
+				"special_bonus_facet_techies_spleens_secret_sauce" "+15"
+				"DamageTypeTooltip"									"DAMAGE_TYPE_PURE"
+				"CalculateSpellDamageTooltip"						 "0"
+			}
+			"duration"					"0.75"
+			"jump_max_height"			"281.108"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+
+
+	//=================================================================================================================
+	// Techies: Remote Mines
+	//=================================================================================================================
+	"techies_remote_mines"
+	{
+		"AbilityCooldown"				"8.0 6.5 5.0"
+	}
+}

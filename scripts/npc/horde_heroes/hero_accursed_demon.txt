@@ -1,0 +1,474 @@
+"HeroAccursedDemon"
+{
+	//=================================================================================================================
+	// Accursed Demon: Dark Prominence
+	//=================================================================================================================
+	"accursed_demon_dark_prominence"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50222"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_accursed_demon/accursed_demon_dark_prominence"
+		"AbilityTextureName"			"accursed_demon_dark_prominence"
+		
+		// Behaviour
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+
+		// Basic Info
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"4"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"500 600 700 800"
+		"AbilityCastPoint"				"0"
+		"AbilityCastAnimation"			"ACT_DOTA_IDLE_RARE"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"11.0 9.0 7.0 5.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"10 12 14 16"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "cleave_starting_width" "150"
+            "cleave_ending_width" "600"
+            "cleave_distance" "850"
+            "cleave_damage"
+            {
+                "value" "70 100 130 160"
+                "LinkedSpecialBonus" "special_bonus_unique_accursed_demon_dark_prominence_cleave"
+                "CalculateSpellDamageTooltip" "0"
+            }
+            "bonus_damage"
+            {
+                "value" "25 50 75 100"
+                "CalculateSpellDamageTooltip" "0"
+            }
+        }
+	}
+
+	//=================================================================================================================
+	// Accursed Demon: Hellblaze
+	//=================================================================================================================
+	"accursed_demon_hellblaze"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50223"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_accursed_demon/accursed_demon_hellblaze"
+		"AbilityTextureName"			"accursed_demon_hellblaze"
+
+		// Behaviour
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Basic Info
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"MaxLevel"						"4"
+		"FightRecapLevel"				"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "damage_pct"
+            {
+                "value" "10 20 30 40"
+                "CalculateSpellDamageTooltip" "0"
+            }
+            "duration" "3.5"
+        }
+	}
+
+	//=================================================================================================================
+	// Accursed Demon: Dies Irae
+	//=================================================================================================================
+	"accursed_demon_dies_irae"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50224"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_accursed_demon/accursed_demon_dies_irae"
+		"AbilityTextureName"			"accursed_demon_dies_irae"
+
+		// Behaviour
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+
+		// Basic Info
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"MaxLevel"						"4"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"800 1000 1200 1400"
+		"AbilityCastPoint"				"0"
+		"AbilityCastAnimation"			"ACT_DOTA_IDLE_RARE"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"19.0 17.0 15.0 13.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90 105 120 135"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "delay" "0.8"
+            "mini_stun"
+            {
+                "value" "0.3"
+                "LinkedSpecialBonus" "special_bonus_unique_accursed_demon_dies_irae_stun"
+            }
+            "teleport_window" "4"
+            "damage" "75 150 225 300"
+            "radius" "325 350 375 400"
+        }
+	}
+
+	//=================================================================================================================
+	// Accursed Demon: Dies Irae Teleport
+	//=================================================================================================================
+	"accursed_demon_dies_irae_teleport"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50229"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_accursed_demon/accursed_demon_dies_irae_teleport"
+		"AbilityTextureName"			"accursed_demon_dies_irae"
+
+		// Basic Info
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+
+		// Basic Info
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"1"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0"
+		"AbilityCastAnimation"			"ACT_DOTA_ATTACK_EVENT"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "radius" "325 350 375 400"
+            "teleport_window" "4"
+        }
+	}
+
+	//=================================================================================================================
+	// Accursed Demon: Assault Mode
+	//=================================================================================================================
+	"accursed_demon_assault_mode"
+	{
+		"ID"							"50225"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_accursed_demon/accursed_demon_assault_mode"
+		"AbilityTextureName"			"accursed_demon_assault_mode"
+
+		// Behaviour
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+
+		// Basic Info
+		//-------------------------------------------------------------------------------------------------------------
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"FightRecapLevel"				"2"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.0"
+		"AbilityCastAnimation"			"ACT_DOTA_LOADOUT_RARE_STATUE"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"125 225 325"
+
+		"HasScepterUpgrade"				"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"						"90"
+				"special_bonus_scepter"		"-35"
+			}				
+			"duration"
+			{
+				"value"															"30"
+				"special_bonus_unique_accursed_demon_assault_mode_duration"		"+10"
+			}					
+			"bonus_attack_speed"		"60 120 180"
+			"bonus_move_speed"			"15 30 45"
+			"attack_interval"			"1.0 0.8 0.6"
+			"attack_radius"				"500"
+			"knockback_duration"		"0.15"
+			"knockback_distance"		"300"
+			"activation_delay"			"2.2"
+			"knockback_delay"			"1.3"
+		}
+	}
+
+	//=================================================================================================================
+	// Accursed Demon: Trillion Dark
+	//=================================================================================================================
+	"accursed_demon_trillion_dark"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50226"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_accursed_demon/accursed_demon_trillion_dark"
+		"AbilityTextureName"			"accursed_demon_trillion_dark"
+
+		// Behaviour
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+
+		// Basic Info
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"1"
+		"FightRecapLevel"				"1"
+		"HasShardUpgrade"               "1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"800"
+		"AbilityCastPoint"				"0"
+		"AbilityCastAnimation"			"ACT_DOTA_IDLE_RARE"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"22"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"120"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "5"
+            "interval" "0.1"
+            "radius" "800"
+            "attack_damage_pct"
+            {
+                "value" "20"
+                "CalculateSpellDamageTooltip" "0"
+            }
+            "heal_pct" "50"
+            "orb_speed" "1000"
+            "shard_duration_pct" "50"
+        }
+	}
+
+	//=================================================================================================================
+	// Accursed Demon: Demon Edge
+	//=================================================================================================================
+	"accursed_demon_demon_edge"
+	{
+		"ID"							"50227"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_accursed_demon/accursed_demon_demon_edge"
+		"AbilityTextureName"			"accursed_demon_demon_edge"
+
+
+		// Behaviour
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+
+		// Basic Info
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"FightRecapLevel"				"2"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1200"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time			
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"20"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "slashes" "8 16 24"
+            "path_width" "150"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Accursed Demon Special Bonus (Dark Prominence Cleave)
+	//=================================================================================================================
+	"special_bonus_unique_accursed_demon_dark_prominence_cleave"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50228"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "40"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Accursed Demon Special Bonus (Dies Irae Stun Duration)
+	//=================================================================================================================
+	"special_bonus_unique_accursed_demon_dies_irae_stun"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50230"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "2"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Accursed Demon Special Bonus (Assault Mode Max MS Increase)
+	//=================================================================================================================
+	"special_bonus_unique_accursed_demon_assault_mode_max_ms"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50231"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "1000"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Accursed Demon Special Bonus (Dies Irae Illusion)
+	//=================================================================================================================
+	"special_bonus_unique_accursed_demon_dies_irae_illusion"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50232"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "6"
+            "value_dealt" "75"
+            "value_taken" "175"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Accursed Demon Special Bonus (Dies Irae Range)
+	//=================================================================================================================
+	"special_bonus_unique_accursed_demon_dies_irae_range"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50233"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "1"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Accursed Demon Special Bonus (Assault Mode duration)
+	//=================================================================================================================
+	"special_bonus_unique_accursed_demon_assault_mode_duration"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50234"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

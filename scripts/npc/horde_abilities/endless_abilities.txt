@@ -1,0 +1,451 @@
+"EndlessAbilities"
+{
+	//-==-==-==-==-==-==-==-==-==-==-==-==-==-==-
+	//........HoardBRS Ultra skills..............
+	//-==-==-==-==-==-==-==-==-==-==-==-==-==-==-
+	//=================================================================================================================
+	// HoardBRS: Manaburn
+	//=================================================================================================================
+	"hordebrs_ultra_manaburn"
+	{
+		"BaseClass"				        "ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"antimage_mana_break"        
+		"MaxLevel"						"20"
+
+		// Unit Targeting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"particle"	"particles/generic_gameplay/generic_manaburn.vpcf"
+			"soundfile"	"soundevents/game_sounds_heroes/game_sounds_antimage.vsndevts"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "damage_per_burn" "0.6"
+            "mana_per_hit" "25 50 75 100 125 150 175 200 225 250 275 300 325 350 375 400 425 450 475 500"
+            "damage_no_mana" "0.0"
+        }
+
+		"Modifiers"
+		{
+			"modifier_mana_break_orb_datadriven"
+			{
+				"Passive"	"1"
+				"IsHidden"	"1"
+
+				"OnAttackLanded"
+				{
+					"FireSound"
+					{
+						"EffectName"	"Hero_Antimage.ManaBreak"
+						"Target"        "TARGET"
+					}
+
+					"FireEffect"
+					{
+						"EffectName"	"particles/generic_gameplay/generic_manaburn.vpcf"
+						"EffectAttachType"	"attach_hitloc"
+						"Target"        "TARGET"
+					}
+
+					"RunScript"
+					{
+						"ScriptFile"	"scripts/vscripts/heroes/hero_antimage/mana_break.lua"
+						"Function"		"ManaBreak"
+						"Target"        "TARGET"
+					}
+				}
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// HoardBRS: Pure Damage
+	//=================================================================================================================
+	"hordebrs_ultra_puredmg"
+	{
+		"BaseClass"				        "spectre_desolate"  
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilitySound"					"Hero_Spectre.Desolate"
+		
+		"MaxLevel"						"20"
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_damage"
+			{
+				"value"									"30 60 90 120 150 180 210 250 300 350 400 450 500 550 600 650 700 750 800 850"
+				"special_bonus_unique_spectre_2"		"+12"
+			}
+			"radius"
+			{
+				"value"				"0"
+				"special_bonus_unique_spectre_desolate_radius"			"=0"
+			}
+			"only_creep_allies_damage_pct"
+			{
+				"value"						"0"
+				"special_bonus_facet_spectre_forsaken"	"+40"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// HoardBRS: Armor Aura
+	//=================================================================================================================
+	"hordebrs_ultra_armor_aura"
+	{
+		"BaseClass"                     "ability_datadriven"
+		"AbilityTextureName"			"contagious_flamboyance"
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"MaxLevel"						"20"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AURA | DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitTargetTeam" 		"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType" 		"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"AOERadius"                     "%radius"
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_armor"		"5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90 95 100"    //20 levels
+			"radius"			"900"
+		}
+		
+		"Modifiers"
+		{
+			"BRS_UltraArmor_Modifier"
+			{
+				"Passive" "1"
+				"IsHidden" "1"
+				"Aura" "BRS_UltraArmor_Aura"
+				"Aura_Radius" "%radius"
+				"Aura_Teams" "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+				"Aura_Types" "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+				"Aura_ApplyToCaster"	"1"
+			}
+
+			"BRS_UltraArmor_Aura"
+			{
+				"IsDebuff" "0"
+				"IsPurgable" "0"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS" "%bonus_armor"
+				}
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// HoardBRS: Magic Resistance Reducing Aura
+	//=================================================================================================================
+	"hordebrs_ultra_magic_amp_aura"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"						"ability_datadriven"
+		"AbilityTextureName"			"rubick_spell_amp"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityUnitTargetTeam" "DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType" "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"MaxLevel"						"20"
+		"AOERadius"                     "%null_radius"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"null_radius"			    "900"
+			"amp_amount"				"-10 -20 -30 -40 -50 -60 -70 -80 -90 -100 -110 -120 -130 -140 -150 -160 -170 -180 -190 -200"       // 20 levels
+		}
+
+		"Modifiers"
+		{
+			"horde_aura_amp_null"
+			{
+				"IsHidden"				"1"
+				"Passive"				"1"
+				"Aura"					"horde_amp_null"
+				"Aura_Radius"			"%null_radius"
+				"Aura_Teams"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+				"Aura_Types"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+				"Aura_ApplyToCaster"	"0"
+			}
+
+			"horde_amp_null"
+			{
+				"IsDebuff" "1"
+				"IsPurgable" "0"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS" "%amp_amount"
+				}
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// HoardBRS: Damage Reduce
+	//=================================================================================================================
+	"hordebrs_reduce_dmg"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				        "ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitTargetTeam" 		"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType" 		"DOTA_UNIT_TARGET_ALL"
+		"AbilityTextureName"			"bristleback_bristleback"
+		"MaxLevel"						"20"
+
+		"AbilityValues"
+		{
+			"bonus_damage_pct"			"-5 -10 -15 -20 -22 -25 -28 -30 -32 -35 -37 -40 -43 -45 -47 -50 -52 -55 -56 -60"       //20 levels "-3 -5 -8 -10 -13 -15 -18 -20 -23 -25 -28 -30 -33 -35 -38 -40 -43 -45 -48 -50" //
+		}
+
+		"Modifiers"
+		{
+			"modifier_hordebrs_reduce_dmg"
+			{
+				"Passive" "1"
+				"isHidden" "1"
+				"IsBuff"	"1"
+				"IsPurgable" "0"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE"	"%bonus_damage_pct"
+				}
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// HoardBRS: Attack Speed Aura
+	//=================================================================================================================
+	"hordebrs_attackspeed_aura"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				        "ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType" 		"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"AbilityTextureName"			"beastmaster_inner_beast"
+		"MaxLevel"						"20"
+		"AOERadius"                     "%radius"
+
+		// Casting
+		"AbilityValues"
+		{
+			"radius"				"900"
+			"bonus_attack_speed"	"15 30 45 60 75 90 105 120 135 150 165 180 195 210 225 240 255 270 285 300"   //20 levels
+		}
+
+		"Modifiers"
+		{
+			"horde_modifier_inner_beast"
+			{
+				"IsHidden"			"1"
+				"Passive" "1"
+				"Aura"          	"horde_modifier_inner_beast_buff"
+				"Aura_Radius"   	"%radius"
+				"Aura_Teams"    	"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+				"Aura_Types"    	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				"Aura_ApplyToCaster"	"1"
+			}
+
+			"horde_modifier_inner_beast_buff"
+			{
+				"IsDebuff"			"0"
+				"IsPurgable" 		"0"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT" "%bonus_attack_speed"
+				}
+			}
+		}
+	}
+
+
+	//=================================================================================================================
+	// HoardBRS: Attack Speed Slow Aura
+	//=================================================================================================================
+	"hordebrs_attackspeed_slow_aura"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"BaseClass"				        "ability_datadriven"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityTextureName"			"omniknight_degen_aura"
+		"MaxLevel"						"15"
+		"AOERadius"                     "%radius"
+
+		// Casting
+		"AbilityValues"
+		{
+			"radius"					"1000"
+			"bonus_attack_speed"		"-25 -50 -75 -100 -125 -150 -175 -200 -225 -250 -275 -300 -325 -350 -375 -400 -425 -450 -475 -500"  //20 levels
+		}
+
+		"Modifiers"
+		{
+			"modifier_hordebrs_attackspeed_slow_aura"
+			{
+				"Passive"			"1"
+				"IsHidden"			"1"
+				"IsPurgable"        "0"
+
+				"Aura"          	"modifier_hordebrs_attackspeed_slow"
+				"Aura_Radius"   	"%radius"
+				"Aura_Teams"    	"DOTA_UNIT_TARGET_TEAM_ENEMY"
+				"Aura_Types"    	"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+				"Aura_ApplyToCaster"	"0"
+
+			}
+
+			"modifier_hordebrs_attackspeed_slow"
+			{
+				"IsDebuff" "1"
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT" "%bonus_attack_speed"
+				}
+			}
+		}
+	}
+
+
+	//=================================================================================================================
+    // Roshan: Bash (Endless)
+    //=================================================================================================================
+    "roshan_endless_bash"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50181"
+        "BaseClass"                     "roshan_bash"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bash_chance"
+			{
+				"value" "15"
+			}
+			"bonus_damage"
+			{
+				"value" "50"
+			}
+			"stun_duration"
+			{
+				"value" "0.825"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+    }
+
+
+    //=================================================================================================================
+    // Slardar: Bash of the Deep (Endless)
+    //=================================================================================================================
+    "slardar_endless_bash"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50182"
+        "BaseClass"                     "slardar_bash"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"AbilitySound"					"Hero_Slardar.Bash"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportBonus"		"25"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_damage"			
+			{
+				"value"								"50 100 150 200"
+				"special_bonus_unique_slardar_2"	"+50"
+			}
+			"duration"				"0.65"
+			"attack_count"			"3"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+    }
+
+    //=================================================================================================================
+    // Spirit Breaker: Greater Bash (Endless)
+    //=================================================================================================================
+    "spirit_breaker_endless_greater_bash"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50183"
+        "BaseClass"                     "spirit_breaker_greater_bash"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"AbilitySound"					"Hero_Spirit_Breaker.GreaterBash"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"1.5 1.5 1.5 1.5"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportBonus"	"40"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"chance_pct"			
+			{
+				"value"	"17"
+				"special_bonus_unique_spirit_breaker_1" "+17"
+			}
+			"damage"				
+			{
+				"value"	"25 30 35 40"
+				"special_bonus_unique_spirit_breaker_3" "+25"
+			}
+			"duration"				"0.9"
+			"knockback_duration"	"0.5"
+			"knockback_distance"	"143 152 158 162"
+			"knockback_height"		"50 50 50 50"
+			"bonus_movespeed_pct"	"17"
+			"movespeed_duration"	"3.0 3.0 3.0 3.0"
+			"creep_multiplier"		"1.3"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+    }
+}

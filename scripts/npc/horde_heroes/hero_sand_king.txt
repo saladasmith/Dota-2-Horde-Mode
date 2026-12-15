@@ -1,0 +1,90 @@
+"HeroSandKing"
+{
+	//=================================================================================================================
+	// Ability: Sand King Burrowstrike
+	//=================================================================================================================
+	"sandking_burrowstrike"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+
+		"AbilityDamage"					"140 220 300 380"
+	}
+
+	//=================================================================================================================
+	// Sand King: Burrowstrike
+	//=================================================================================================================
+	"sandking_horde_burrowstrike"
+	{
+		"ID"							"50125"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_sand_king/sandking_horde_burrowstrike"
+		"AbilityTextureName"			"sandking_burrowstrike"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"110 120 130 140"
+		
+		"AbilityDamage"					"140 220 300 380"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"								"14 13 12 11"
+				"special_bonus_unique_sand_king_7"	"-3"
+			}
+			"AbilityCastRange"
+			{
+				"value"								"550 625 700 775"
+				"special_bonus_unique_sand_king_8"	"+200"
+			}
+			"burrow_width"		
+			{
+				"value"						"150"
+				"affected_by_aoe_increase"	"1"
+			}
+			"burrow_duration"	
+			{
+				"value"												"1.2 1.4 1.6 1.8"
+			}
+			"burrow_speed"		"2000"
+			"burrow_anim_time"	"0.52"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Ability: Sand King Epicenter
+	//=================================================================================================================
+	"sandking_epicenter"
+	{		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"		"80 70 60"
+			}
+			"epicenter_damage"	
+			{
+				"value"							"120 140 160"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"shard_interval"				"2.0"
+		}
+	}
+}

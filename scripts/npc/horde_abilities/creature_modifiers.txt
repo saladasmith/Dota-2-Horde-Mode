@@ -1,0 +1,241 @@
+"Creature_modifiers"
+{
+
+	//=================================================================================================================
+	// Creature: Corruption Modifier
+	//=================================================================================================================
+	"creature_corruption"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50019"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/modifiers/creature_corruption"
+		"AbilityTextureName"			"creature_corruption"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "armor_reduction" "10"
+            "magic_resist_reduction" "20"
+        }
+	}
+	
+
+	//=================================================================================================================
+	// Creature: Stupor Modifier
+	//=================================================================================================================
+	"creature_stupor"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50020"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/modifiers/creature_stupor"
+		"AbilityTextureName"			"creature_stupor"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "mana_regen_penalty" "2"
+            "spell_amp_penalty" "20"
+        }
+	}
+
+
+	//=================================================================================================================
+	// Creature: Apathy Modifier
+	//=================================================================================================================
+	"creature_apathy"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50021"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/modifiers/creature_apathy"
+		"AbilityTextureName"			"creature_apathy"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "attackspeed_penalty_pct" "20"
+            "movespeed_penalty_pct" "20"
+            "turn_rate_penalty_pct" "60"
+            "cast_time_penalty_pct" "60"
+        }
+	}
+
+
+	//=================================================================================================================
+	// Creature: Frenzy Modifier
+	//=================================================================================================================
+	"creature_frenzy"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50022"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/modifiers/creature_frenzy"
+		"AbilityTextureName"			"creature_frenzy"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "bonus_attack_speed" "30"
+            "bonus_move_speed_pct" "25"
+            "bonus_lifesteal" "13"
+        }
+	}
+
+
+	//=================================================================================================================
+	// Creature: Blight Modifier
+	//=================================================================================================================
+	"creature_blight"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50023"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/modifiers/creature_blight"
+		"AbilityTextureName"			"undying_decay"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "health_drain" "2"
+            "heal_reduce_pct" "30"
+            "tick_rate" "0.2"
+        }
+	}
+
+
+	//=================================================================================================================
+	// Creature: Darkness Modifier
+	//=================================================================================================================
+	"creature_darkness"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50024"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/modifiers/creature_darkness"
+		"AbilityTextureName"			"night_stalker_darkness"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "aura_radius" "800"
+            "vision_penalty_day" "1400"
+            "vision_penalty_night" "400"
+            "miss_chance" "20"
+        }
+	}
+
+	//=================================================================================================================
+	// Creature: Cold Heart Modifier
+	//=================================================================================================================
+	"creature_cold_heart"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50025"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/modifiers/creature_cold_heart"
+		"AbilityTextureName"			"creature_cold_heart"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "shield_pct" "15"
+            "shield_min_value" "200"
+            "explosion_radius" "800"
+            "frozen_duration" "1"
+            "on_hit_chance" "10"
+            "on_hit_duration" "50"
+        }
+	}
+	
+	//=================================================================================================================
+	// Creature: Mortal Strike Modifier
+	//=================================================================================================================
+	"creature_mortal_strike"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"                            "50026"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"units/modifiers/creature_mortal_strike"
+		"AbilityTextureName"			"creature_mortal_strike"
+		
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "bonus_damage_pct" "28"
+            "crit_chance" "25"
+            "crit_multiplier" "200"
+            "armor_reduction" "5"
+        }
+	}
+}

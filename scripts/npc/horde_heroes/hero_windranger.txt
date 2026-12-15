@@ -1,0 +1,96 @@
+"HeroWindranger"
+{
+	//=================================================================================================================
+	// Windrunner: Powershot
+	//=================================================================================================================
+	"windrunner_powershot"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage_reduction"		
+			{
+				"value"									"15"
+				"special_bonus_unique_windranger_3"		"-7"
+				"CalculateSpellDamageTooltip"			"0"
+				"DamageTypeTooltip"						"DAMAGE_TYPE_NONE"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Windrunner: Shackleshot
+	//=================================================================================================================
+	"windrunner_shackleshot"
+	{
+		"AbilityValues"
+        {
+            "shackle_count" "3 5 7 9"
+        }
+	}
+
+	//=================================================================================================================
+	// Windrunner: Focus Fire
+	//=================================================================================================================
+	"windrunner_focusfire"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"50 40 30"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"focusfire_damage_reduction"	
+			{
+				"value"									"-30 -25 -20"
+				"special_bonus_unique_windranger_8"		"+12"
+			}
+
+			"duration_increase_per_kill"
+			{
+				"special_bonus_facet_windrunner_whirlwind"
+				{
+					"special_bonus_unique_windranger_2"		"+2"
+				}
+			}
+			"cooldown_reduction_per_kill"
+			{
+				"special_bonus_unique_windranger_2"		"+15"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Windrunner: Gale Force (shard)
+	//=================================================================================================================
+	"windrunner_gale_force"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"25"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"			"10"
+		}
+	}
+
+
+	//=================================================================================================================
+	// Windrunner: Focus Fire CD Talent Fix
+	//=================================================================================================================
+	"windrunner_focusfire_cooldown_talent"
+	{
+		"ID"						"50211"
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/hero_windrunner/windrunner_focusfire_cooldown_talent"
+		"AbilityTextureName"		"windrunner_focusfire"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"MaxLevel"					"1"
+	}
+}

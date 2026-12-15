@@ -1,0 +1,42 @@
+-- Latest ability ID: 50316
+-- Latest item ID: x
+
+
+
+
+[h1]Update v2.36 - Part 4[/h1]
+• Join us on [url=https://discord.gg/WppZJ4n34p]Discord[/url].
+• Support the game on [url=https://ko-fi.com/dotahordemode]Ko-Fi[/url]!
+• Read the [url=https://steamcommunity.com/workshop/filedetails/discussion/2087457643/2245553353030910684/]Patch notes[/url].
+
+-- Heroes --
+*/ Applied the recent changes (along with adjustments) for heroes from Nature's Prophet down to XXX (Alphabetically)
+
+- Naga Siren -
+*/ Reverted Song of the Siren's duration change. (Back to 7s)
+
+- Nature's Prophet -
+*/ Teleportation barrier increased from 70/130/190/250 to 150/250/350/450, duration increased from 15s to 30s.
+*/ Force of Nature cooldown reduced from 45/40/35/30s to 30s.
+
+- Necrophos -
+*/ Reduced Reaper's Scythe cooldown from 100/90/80s to 80/70/60s.
+*/ Reduced Death Seeker's (Shard Ability) cooldown from 19s to 13s.
+
+- Night Stalker -
+*/ Added Aghanim's Shard: Increases radius by 400 and removes cast point.
+
+- Outworld Destroyer -
+*/ Arcane Orb cooldown reduced from 6/4/2/0s to 4.5/3/1.5/0s.
+
+- Riki -
+*/ Tricks of the Trade Scepter upgrade attack count increased from +2 to +4.
+
+- Shadow Fiend -
+*/ Necromastery's Damage per soul increased from 1.35 + 0.15 per level to 1.35 + 0.2 per level.
+
+- Shadow Shaman -
+*/ Aghanim's Scepter reworked: Shackles creates 1 Serpent Ward per enemy. Increases Shackles cast range by 150. Lasts 4 seconds.
+*/ Shackles cooldown rescaled from 16/14/12/10s to 14/13/12/11.
+
+- Silencer -

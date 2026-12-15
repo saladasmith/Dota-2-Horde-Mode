@@ -1,0 +1,293 @@
+"HeroMirana"
+{
+	//=================================================================================================================
+	//  Celestial Quiver
+	//=================================================================================================================
+	"mirana_celestial_quiver"
+	{		
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCharges"					
+			{
+				"value"							"2"
+				"hero_levelup"					"+1"
+				"levelup_interval"				"7"
+			}
+			"bonus_damage"					
+			{				
+				"value"												"40"
+				"hero_levelup"					    				"+8"
+				"special_bonus_unique_mirana_quiver_damage" 		"+40"
+			}
+			"quiver_restore"
+			{
+				"value"					"0"
+				"special_bonus_shard"	"+3"
+			}
+		}
+	}
+	
+	//=================================================================================================================
+	// Mirana: Arrow (sacred arrow)
+	//=================================================================================================================
+	"mirana_horde_arrow"
+	{
+		"ID"							"50105"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_mirana/mirana_horde_arrow"
+		"AbilityTextureName"			"mirana_arrow"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+
+        "HasScepterUpgrade"             "1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"3000"
+		"AbilityCastPoint"				"0.5 0.5 0.5 0.5"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDuration"				"3.11 3.11 3.11 3.11"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"60 150 240 330"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"						"19 18 17 16"
+			}
+			"arrow_speed"		"900.0"
+			"arrow_width"		
+			{
+				"value"		"115"
+			}
+			"arrow_range"		"3000"
+			"arrow_max_stunrange"	"1500"
+			"arrow_min_stun"	"0.01"
+			"arrow_max_stun"	"2.6 3.4 4.2 5.0"
+			"arrow_bonus_damage"	"150 160 170 180"
+			"arrow_vision"
+			{
+				"value"						"400"
+				"affected_by_aoe_increase"	"1"
+			}
+			"scepter_radius"		
+			{
+				"value"	"500"
+				"affected_by_aoe_increase"	"1"
+			}
+			"scepter_starstorm_target_pct"		
+			{
+				"value"		"80"
+			}
+			"extra_arrows"
+			{
+				"special_bonus_unique_mirana_2"			"+2"
+			}
+			"extra_arrows_angle"
+			{
+				"special_bonus_unique_mirana_2"			"+25"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Ability: Mirana Moonlight Shadow
+	//=================================================================================================================
+	"holdout_mirana_shadow"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50106"
+		"BaseClass"						"ability_datadriven"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"FightRecapLevel"				"2"
+		"AbilityTextureName"			"mirana_invis"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"			"soundevents/game_sounds_heroes/game_sounds_mirana.vsndevts"
+			"particle"			"particles/units/heroes/hero_mirana/mirana_moonlight_cast.vpcf"
+			"particle"			"particles/units/heroes/hero_mirana/mirana_moonlight_owner.vpcf"
+			"particle"			"particles/units/heroes/hero_mirana/mirana_moonlight_ray.vpcf"
+		}
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.5 0.5 0.5"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"90 75 60"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "6 7 8"
+            "bonus_evasion" "100"
+        }
+
+		"OnAbilityPhaseStart"
+		{
+			"FireEffect"
+			{
+				"EffectName"	"particles/units/heroes/hero_mirana/mirana_moonlight_cast.vpcf"
+				"EffectAttachType"	"follow_origin"
+				"Target"		"CASTER"
+			}
+		}
+
+		"OnSpellStart"
+		{
+			"ActOnTargets"
+			{
+				"Target"
+				{
+					"Center" "CASTER"
+					"Radius" "GLOBAL"
+					"Teams" "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+					"Types" "DOTA_UNIT_TARGET_HERO"
+				}
+
+				"Action"
+				{
+					"ApplyModifier"
+					{
+						"ModifierName"	"modifier_moonlight_datadriven"
+						"Target"		"TARGET"
+					}
+
+					"FireEffect"
+					{
+						"EffectName"	"particles/units/heroes/hero_mirana/mirana_moonlight_ray.vpcf"
+						"EffectAttachType"	"follow_origin"
+						"Target"		"TARGET"
+					}
+				}
+			}
+
+			"FireSound"
+			{
+				"EffectName"	"Ability.MoonlightShadow"
+				"Target"		"CASTER"
+			}
+		}
+
+
+		"Modifiers"
+		{
+			"modifier_moonlight_datadriven"
+			{
+				"Duration"	"%duration"
+
+				"EffectName"	"particles/units/heroes/hero_mirana/mirana_moonlight_owner.vpcf"
+				"EffectAttachType"	"follow_overhead"
+
+				"Properties"
+				{
+					"MODIFIER_PROPERTY_EVASION_CONSTANT"	"%bonus_evasion"
+				}
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Mirana Leap
+	//=================================================================================================================
+	"mirana_leap"
+	{
+		"AbilityChargeRestoreTime"		"30 25 20 15"
+	}
+
+	//=================================================================================================================
+	// Ability: Mirana Starfall
+	//=================================================================================================================
+	"mirana_starfall"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"	 
+			{
+				"value"							"100 160 240 340"
+				"special_bonus_unique_mirana_7"	"+250"						
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Mirana: Moonlight Shadow
+	//=================================================================================================================
+	"mirana_horde_invis"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50190"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_mirana/mirana_horde_invis"
+		"AbilityTextureName"			"mirana_invis"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES"
+		"FightRecapLevel"				"2"
+		"AbilitySound"					"Ability.MoonlightShadow"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0.5 0.5 0.5"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"125"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"			"90.0 75.0 60.0"
+				"special_bonus_unique_mirana_4"			"-20"				
+			}
+			"duration"				"6 7 8"
+			"bonus_movement_speed"		"9 12 15"
+			"bat_reduction"			"20"
+			"evasion"		
+			{
+				"value"			"50"
+				"special_bonus_unique_mirana_5"		"+20"
+			}
+		}
+	}
+}

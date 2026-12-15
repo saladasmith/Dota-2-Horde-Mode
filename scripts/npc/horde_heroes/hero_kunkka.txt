@@ -1,0 +1,202 @@
+"HeroKunkka"
+{
+	//=================================================================================================================
+	// Kunkka: Tidebringer
+	//=================================================================================================================
+	"kunkka_tidebringer"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage_bonus"				
+			{
+				"value"			"40 70 100 130"
+				"special_bonus_unique_kunkka_2"		"+60"
+			}
+			"AbilityCooldown"				
+			{
+				"value"												"12.0 9.0 6.0 3.0"
+				"special_bonus_unique_kunkka_tidebringer_charges"	"=0.1"
+			}
+			"AbilityCharges"		
+			{
+				"value"												"0"
+				"special_bonus_unique_kunkka_tidebringer_charges"	"+2"
+			}
+			"AbilityChargeRestoreTime"		
+			{
+				"value"												"0"
+				"special_bonus_unique_kunkka_tidebringer_charges"	"=3"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Kunkka: X Marks the Spot (Lua version)
+	//=================================================================================================================
+	"kunkka_x_marks_the_spot_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50094"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_kunkka/kunkka_x_marks_the_spot_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		"AbilityTextureName"			"kunkka_x_marks_the_spot"
+		"MaxLevel"						"4"
+		"LevelsBetweenUpgrades"			"2"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"550 700 850 1000"
+		"AbilityCastPoint"				"0.4"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"20 16 12 8"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_kunkka.vsndevts"
+		}
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"					"3.0"
+			"allied_duration"	"6.0"
+			"ally_ms"	
+			{
+				"value"		"0"
+			}
+			"sec_duration"				"1 2 3 4"
+			"mark_radius"
+			{
+				"value"						"225 250 275 300"
+				"affected_by_aoe_increase"	"1"
+			}
+			"rum_allies_radius"
+			{
+				"value"						"0"
+				"special_bonus_facet_kunkka_grog"	"+400"
+				"affected_by_aoe_increase"	"1"
+			}
+			"buff_duration"					// rum buff, must be named buff_duration
+			{
+				"value"						"0"
+				"special_bonus_facet_kunkka_grog"	"+3"
+			}
+			"movespeed_bonus"				"15"
+			"ghostship_absorb"
+			{
+				"value"						"35"
+				"special_bonus_unique_kunkka_rum"	"+15"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Kunkka: Return (Lua version)
+	//=================================================================================================================
+	"kunkka_return_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50095"
+		"BaseClass"						"ability_lua"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"ScriptFile"				"heroes/hero_kunkka/kunkka_x_marks_the_spot_lua"
+		"AbilityTextureName"			"kunkka_return"
+		"MaxLevel"						"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_3"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"1.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+	}
+
+
+	//=================================================================================================================
+	// Kunkka: Torrent
+	//=================================================================================================================
+	"kunkka_torrent"
+	{		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"torrent_damage"
+			{
+				"value"								"100 185 270 355"
+				"special_bonus_unique_kunkka_7"		"+30%"
+			}
+		}		
+	}
+
+	//=================================================================================================================
+	// Kunkka: Torrent Storm ( scepter ability )
+	//=================================================================================================================
+	"kunkka_torrent_storm"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"35"
+	}
+
+	//=================================================================================================================
+	// Kunkka: Tidal Wave( shard ability )
+	//=================================================================================================================
+	"kunkka_tidal_wave"
+	{		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"10"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"		"400"
+		}
+	}
+
+	//=================================================================================================================
+	// Kunkka: Ghostship
+	//=================================================================================================================
+	"kunkka_ghostship"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"				"60 50 40"
+			}
+		}
+	}
+}

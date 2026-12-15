@@ -1,0 +1,122 @@
+"HeroPudge"
+{
+	//=================================================================================================================
+	// Pudge: Meat Hook
+	//=================================================================================================================
+	"pudge_horde_meat_hook"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50191"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_pudge/pudge_horde_meat_hook"
+		"AbilityTextureName"			"pudge_meat_hook"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Pudge.AttackHookExtend"
+		"HasShardUpgrade"			"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"120"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCastRange"								
+			{
+				"value"						"1300"
+				"special_bonus_facet_pudge_flayers_hook"	"+15%"
+			}
+			"damage"
+			{
+				"value"									"150 220 290 360"
+				"special_bonus_facet_pudge_flayers_hook"	"=80 =120 =160 =200"
+				"special_bonus_unique_pudge_7"			"+150"
+			}
+			"damage_multiplier"		"50"
+			"strength_multiplier"	"75"
+			"max_units"				"2 4 6 8"
+			"hook_speed"			"1600.0"
+			"hook_width"			"100"
+			"vision_radius"			"500"
+			"vision_duration"		"4"
+			"distance_to_damage"
+			{
+				"special_bonus_shard" "20"				
+			}
+			"min_distance_damage"
+			{
+				"special_bonus_shard" "10"
+			}
+			"cooldown_reduction_pct_allied_hook"
+			{
+				"special_bonus_shard"	"50"
+			}
+			"AbilityCooldown"				
+			{
+				"value"								"18 16 14 12"
+				"special_bonus_unique_pudge_5"		"-4"
+			}
+			"self_stun_duration_percent"
+			{
+				"value"									"0.65"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Ability: Pudge Flesh Heap
+	//=================================================================================================================
+	"pudge_flesh_heap"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"18 16 14 12"
+	}
+
+	//=================================================================================================================
+	// Pudge: Flesh Heap
+	//=================================================================================================================
+	"pudge_horde_flesh_heap"
+	{
+		"ID"							"50118"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_pudge/pudge_horde_flesh_heap"
+		"AbilityTextureName"			"pudge_flesh_heap"
+
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"MaxLevel"						"4"
+		"Innate"						"1"
+		"DependentOnAbility"			"pudge_dismember"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"flesh_heap_strength_buff_amount"
+			{
+				"value"							"0.2"
+				"special_bonus_unique_pudge_1"	"x1.5"
+			}
+			"flesh_heap_range"		
+			{
+				"value"						"900"
+				"affected_by_aoe_increase"	"1"
+			}
+			"max_stacks"						"250 500 750 1000"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+}

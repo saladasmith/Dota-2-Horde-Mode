@@ -1,0 +1,165 @@
+"HeroLegionCommander"
+{
+	//=================================================================================================================
+	// Legion Commander: Overwhelming Odds
+	//=================================================================================================================
+	"legion_commander_horde_overwhelming_odds"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50301"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_legion_commander/legion_commander_horde_overwhelming_odds"
+		"AbilityTextureName"			"legion_commander_overwhelming_odds"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_PSEUDO_QUEUE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_LegionCommander.Overwhelming.Location"
+		"HasShardUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90 105 120 135"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{			
+			"damage"				"40 70 100 130"
+			"damage_per_unit"		"14 16 18 20"
+			"damage_per_hero"		
+			{
+				"value"				"40 70 100 130"
+				"special_bonus_unique_legion_commander_4"	"+35"
+			}
+			"bonus_attack_speed"		"50 75 100 125"
+			"duration"					"6.0"
+			"radius"				
+			{
+				"value"		"600"
+				"special_bonus_shard"		"+100"
+				"affected_by_aoe_increase"	"1"
+			}	
+			"slow_duration"				"0.3"
+			"movement_slow"				"100"
+			"AbilityCooldown"
+			{
+				"value"						"18 17 16 15"
+				"special_bonus_unique_legion_commander_9"		"-2"
+			}
+			"shield_per_damage_pct"
+			{
+				"special_bonus_shard"	"+50"
+				"RequiresShard"		"1"
+			}
+			"shield_duration"
+			{
+				"special_bonus_shard"	"+6"
+				"RequiresShard"		"1"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Legion Commander: Moment of Courage
+	//=================================================================================================================
+	"legion_commander_moment_of_courage"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"1.5 1.2 1.0 0.8 0.6"
+	}
+
+	//=================================================================================================================
+	// Legion Commander: Duel
+	//=================================================================================================================
+	"legion_commander_horde_duel"
+	{
+		"ID"							"50096"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_legion_commander/legion_commander_horde_duel"
+		"AbilityTextureName"			"legion_commander_duel"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"2"
+
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75 75 75"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"				
+			{
+				"value"													"4 5 6"		
+				"special_bonus_unique_legion_commander_duel_duration"	"+1.0"
+			}
+			"AbilityCastRange"		
+			{
+				"value"					"200 250 300"
+			}	
+			"reward_damage"			
+			{
+				"value"						"10 12 14"
+			}
+			"trigger_pta_on_victory"
+			{
+				"value"					"0"
+				"special_bonus_scepter"	"+1"
+			}
+			"assist_reward_damage"
+			{
+				"value"			"0"
+				"special_bonus_facet_legion_commander_spoils_of_war"	"5 6 7"				
+			}
+			"victory_range"				"600"
+			"AbilityCooldown"	
+			{
+				"value"					"60 55 50"
+			}
+
+			"global_duel"
+			{
+				"special_bonus_unique_legion_commander_global_duel"	"+1"
+			}
+		}
+	}
+
+
+	//=================================================================================================================
+	// Ability: Legion Commander Special Bonus (Global Duel + Blink)
+	//=================================================================================================================
+	"special_bonus_unique_legion_commander_global_duel"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50315"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

@@ -1,0 +1,147 @@
+"HeroMagnus"
+{
+	//=================================================================================================================
+	// Magnataur: Shockwave
+	//=================================================================================================================
+	"magnataur_shockwave"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"shock_damage"				
+			{
+				"value"			"100 180 260 340"				
+				"special_bonus_unique_magnus"	"+125"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Magnataur: Empower
+	//=================================================================================================================
+	"magnataur_empower"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"cleave_damage_pct"
+			{
+				"value"							"25 30 35 40"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Magnataur: Skewer
+	//=================================================================================================================
+	"magnataur_horde_skewer"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50101"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"magnataur_skewer"
+		"ScriptFile"					"heroes/hero_magnus/magnataur_horde_skewer"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Magnataur.Skewer.Cast"
+		"HasShardUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80 80 80 80"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"								"14 13 12 11"
+				"special_bonus_unique_magnus_7"		"-3"
+			}
+			"skewer_speed"			"900"
+			"AbilityCastRange"
+			{
+				"value"							"800 900 1000 1100"
+				"special_bonus_shard" 			"+300"
+			}
+			"slow_pct"				"20 30 40 50"
+			"skewer_radius"				
+			{
+				"value"		"145"
+				"affected_by_aoe_increase"	"1"
+			}
+			"slow_duration"			
+			{
+				"value"										"3.25"
+				"special_bonus_unique_magnus_6"				"+1.25"
+			}
+			"skewer_damage"			"95 165 240 325"
+			"damage_distance_pct"
+			{
+				"special_bonus_unique_magnus_skewer_damage_distance"			"+15"
+			}
+			"tree_radius"				
+			{
+				"value"			"200"
+				"affected_by_aoe_increase"	"1"
+			}			
+			"strength_per_stack"
+			{
+				"special_bonus_shard"	"+3"
+			}
+			"stack_duration"
+			{
+				"special_bonus_shard"	"+20"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+
+	//=================================================================================================================
+	// Magnataur: Reverse Polarity
+	//=================================================================================================================
+	"magnataur_reverse_polarity"
+	{
+		"AbilityCastRange"				"650 850 1050"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"						"100 90 80"
+				"special_bonus_facet_magnataur_reverse_reverse_polarity"		"=80 =70 =60"				
+			}
+			"pull_radius"					
+			{
+				"value"							"650 850 1050"
+				"affected_by_aoe_increase"		"1"
+				"special_bonus_facet_magnataur_reverse_reverse_polarity"		"-100%"				
+			}
+			"polarity_damage"				
+			{
+				"value"							"300 600 900"
+				"CalculateSpellDamageTooltip" 	"1"
+			}
+			"hero_stun_duration"
+			{
+				"value"					"2.75 3.25 3.75"
+				"special_bonus_unique_magnus_5"	"+1"
+			}
+		}
+	}
+}

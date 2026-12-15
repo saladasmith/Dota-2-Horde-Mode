@@ -1,0 +1,236 @@
+"Radiant_Upgrades"
+{
+	//=================================================================================================================
+	// Barracks Upgrade: Creep Attributes
+	//=================================================================================================================
+	"item_upgrade_creep_attribute"
+	{
+		"ID"						"20120"
+		"BaseClass"					"item_lua"
+		"ScriptFile"				"items/upgrades/item_upgrade_creep_attribute"
+		"AbilityTextureName"		"creep_enhancer"
+
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_SUPPRESS_ASSOCIATED_CONSUMABLE"
+		"AbilityUnitTargetTeam"		"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+
+		"ItemCost"					"600"
+		"ItemQuality"				"consumable"
+		"ItemPermanent"				"0"
+		"IsTempestDoubleClonable"	"0"
+		"ItemInitialCharges" 		"1"
+		"ItemDisplayCharges" 		"1"
+		"ItemRequiresCharges" 		"1"
+		"ItemStackable" 			"1"
+
+		"AbilityCastRange"			"1200"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "damage_lvl" "10"
+            "attack_speed_lvl" "8"
+            "armor_lvl" "4"
+            "magic_res_lvl" "5"
+            "health_lvl" "150"
+            "block_lvl" "10"
+        }
+
+	}
+
+	//=================================================================================================================
+	// Barracks Upgrade: Creep Count
+	//=================================================================================================================
+	"item_upgrade_creep_count"
+	{
+		"ID"						"20121"
+		"BaseClass"					"item_lua"
+		"ScriptFile"				"items/upgrades/item_upgrade_creep_count"
+		"AbilityTextureName"		"creep_numbers"
+
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_SUPPRESS_ASSOCIATED_CONSUMABLE"
+		"AbilityUnitTargetTeam"		"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+
+
+		"ItemCost"					"350"
+		"ItemQuality"				"consumable"
+		"ItemPermanent"				"0"
+		"IsTempestDoubleClonable"	"0"
+		"ItemInitialCharges" 		"1"
+		"ItemDisplayCharges" 		"1"
+		"ItemRequiresCharges" 		"1"
+		"ItemStackable" 			"1"
+
+		"AbilityCastRange"			"1200"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "max_lvl" "1"
+            "extra_lvl" "1"
+        }
+
+	}
+
+
+	//=================================================================================================================
+	// Tower Upgrade: Multi-Shot
+	//=================================================================================================================
+	"item_upgrade_multishot"
+	{
+		"ID"						"20122"
+		"BaseClass"					"item_lua"
+		"ScriptFile"				"items/upgrades/item_upgrade_multishot"
+		"AbilityTextureName"		"radiant_multi_shot"
+
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_SUPPRESS_ASSOCIATED_CONSUMABLE"
+		"AbilityUnitTargetTeam"		"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+
+
+		"ItemCost"					"650"
+		"ItemQuality"				"consumable"
+		"ItemPermanent"				"0"
+		"IsTempestDoubleClonable"	"0"
+		"ItemInitialCharges" 		"1"
+		"ItemDisplayCharges" 		"1"
+		"ItemRequiresCharges" 		"1"
+		"ItemStackable" 			"1"
+
+		"ItemStockInitial"			"0"
+		"ItemStockMax"				"24"
+		"ItemStockTime"				"60.0"			  
+		"ItemInitialStockTime"		"180.0"
+
+
+		"AbilityCastRange"			"1200"
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "extra_lvl" "3"
+        }
+
+	}
+
+	//=================================================================================================================
+	// Tower Upgrade: Tower Attributes
+	//=================================================================================================================
+	"item_upgrade_tower_attribute"
+	{
+		"ID"						"20123"
+		"BaseClass"					"item_lua"
+		"ScriptFile"				"items/upgrades/item_upgrade_tower_attribute"
+		"AbilityTextureName"		"tower_enhance"
+
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_SUPPRESS_ASSOCIATED_CONSUMABLE"
+		"AbilityUnitTargetTeam"		"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+
+
+		"ItemCost"					"400"
+		"ItemQuality"				"consumable"
+		"ItemPermanent"				"0"
+		"IsTempestDoubleClonable"	"0"
+		"ItemInitialCharges" 		"1"
+		"ItemDisplayCharges" 		"1"
+		"ItemRequiresCharges" 		"1"
+		"ItemStackable" 			"1"
+
+		"AbilityCastRange"			"1200"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "armor_lvl" "4"
+            "health_lvl" "100"
+            "regen_lvl" "0.1"
+            "damage_lvl" "20"
+            "speed_lvl" "20"
+        }
+
+	}
+
+	//=================================================================================================================
+	// Tower Upgrade: Tower's Blessing
+	//=================================================================================================================
+	"item_upgrade_blessing"
+	{
+		"ID"						"20124"
+		"BaseClass"					"item_lua"
+		"ScriptFile"				"items/upgrades/item_upgrade_blessing"
+		"AbilityTextureName"		"tower_effect_aura"
+
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_SUPPRESS_ASSOCIATED_CONSUMABLE"
+		"AbilityUnitTargetTeam"		"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetFlags"	"DOTA_UNIT_TARGET_FLAG_INVULNERABLE"
+
+
+		"ItemCost"					"325"
+		"ItemQuality"				"consumable"
+		"ItemPermanent"				"0"
+		"IsTempestDoubleClonable"	"0"
+		"ItemInitialCharges" 		"1"
+		"ItemDisplayCharges" 		"1"
+		"ItemRequiresCharges" 		"1"
+		"ItemStackable" 			"1"
+
+		"AbilityCastRange"			"1200"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "magic_lvl" "5"
+            "armor_lvl" "2"
+            "accuracy_lvl" "15"
+        }
+	}
+
+	//=================================================================================================================
+	// Horde Repair Kit
+	//=================================================================================================================
+	"item_horde_repair_kit"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20125"
+		"BaseClass"							"item_lua"
+		"ScriptFile"						"items/upgrades/item_horde_repair_kit.lua"
+		"AbilityTextureName"				"item_repair_kit"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK | DOTA_ABILITY_BEHAVIOR_SUPPRESS_ASSOCIATED_CONSUMABLE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_BUILDING"
+			
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"500"
+		"ItemQuality"					"consumable"
+		"ItemPurchasable"				"1"
+		"ItemInitialCharges"			"1"
+		"ItemDisplayCharges" 			"1"
+		"ItemRequiresCharges" 			"1"
+		"ItemPermanent"					"0"
+		"IsTempestDoubleClonable"		"0"
+		"ItemStackable" 				"1"
+
+		"AbilityCastRange"				"1200"
+				
+
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "10"
+            "heal_percent" "25"
+            "armor_bonus" "5"
+        }
+	}
+}

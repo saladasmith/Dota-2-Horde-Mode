@@ -1,0 +1,247 @@
+"HeroVoidSpirit"
+{
+	//=================================================================================================================
+	// Gyrocopter: Rocket Barrage
+	//=================================================================================================================
+	"void_spirit_aether_remnant"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_MOVEMENT | DOTA_ABILITY_BEHAVIOR_VECTOR_TARGETING | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+
+		"HasShardUpgrade"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"pierces_creeps"
+			{
+				"value"							"0"
+				"special_bonus_shard"			"0"
+			}
+			"damage_tick_rate"				
+			{
+				"value"						"0"
+				"special_bonus_shard"		"0"
+			}
+			"creep_damage_pct"					
+			{
+				"value"						"0"
+				"special_bonus_shard"		"0"
+			}
+		}
+	}
+
+	//=================================================================================================================
+    // Void Spirit: Aether Remnant
+    //=================================================================================================================
+    "void_spirit_horde_aether_remnant"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+		"ID"							"50309"
+		"BaseClass"                     "ability_lua"
+        "ScriptFile"					"heroes/void_spirit/void_spirit_horde_aether_remnant"
+		"AbilityTextureName"            "void_spirit_aether_remnant"
+
+        "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_VECTOR_TARGETING | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_MOVEMENT"
+        "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+        "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+        "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"   
+        "SpellImmunityType"             "SPELL_IMMUNITY_ENEMIES_NO"
+        "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+        "FightRecapLevel"               "1"
+        "AbilitySound"                  "Hero_VoidSpirit.AetherRemnant.Cast"
+		"HasShardUpgrade"				"1"
+
+        // Casting
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCastPoint"              "0.0"
+        "AbilityCastRange"              "850"
+
+        // Cost
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityManaCost"               "75 80 85 90"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "start_radius"				
+			{
+				"value"	"90"
+				"affected_by_aoe_increase"	"1"		
+			}
+			"end_radius"				
+			{
+				"value"	"90"
+				"affected_by_aoe_increase"	"1"		
+			}
+			"radius"					
+			{
+				"value"		"300"
+				"affected_by_aoe_increase"	"1"		
+			}
+			"projectile_speed"			"900"
+			"remnant_watch_distance"
+			{
+				"value"						"450"
+				"special_bonus_shard"		"+150"
+				"affected_by_aoe_increase"	"1"		
+			}
+			"remnant_watch_radius"		
+			{
+				"value"		"130"
+				"affected_by_aoe_increase"	"1"		
+			}
+			"watch_path_vision_radius"	
+			{
+				"value"		"200"
+				"affected_by_aoe_increase"	"1"		
+			}
+			"truesight_radius"
+			{
+				"special_bonus_unique_void_spirit_7" 	"+475"
+			}
+			"activation_delay"		"0.4"
+			"impact_damage"
+			{
+				"value"			"120 170 220 270"
+				"special_bonus_unique_void_spirit_2"	"+60"
+			}
+			"pull_duration"			"1.0 1.2 1.4 1.6"
+			"pull_destination"		"44 50 56 62"
+			"duration"				"20.0"
+			"think_interval"		"0.1"
+			"AbilityCooldown"				
+			{
+				"value"							"17.0 15.0 13.0 11.0"
+				"special_bonus_shard"			"-2"
+			}
+			"artifice_duration_override"
+			{
+				"value"												"0"
+				"special_bonus_facet_void_spirit_aether_artifice"	"+4.0"		// artifice_duration_override_tooltip
+			}
+			"artifice_pct_effectiveness"
+			{
+				"value"												"0"
+				"special_bonus_facet_void_spirit_aether_artifice"	"+70.0"		// artifice_pct_effectiveness_tooltip
+			}
+        }
+        "AbilityCastAnimation"          "ACT_DOTA_CAST_ABILITY_1"
+        "AbilityCastGestureSlot"        "DEFAULT"
+    }
+
+	//=================================================================================================================
+	// Void Spirit: Resonant Pulse (Lua version)
+	//=================================================================================================================
+	"void_spirit_resonant_pulse_lua"
+	{
+		// Ability Technical Aspect
+		// base script folder	: scripts/vscripts
+		// base texture folder	: resource/flash3/images/spellicons
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50163"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_void_spirit/void_spirit_resonant_pulse_lua"
+		"AbilityTextureName"			"void_spirit_resonant_pulse"
+		"FightRecapLevel"				"1"
+
+		// Ability General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+
+		// Ability Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0.0"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		"AbilityCastGestureSlot"		"DEFAULT"
+
+		// Ability Resource
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"115 120 125 130"
+
+		"HasScepterUpgrade"				"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"radius"
+			{
+				"value"							"500"
+				"affected_by_aoe_increase"		"1"		
+			}
+			"speed"						"1400"
+			"damage"
+			{
+				"value"							"105 175 245 315"
+				"special_bonus_unique_void_spirit_4"	"+70"
+			}
+			"buff_duration"				"10.0"
+			"base_absorb_amount"		"100 175 250 325"
+			"absorb_per_enemy_hit"	
+			{
+				"value"												"10 20 30 40"
+				"special_bonus_facet_void_spirit_sanctuary"			"+4 +8 +12 +16"
+			}
+			"is_all_barrier"
+			{
+				"value"												"0"
+				"special_bonus_facet_void_spirit_sanctuary"			"+1"
+			}
+			"return_projectile_speed"	"900"
+			"scepter_health_pct"
+			{
+				"value"						"3"
+				"RequiresScepter"			"1"
+			}
+			"AbilityChargeRestoreTime"
+			{
+				"value"							"16"
+				"special_bonus_scepter"			"=16"
+			}
+			"AbilityCooldown"				
+			{
+				"value"						"16"
+				"special_bonus_scepter"		"=0.25"
+			}
+			"AbilityCharges"
+			{
+				"value"						"0"
+				"special_bonus_scepter"		"+2"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Void Spirit: Astral Step
+	//=================================================================================================================
+	"void_spirit_astral_step"
+	{
+		"AbilityCharges"					"3"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityChargeRestoreTime"
+			{
+				"value"									"14 12 10"
+				"special_bonus_unique_void_spirit_1"	"-4"
+			}
+			"max_travel_distance"	"1000 1300 1600"
+			"crit_damage"
+			{
+				"special_bonus_unique_void_spirit_8"	"300"
+			}
+		}
+	}
+}

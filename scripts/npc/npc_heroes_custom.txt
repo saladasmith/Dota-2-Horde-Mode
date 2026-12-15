@@ -1,0 +1,814 @@
+#base "custom_heroes/npc_custom_heroes.txt"
+
+"DOTAHeroes"
+{
+
+    //=================================================================================================================
+    // HERO: Abaddon
+    //=================================================================================================================
+    "npc_dota_hero_abaddon"
+    {
+        "Ability1"                  "abaddon_horde_death_coil"
+        "Ability7"                  "borrowed_time_enhancer"
+        "Ability17"                 "special_bonus_unique_abaddon_immunity"
+    }
+    //=================================================================================================================
+    // HERO: Alchemist
+    //=================================================================================================================
+    "npc_dota_hero_alchemist"
+    {
+        "Ability2"                  "alchemist_horde_unstable_concoction"
+        "Ability7"                  "alchemist_horde_unstable_concoction_throw"
+    }
+    //=================================================================================================================
+    // HERO: Ancient Apparition
+    //=================================================================================================================
+    "npc_dota_hero_ancient_apparition"
+    {
+        "Ability1"                  "ancient_apparition_horde_cold_feet"
+        "Ability2"                  "ancient_apparition_horde_ice_vortex"
+        "Ability3"                  "ancient_apparition_horde_chilling_touch"
+        "Ability4"		            "ancient_apparition_horde_bone_chill"
+        "Ability6"					"ancient_apparition_horde_ice_blast"
+		"Ability7"		            "ancient_apparition_horde_ice_blast_release"
+        "Ability17"                 "special_bonus_spell_lifesteal_20"
+    }
+    //=================================================================================================================
+    // HERO: Antimage
+    //=================================================================================================================
+    "npc_dota_hero_antimage"
+    {
+        "Ability1"                  "antimage_horde_mana_break"
+    }
+    //=================================================================================================================
+    // HERO: Arc Warden
+    //=================================================================================================================
+    "npc_dota_hero_arc_warden"
+    {
+        "Ability1"                  "arc_warden_horde_flux"
+    }
+    //=================================================================================================================
+    // HERO: Axe
+    //=================================================================================================================
+    "npc_dota_hero_axe"
+    {        
+        "Ability2"                  "axe_horde_battle_rage"
+        "Ability3"                  "axe_horde_counter_helix"
+        "Ability6"                  "axe_horde_culling_blade"
+        //"Ability7"		            "axe_horde_coat_of_blood"
+        "Ability17"                 "special_bonus_unique_axe_helix_radius"
+    }
+    //=================================================================================================================
+    // HERO: Bane
+    //=================================================================================================================
+    "npc_dota_hero_bane"
+    {
+        "Ability1"              	"bane_horde_enfeeble"
+        "Ability2"              	"bane_horde_brain_sap"
+        "Ability6"                  "bane_horde_fiends_grip"
+    }
+    //=================================================================================================================
+    // HERO: Bloodseeker
+    //=================================================================================================================
+    "npc_dota_hero_bloodseeker"
+    {
+        "Ability1"                  "bloodseeker_horde_bloodrage"
+        "Ability3"              	"bloodseeker_blood_frenzy_lua"
+        "Ability4"                  "bloodseeker_horde_blood_mist"
+        "Ability17"             	"special_bonus_unique_bloodseeker_frenzy"
+    }
+    //=================================================================================================================
+    // HERO: Bounty Hunter
+    //=================================================================================================================
+    "npc_dota_hero_bounty_hunter"
+    {
+        "Ability1"                  "bounty_hunter_horde_shuriken_toss"
+        "Ability2"                  "bounty_hunter_horde_jinada"
+        "Ability5"		            "bounty_hunter_horde_big_game_hunter"
+        "Ability6"              	"bounty_hunter_horde_track"
+        //"Ability13"                 "special_bonus_unique_bounty_hunter_track_movespeed"
+        "Ability14"                 "special_bonus_unique_bounty_hunter_track_cooldown"
+        "Ability16"                 "special_bonus_unique_bounty_hunter_jinada_toss"
+        "Ability17"                 "special_bonus_attack_damage_80"
+    }
+
+    //=================================================================================================================
+    // HERO: Broodmother
+    //=================================================================================================================
+    "npc_dota_hero_broodmother"
+    {
+        "MovementSpeed"             "295"
+    }
+
+    //=================================================================================================================
+    // HERO: Centaur Warrunner
+    //=================================================================================================================
+    "npc_dota_hero_centaur"
+    {
+        "Ability2"                  "centaur_horde_double_edge"
+    }
+
+    //=================================================================================================================
+    // HERO: Chaos Knight
+    //=================================================================================================================
+    "npc_dota_hero_chaos_knight"
+    {
+        "Ability1"                  "chaos_knight_chaos_bolt_lua"
+    }
+
+    //=================================================================================================================
+    // HERO: Chen
+    //=================================================================================================================
+    "npc_dota_hero_chen"
+    {
+        "Ability5"                  "chen_summoner_check"
+    }
+
+    //=================================================================================================================
+    // HERO: Clinkz
+    //=================================================================================================================
+    "npc_dota_hero_clinkz"
+    {
+        //"Ability2"                  "clinkz_horde_searing_arrows"
+    }
+
+    //=================================================================================================================
+    // HERO: Clockwerk
+    //=================================================================================================================
+    "npc_dota_hero_rattletrap"
+    {
+        "Ability1"              "rattletrap_horde_battery_assault"
+        "Ability10"             "special_bonus_spell_lifesteal_12"
+        "Ability11"             "special_bonus_magic_resistance_20"
+        "Ability14"             "special_bonus_armor_15"
+    }
+
+    //=================================================================================================================
+    // HERO: Dark Seer
+    //=================================================================================================================
+    "npc_dota_hero_dark_seer"
+    {
+        "Ability4"                  "dark_seer_horde_normal_punch"
+        "Ability6"                  "dark_seer_wall_of_replica_nb2017"
+    }
+
+    //=================================================================================================================
+    // HERO: Death Prophet
+    //=================================================================================================================
+    "npc_dota_hero_death_prophet"
+    {
+        "Ability2"                  "death_prophet_silence_datadriven"
+    }
+    //=================================================================================================================
+    // HERO: Disruptor
+    //=================================================================================================================
+    "npc_dota_hero_disruptor"
+    {
+        "Ability2"                  "disruptor_horde_glimpse"
+        "Ability12"                 "special_bonus_unique_disruptor_glimpse_radius"
+        "Ability16"                 "special_bonus_unique_disruptor_glimpse_damage"
+    }
+    //=================================================================================================================
+    // HERO: Drow Ranger
+    //=================================================================================================================
+    "npc_dota_hero_drow_ranger"
+    {
+        "Ability1"                  "drow_ranger_horde_frost_arrows"
+        "Ability6"                  "drow_ranger_horde_marksmanship"
+        "Ability12"                 "special_bonus_unique_drow_ranger_marksman_damage"
+    }
+
+    //=================================================================================================================
+    // HERO: Enchantress
+    //=================================================================================================================
+    "npc_dota_hero_enchantress"
+    {
+        "Ability1"                  "enchantress_horde_impetus"
+    }
+
+    //=================================================================================================================
+    // HERO: Enigma
+    //=================================================================================================================
+    "npc_dota_hero_enigma"
+    {
+        "Ability1"                  "enigma_horde_malefice"
+    }
+
+    //=================================================================================================================
+    // HERO: Faceless Void
+    //=================================================================================================================
+    "npc_dota_hero_faceless_void"
+    {
+        "Ability1"                  "faceless_void_horde_time_walk"
+        //"Ability2"                  "faceless_void_backtrack"
+        "Ability3"                  "faceless_void_horde_time_lock"
+        "Ability4"                  "faceless_void_horde_time_walk_reverse"
+        "Ability10"                 "special_bonus_unique_faceless_void_time_lock_radius"
+        "Ability13"                 "special_bonus_unique_faceless_void_time_lock_duration"
+        "Ability16"                 "special_bonus_unique_faceless_void_time_lock_modifiers"
+    }
+
+    //=================================================================================================================
+    // HERO: Grimstroke
+    //=================================================================================================================
+    "npc_dota_hero_grimstroke"
+    {
+        "Ability3"                  "grimstroke_horde_spirit_walk"
+        "Ability6"                  "grimstroke_horde_soul_chain"
+        "Ability12"                 "special_bonus_spell_amplify_15"
+        "Ability15"                 "special_bonus_unique_grimstroke_1"
+        "Ability16"                 "special_bonus_unique_grimstroke_soulbind_attacks"
+    }
+
+    //=================================================================================================================
+    // HERO: Gyrocopter
+    //=================================================================================================================
+    "npc_dota_hero_gyrocopter"
+    {
+        "Ability1"                  "gyrocopter_horde_rocket_barrage"
+        "Ability5"                  "gyrocopter_rocket_barrage"
+    }
+
+    //=================================================================================================================
+    // HERO: Hoodwink
+    //=================================================================================================================
+    "npc_dota_hero_hoodwink"
+    {
+        "Ability6"                  "hoodwink_horde_sharpshooter"
+        "Ability7"                  "hoodwink_horde_sharpshooter_release"
+        "Ability8"					"hoodwink_mistwoods_wayfarer"
+        "Ability15"                 "special_bonus_corruption_5"
+    }
+
+    //=================================================================================================================
+    // HERO: Huskar
+    //=================================================================================================================
+    "npc_dota_hero_huskar"
+    {
+        "Ability2"                  "huskar_horde_burning_spear"
+        "Ability6"                  "huskar_life_break_lua"
+        "Ability15"                 "special_bonus_armor_15"
+    }
+
+    //=================================================================================================================
+    // HERO: Invoker
+    //=================================================================================================================
+    "npc_dota_hero_invoker"
+    {
+        "override_hero"             "npc_dota_hero_invoker"
+        "Ability26"                 "sunstrike_enhancer"
+    }
+
+    //=================================================================================================================
+    // HERO: Kunkka
+    //=================================================================================================================
+    "npc_dota_hero_kunkka"
+    {
+        "Ability3"                  "kunkka_x_marks_the_spot_lua"
+        "Ability7"                  "kunkka_return_lua"
+    }
+
+    //=================================================================================================================
+    // HERO: Legion Commander
+    //=================================================================================================================
+    "npc_dota_hero_legion_commander"
+    {
+        "Ability1"                  "legion_commander_horde_overwhelming_odds"
+        "Ability6"                  "legion_commander_horde_duel"
+        "Ability17"                 "special_bonus_unique_legion_commander_global_duel"
+    }
+
+    //=================================================================================================================
+    // HERO: Lina
+    //=================================================================================================================
+    "npc_dota_hero_lina"
+    {
+        "Ability1"                  "lina_horde_dragon_slave"
+        "Ability2"                  "lina_horde_light_strike_array"
+        "Ability3"                  "lina_horde_fiery_soul"
+        "Ability5"		            "lina_horde_slow_burn"
+        "Ability6"                  "lina_horde_laguna_blade"
+    }
+
+    //=================================================================================================================
+    // HERO: Lion
+    //=================================================================================================================
+    "npc_dota_hero_lion_holdout"
+    {
+        "override_hero"             "npc_dota_hero_lion"
+        "Ability2"                  "lion_horde_voodoo"
+        "Ability6"                  "lion_horde_finger_of_death"
+        //"Ability14"                 "special_bonus_unique_lion_4"
+        //"Ability17"                 "special_bonus_unique_lion_8"
+    }
+
+    //=================================================================================================================
+    // HERO: Magnus
+    //=================================================================================================================
+    "npc_dota_hero_magnataur_holdout"
+    {
+        "override_hero"             "npc_dota_hero_magnataur"
+        "Ability3"					"magnataur_horde_skewer"
+    }
+
+    //=================================================================================================================
+    // HERO: Mars
+    //=================================================================================================================
+    "npc_dota_hero_mars"
+    {
+
+        "Ability1"                  "mars_horde_spear"
+    }		
+
+    //=================================================================================================================
+    // HERO: Meepo
+    //=================================================================================================================
+    "npc_dota_hero_meepo"
+    {
+        "Ability1"                  "meepo_horde_earthbind"
+        "Ability9"                  "meepo_boots_handler"
+        "Ability14"                 "special_bonus_cleave_25"
+    }
+    //=================================================================================================================
+    // HERO: Mirana
+    //=================================================================================================================
+    "npc_dota_hero_mirana"
+    {
+        "Ability2"				"mirana_horde_arrow"
+        "Ability6"				"mirana_horde_invis"
+    }
+    //=================================================================================================================
+    // HERO: Monkey King
+    //=================================================================================================================
+    "npc_dota_hero_monkey_king"
+    {
+        "Ability4"              "monkey_king_horde_jingu_mastery"
+    }
+
+    //=================================================================================================================
+    // HERO: Morphling
+    //=================================================================================================================
+    "npc_dota_hero_morphling"
+    {
+        "Ability2"                  "morphling_horde_adaptive_strike_agi"
+        //"Ability3"                  "morphling_horde_adaptive_strike_str"
+        "Ability6"                  "morphling_horde_replicate"
+        "Ability11"                  "morphling_replicate"
+        "Ability30"                 "morphling_adaptive_strike_agi"
+        //"Ability24"                 "morphling_adaptive_strike_str"
+    }
+    //=================================================================================================================
+    // HERO: Naga Siren
+    //=================================================================================================================
+    "npc_dota_hero_naga_siren"
+    {
+        "Ability2"              "naga_siren_horde_ensnare"
+        "Ability4"              "generic_hidden"
+        "Ability10"		        "special_bonus_unique_naga_siren_5"
+        "Ability14"             "special_bonus_cooldown_reduction_10"
+    }
+
+    //=================================================================================================================
+    // HERO: Necrolyte
+    //=================================================================================================================
+    "npc_dota_hero_necrolyte"
+    {
+        "Ability6"              "necrolyte_horde_reapers_scythe"
+    }
+
+    //=================================================================================================================
+    // HERO: Nevermore (Shadow Fiend)
+    //=================================================================================================================
+    "npc_dota_hero_nevermore"
+    {
+        "Ability5"				"nevermore_horde_dark_lord"
+    }
+    
+    //=================================================================================================================
+    // HERO: Night Stalker
+    //=================================================================================================================
+    "npc_dota_hero_night_stalker"
+    {
+        "Ability1"              "night_stalker_horde_void"
+    }
+
+    //=================================================================================================================
+    // HERO: Nyx Assassin
+    //=================================================================================================================
+    "npc_dota_hero_nyx_assassin"
+    {
+        "Ability2"              "nyx_assassin_horde_mind_flare"
+        "Ability3"              "nyx_assassin_horde_spiked_carapace"
+        "Ability13"		        "special_bonus_unique_nyx_6"
+		"Ability14"		        "special_bonus_unique_nyx_jolt_cooldown"
+    }
+
+    //=================================================================================================================
+    // HERO: Obsidian Destroyer
+    //=================================================================================================================
+    "npc_dota_hero_obsidian_destroyer"
+    {
+        "Ability1"                  "obsidian_destroyer_horde_arcane_orb"
+        "Ability2"                  "obsidian_destroyer_horde_astral_imprisonment"
+        "Ability6"                  "obsidian_destroyer_horde_sanity_eclipse"
+    }
+
+    //=================================================================================================================
+    // HERO: Omniknight
+    //=================================================================================================================
+    "npc_dota_hero_omniknight"
+    {
+        "Ability3"                  "omniknight_horde_hammer_of_purity"
+        //"Ability3"                  "omniknight_degen_lua"
+        //"Ability14"                 "special_bonus_armor_12"
+    }
+
+    //=================================================================================================================
+    // HERO: PA
+    //=================================================================================================================
+    "npc_dota_hero_phantom_assassin"
+    {
+        "Ability1"                  "phantom_assassin_horde_stifling_dagger"
+        "Ability4"                  "phantom_assassin_horde_fan_of_knives"
+        "Ability15"                 "special_bonus_attack_speed_30"
+    }
+
+    //=================================================================================================================
+    // HERO: Phoenix
+    //=================================================================================================================
+    "npc_dota_hero_phoenix"
+    {
+        //"Ability17"                 "special_bonus_unique_phoenix_2"
+    }
+
+    //=================================================================================================================
+    // HERO: Primal Beast
+    //=================================================================================================================
+    "npc_dota_hero_primal_beast"
+    {
+        "Ability3"				    "primal_beast_horde_uproar"
+    }
+
+    //=================================================================================================================
+    // HERO: Sniper
+    //=================================================================================================================
+    "npc_dota_hero_sniper"
+    {
+        "Ability2"                  "sniper_horde_headshot"
+        "Ability6"                  "sniper_assassinate_dm2017"
+        "Ability14"                 "special_bonus_unique_sniper_headshot_stun"
+        "Ability17"                 "special_bonus_unique_sniper_4"
+    }
+
+    //=================================================================================================================
+    // HERO: Storm Spirit
+    //=================================================================================================================
+    "npc_dota_hero_storm_spirit"
+    {
+        "Ability3"                  "storm_spirit_horde_overload"
+        "Ability7"		            "storm_spirit_horde_galvanized"
+    }
+
+    //=================================================================================================================
+    // HERO: Sven
+    //=================================================================================================================
+    "npc_dota_hero_sven"
+    {
+        "Ability1"                  "sven_horde_storm_bolt"
+    }
+    
+    //=================================================================================================================
+    // HERO: Pudge
+    //=================================================================================================================
+    "npc_dota_hero_pudge"
+    {
+        "Ability1"              "pudge_horde_meat_hook"
+        "Ability5"				"pudge_horde_flesh_heap"
+    }
+
+    //=================================================================================================================
+    // HERO: Pugna
+    //=================================================================================================================
+    "npc_dota_hero_pugna"
+    {
+        "Ability3"				"pugna_horde_nether_ward"
+        "Ability6"              "pugna_horde_life_drain"
+        "Ability14"             "special_bonus_unique_pugna_ward_damage"
+        //"Ability16"             "special_bonus_unique_pugna_1"
+        "Ability17"             "special_bonus_unique_pugna_ward_aoe"
+    }
+
+    //=================================================================================================================
+    // HERO: Riki
+    //=================================================================================================================
+    "npc_dota_hero_riki"
+    {
+        "Ability2"              "riki_horde_blink_strike"
+        "Ability4"		        "riki_horde_innate_backstab"
+        //"Ability15"             "special_bonus_cast_range_150"
+        //"Ability16"             "special_bonus_attack_damage_100"
+    }
+
+    //=================================================================================================================
+    // HERO: Ringmaster
+    //=================================================================================================================
+    "npc_dota_hero_ringmaster"
+    {
+        "Ability3"              "ringmaster_horde_impalement"
+    }
+
+    //=================================================================================================================
+    // HERO: Pangolier
+    //=================================================================================================================
+    "npc_dota_hero_pangolier"
+    {
+        "Ability2"              "pangolier_shield_crash_lua"
+        "Ability3"              "pangolier_horde_lucky_shot"
+    }
+
+    //=================================================================================================================
+    // HERO: Puck
+    //=================================================================================================================
+    "npc_dota_hero_puck"
+    {
+        "Ability7"              "puck_horde_phase_shift_talent"
+    }
+    //=================================================================================================================
+    // HERO: QOP
+    //=================================================================================================================
+    "npc_dota_hero_queenofpain"
+    {
+        "Ability1"              "queenofpain_horde_shadow_strike"
+    }
+
+    //=================================================================================================================
+    // HERO: Sand King
+    //=================================================================================================================
+    "npc_dota_hero_sand_king"
+    {
+        "Ability1"              "sandking_horde_burrowstrike"
+        "Ability5"              "sandking_burrowstrike"
+    }
+
+    //=================================================================================================================
+    // HERO: Shadow Shaman
+    //=================================================================================================================
+    "npc_dota_hero_shadow_shaman_holdout"
+    {
+        "override_hero"         "npc_dota_hero_shadow_shaman"
+        "Ability2"              "shadow_shaman_horde_voodoo"
+        "Ability3"              "shadow_shaman_horde_shackles"
+        //"Ability13"             "special_bonus_cooldown_reduction_20"
+        "Ability14"             "special_bonus_spell_amplify_15"
+    }
+
+    //=================================================================================================================
+    // HERO: Silencer
+    //=================================================================================================================
+    "npc_dota_hero_silencer"
+    {
+        "Ability2"              "silencer_horde_glaives_of_wisdom"
+        "Ability4"				"silencer_horde_brain_drain"
+        "Ability6"				"silencer_horde_global_silence"
+        "Ability17"             "special_bonus_unique_silencer_global_damage"
+    }
+    //=================================================================================================================
+    // HERO: Wraith King
+    //=================================================================================================================
+    "npc_dota_hero_skeleton_king"
+    {
+        "Ability1"				"wraith_king_wraithfire_blast_lua"
+        //"Ability3"				"wraith_king_mortal_strike_lua"
+        "Ability10"				"special_bonus_evasion_12"
+    }
+
+    //=================================================================================================================
+    // HERO: Skywrath Mage
+    //=================================================================================================================
+    "npc_dota_hero_skywrath_mage"
+    {
+        "Ability1"              "skywrath_mage_horde_arcane_bolt"
+        "Ability2"              "skywrath_mage_concussive_shot_lua"
+        "Ability3"              "skywrath_mage_horde_ancient_seal"
+        "Ability5"              "skywrath_mage_horde_shield_of_the_scion"
+        "Ability6"              "skywrath_mage_mystic_flare_lua"
+        //"Ability13"             "special_bonus_unique_skywrath_bolt"
+        //"Ability16"             "special_bonus_unique_skywrath_2"
+    }
+
+    //=================================================================================================================
+    // HERO: Slardar
+    //=================================================================================================================
+    "npc_dota_hero_slardar"
+    {
+        "Ability3"              "slardar_horde_bash"
+    }
+
+    //=================================================================================================================
+    // HERO: Slark
+    //=================================================================================================================
+    "npc_dota_hero_slark"
+    {
+        "Ability2"              "slark_horde_pounce"
+        "Ability5"              "slark_horde_essence_shift"
+        "Ability14"             "special_bonus_unique_slark_7"
+        "Ability15"             "special_bonus_unique_slark_pounce"
+        "Ability17"             "special_bonus_unique_slark_essence_shift"
+    }
+
+    //=================================================================================================================
+    // HERO: Snapfire
+    //=================================================================================================================
+    "npc_dota_hero_snapfire"
+    {
+        "Ability3"              "snapfire_horde_lil_shredder"
+        "Ability7"              "snapfire_horde_buckshot"
+    }
+
+    //=================================================================================================================
+    // HERO: Spectre
+    //=================================================================================================================
+    "npc_dota_hero_spectre_holdout"
+    {
+        "override_hero"         "npc_dota_hero_spectre"
+        //"Ability2"              "spectre_horde_haunt_single"
+        "Ability6"		        "spectre_horde_haunt"
+        //"Ability11"             "special_bonus_unique_spectre_shadow_step_cd"
+    }
+
+    //=================================================================================================================
+    // HERO: Spirit Breaker
+    //=================================================================================================================
+    "npc_dota_hero_spirit_breaker"
+    {
+        "Ability1"              "spirit_breaker_horde_charge_of_darkness"
+        "Ability3"              "spirit_breaker_horde_greater_bash"
+        "Ability4"              "spirit_breaker_horde_bulldoze_talent"
+        "Ability6"				"spirit_breaker_horde_nether_strike"
+        "Ability17"             "special_bonus_unique_spirit_breaker_bulldoze_ms_unlock"
+    }
+
+    //=================================================================================================================
+    // HERO: Techies
+    //=================================================================================================================
+    "npc_dota_hero_techies"
+    {
+        "Ability3"              "techies_horde_suicide"
+    }
+    
+    //=================================================================================================================
+    // HERO: Terrorblade
+    //=================================================================================================================
+    "npc_dota_hero_terrorblade"
+    {
+        "Ability1"				"terrorblade_zeal_datadriven"
+        "Ability6"				"terrorblade_sunder_datadriven"
+        "Ability10"             "special_bonus_movement_speed_20"
+        "Ability13"             "special_bonus_attack_base_damage_30"
+        "Ability16"				"special_bonus_cooldown_reduction_20"
+    }
+    //=================================================================================================================
+    // HERO: Tidehunter
+    //=================================================================================================================
+    "npc_dota_hero_tidehunter"
+    {
+        "Ability2"              "tidehunter_horde_kraken_shell"
+        "Ability7"              "tidehunter_horde_blubber"
+    }
+    //=================================================================================================================
+    // HERO: Timbersaw
+    //=================================================================================================================
+    "npc_dota_hero_shredder"
+    {
+        //"Ability16"             "special_bonus_movement_speed_90"
+    }
+    //=================================================================================================================
+    // HERO: Tinker
+    //=================================================================================================================
+    "npc_dota_hero_tinker"
+    {
+        //"Ability1"              "tinker_horde_laser"
+        //"Ability2"              "tinker_horde_heat_seeking_missile"
+        //"Ability6"              "tinker_rearm_lua"
+    }
+    //=================================================================================================================
+    // HERO: Treant
+    //=================================================================================================================
+    "npc_dota_hero_treant"
+    {
+        "Ability2"              "treant_leech_seed_nb2017"
+        "Ability4"              "treant_great_protector"
+    }
+    //=================================================================================================================
+    // HERO: Underlord
+    //=================================================================================================================
+    "npc_dota_hero_abyssal_underlord"
+    {
+        //"Ability13"             "special_bonus_unique_underlord_4"
+        //"Ability17"             "special_bonus_armor_20"
+    }
+    //=================================================================================================================
+    // HERO: Undying
+    //=================================================================================================================
+    "npc_dota_hero_undying"
+    {
+        "Ability1"              "undying_horde_decay"
+        "Ability11"             "special_bonus_hp_regen_10"
+        "Ability17"             "special_bonus_unique_undying_decay_damage"
+    }
+
+    //=================================================================================================================
+    // HERO: Ursa
+    //=================================================================================================================
+    "npc_dota_hero_ursa"
+	{
+        "AttackRate"		"1.550000"
+    }
+    //=================================================================================================================
+    // HERO: Venge
+    //=================================================================================================================
+    "npc_dota_hero_vengefulspirit"
+    {
+        "Ability1"                  "vengefulspirit_horde_magic_missile"
+        "Ability2"                  "vengefulspirit_horde_wave_of_terror"
+        "Ability6"                  "vengefulspirit_horde_nether_swap"
+        "Ability17"                 "special_bonus_unique_vengefulspirit_swap"
+    }
+    //=================================================================================================================
+    // HERO: Venomancer
+    //=================================================================================================================
+    "npc_dota_hero_venomancer"
+    {
+        "Ability1"                  "venomancer_horde_venomous_gale"
+    }
+    //=================================================================================================================
+    // HERO: Viper
+    //=================================================================================================================
+    "npc_dota_hero_viper"
+    {
+        "Ability1"                  "viper_horde_poison_attack"
+        "Ability6"                  "viper_horde_viper_strike"
+        "Ability14"                 "special_bonus_lifesteal_20"
+        "Ability17"                 "special_bonus_unique_viper_poison"
+    }
+    //=================================================================================================================
+    // HERO: Visage
+    //=================================================================================================================
+    "npc_dota_hero_visage"
+    {
+        "Ability2"              "visage_soul_assumption_datadriven"
+        "Ability3"              "visage_horde_gravekeepers_cloak"
+        "Ability13"             "special_bonus_spell_amplify_12"
+        "Ability14"             "special_bonus_cooldown_reduction_20"
+    }
+
+
+    //=================================================================================================================
+    // HERO: Void Spirit
+    //=================================================================================================================
+
+    "npc_dota_hero_void_spirit"
+    {
+        "Ability1"              "void_spirit_horde_aether_remnant"
+        "Ability3"              "void_spirit_resonant_pulse_lua"
+        "Ability5"				"void_spirit_aether_remnant"
+    }
+
+    //=================================================================================================================
+    // HERO: Warlock
+    //=================================================================================================================
+    "npc_dota_hero_warlock"
+    {   
+        "Ability10"             "special_bonus_unique_warlock_7"
+        "Ability13"             "special_bonus_unique_warlock_3"
+        "Ability14"             "special_bonus_unique_warlock_5"
+        "Ability15"             "special_bonus_unique_warlock_1"
+    }
+
+    //=================================================================================================================
+    // HERO: Windrunner
+    //=================================================================================================================
+    "npc_dota_hero_windrunner"
+    {   
+        "Ability8"             "windrunner_focusfire_cooldown_talent"
+    }
+
+    //=================================================================================================================
+    // HERO: Witch Doctor
+    //=================================================================================================================
+    "npc_dota_hero_witch_doctor"
+    {
+        "Ability1"              "witch_doctor_horde_paralyzing_cask"
+        "Ability4"              "witch_doctor_horde_voodoo_switcheroo"
+        "Ability6"              "witch_doctor_horde_death_ward"
+        "Ability17"             "special_bonus_unique_witch_doctor_items"
+    }
+    //=================================================================================================================
+    // HERO: Zuus
+    //=================================================================================================================
+    "npc_dota_hero_zuus"
+    {
+        "Ability3"              "zuus_horde_heavenly_jump"
+        "Ability6"				"zeus_celestial_tempest"
+    }
+}

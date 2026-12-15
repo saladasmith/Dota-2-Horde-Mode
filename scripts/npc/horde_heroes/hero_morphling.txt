@@ -1,0 +1,259 @@
+"HeroMorphling"
+{
+	//=================================================================================================================
+	// Morphling: Adaptive Strike
+	//=================================================================================================================
+	"morphling_adaptive_strike_agi"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+	}
+	//=================================================================================================================
+	// Morphling: Adaptive Strike
+	//=================================================================================================================
+	"morphling_adaptive_strike_str"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+	}
+
+	//=================================================================================================================
+	// Morphling: Waveform
+	//=================================================================================================================
+	"morphling_waveform"
+	{
+		"AbilityDamage"					"120 200 280 360"
+	}
+
+	//=================================================================================================================
+	// Morphling: Adaptive Strike (Agility)
+	//=================================================================================================================
+	"morphling_horde_adaptive_strike_agi"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50290"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_morphling/morphling_horde_adaptive_strike_agi"
+		"AbilityTextureName"			"morphling_adaptive_strike_agi"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		//"LinkedAbility"					"morphling_horde_adaptive_strike_str"
+
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600 700 800 900"
+		"AbilityCastPoint"				"0.25"
+ 		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_2"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"40 50 60 70"		
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.3"	// Primarily about the damage
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"								"16 14 12 10"
+				"special_bonus_unique_morphling_7"	"-3"
+			}
+			"damage_base"								
+			{
+				"value"							"75 125 175 225"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"damage_min"					
+			{
+				"value"							"0.5"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"damage_max"					
+			{
+				"value"							"1.5 2.0 2.5 3.0"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"stun_min"						
+			{
+				"value"								"0"
+				"special_bonus_facet_morphling_str"	"0.5"
+			}
+			"stun_max"						
+			{
+				"value"								"0"
+				"special_bonus_facet_morphling_str"	"2.4"
+			}
+			"knockback_min"					
+			{
+				"value"								"75"
+			}
+			"knockback_max"					
+			{
+				"value"								"400"
+			}
+			"knockback_duration"
+			{
+				"value"								"0.5"
+			}
+			"projectile_speed"					"1150"
+			"radius"							"300"
+		}
+	}
+
+	//=================================================================================================================
+	// Morphling: Adaptive Strike (Strength)
+	//=================================================================================================================
+	"morphling_horde_adaptive_strike_str"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50291"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_morphling/morphling_horde_adaptive_strike_str"
+		"AbilityTextureName"			"morphling_adaptive_strike_str"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+		"LinkedAbility"					"morphling_horde_adaptive_strike_agi"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600 700 800 900"
+		"AbilityCastPoint"				"0.25"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"40 50 60 70"		
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityModifierSupportValue"	"0.3"	// Primarily about the damage
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"									"16 14 12 10"
+			}
+			"stun_min"						
+			{
+				"value" 							"0.5"
+				"special_bonus_unique_morphling_10" "+1.0"
+			}
+			"stun_max"						
+			{
+				"value"								"1.2 1.6 2.0 2.4"
+				"special_bonus_unique_morphling_10" "+1.0"
+			}
+			"knockback_min"					
+			{
+				"value"									"0"
+				"special_bonus_facet_morphling_agi"		"=100"
+				"RequiresFacet"							"morphling_agi"
+			}
+			"knockback_max"					
+			{
+				"value"									"0"
+				"special_bonus_facet_morphling_agi"		"=500"
+				"RequiresFacet"							"morphling_agi"
+			}
+			"knockback_speed"						"1000"
+			"projectile_speed"						"1150"
+			"shared_cooldown"						"1.5"
+			"radius"								"300"
+		}
+	}
+
+	//=================================================================================================================
+	// Morphling: Replicate
+	//=================================================================================================================
+	"morphling_horde_replicate"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50246"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_morphling/morphling_horde_replicate"
+		"AbilityTextureName"			"morphling_replicate"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilitySound"					"Hero_Morphling.Replicate"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+
+        "HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.25"
+ 		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_6"		
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50"		
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"					"90 75 60"
+				"special_bonus_scepter"	"-20"
+			}
+			"AbilityCastRange"
+			{
+				"value"					"700 850 1000"
+				"special_bonus_scepter"	"=20000"
+			}
+			"duration"
+			{
+				"value"						"24"
+				"special_bonus_unique_morphling_8" "+16"
+			}
+		}
+	}
+	
+	//=================================================================================================================
+	// Morphling: Replicate
+	//=================================================================================================================
+	"morphling_replicate"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"120 90 60"
+
+
+		"HasScepterUpgrade"				"0"
+
+	}
+}

@@ -1,0 +1,73 @@
+"HeroPhantomLancer"
+{
+	//=================================================================================================================
+	// Ability: Phantom Lancer's Spirit Lance
+	//=================================================================================================================
+	"phantom_lancer_spirit_lance"
+	{
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.25 0.2 0.15"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"lance_damage"
+			{
+				"value"				"160 240 320 400"
+				"special_bonus_unique_phantom_lancer_lance_damage"		"+80"
+			}
+			"illusion_duration"			"6.0 8.0 10.0 12.0"
+			"illusion_damage_out_pct"	"-70"
+			"tooltip_illusion_damage"	"30"
+			"illusion_damage_in_pct"	"150"
+			"tooltip_illusion_total_damage_in_pct"	"250"
+		}	
+	}
+	//=================================================================================================================
+	// Ability: Phantom Lancer's Doppelwalk
+	//=================================================================================================================
+	"phantom_lancer_doppelwalk"
+	{
+		"AbilityValues"
+		{
+			"illusion_1_damage_out_pct"	"-70"
+			"illusion_1_damage_in_pct"	"200"
+			"illusion_2_damage_out_pct"	"-70"
+			"illusion_2_damage_in_pct"	"200"
+		}
+	}
+	//=================================================================================================================
+	// Ability: Phantom Lancer's Juxtapose
+	//=================================================================================================================
+	"phantom_lancer_juxtapose"
+	{
+		"AbilityValues"
+		{
+			"illusion_damage_out_pct"
+			{
+				"value"							"-80 -75 -70"
+				"CalculateSpellDamageTooltip"	"0"
+				"special_bonus_facet_phantom_lancer_divergence"		"+6"
+			}
+			"tooltip_illusion_damage"
+			{
+				"value"							"20 25 30"
+				"CalculateSpellDamageTooltip"	"0"
+				"special_bonus_facet_phantom_lancer_divergence"		"+6"
+				"special_bonus_unique_phantom_lancer_6" "+10"
+			}
+			"illusion_damage_in_pct"
+			{
+				"value"							"400 350 300"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"tooltip_total_illusion_damage_in_pct"
+			{
+				"value"							"500 450 400"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+		}
+	}
+}

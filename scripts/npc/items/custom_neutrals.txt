@@ -1,0 +1,531 @@
+"CustomNeutralItems"
+{
+	//=================================================================================================================
+	// Spell Prism
+	//=================================================================================================================
+	"item_horde_spell_prism"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"								"20140"
+		"BaseClass"							"item_lua"
+		"ScriptFile"						"items/item_horde_spell_prism.lua"
+		"AbilityTextureName"				"item_spell_prism"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+			
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemSellable"					"0"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+		
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "bonus_cooldown" "18"
+            "bonus_all_stats" "6"
+            "mana_regen" "4"
+        }
+	}
+
+	//=================================================================================================================
+	// Watcher's Gaze
+	//=================================================================================================================
+	"item_watchers_gaze"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"								"20109"
+		"BaseClass"							"item_lua"
+		"AbilityTextureName"				"watchers_gaze"
+		"ScriptFile"						"items/neutral/item_watchers_gaze"
+
+		"Model"								"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"					"DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"					"100"
+		"AbilityCastPoint"					"0.0"
+		"AbilityCooldown"					"40.0"
+		"AbilityManaCost"					"75"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"							"0"
+		"ItemIsNeutralActiveDrop"					"1"
+		"ItemPurchasable"					"0"
+		"ItemSellable"						"0"
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "bonus_stats" "12"
+            "stone_duration" "3.5"
+            "bonus_physical_damage" "35"
+            "vision_cone" "0.08715"
+            "bonus_damage_pct_tooltip" "50"
+            "initial_delay" "1"
+        }
+	}
+
+	//=================================================================================================================
+	// Horde Seer Stone
+	//=================================================================================================================
+	"item_horde_seer_stone"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"								"20110"
+		"BaseClass"							"item_lua"
+		"ScriptFile"						"items/item_horde_seer_stone.lua"
+		"AbilityTextureName"				"item_seer_stone"
+
+		"AbilityBehavior"					"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"FightRecapLevel"					"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"					"0"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"					"24"
+		
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"							"0"
+		"ItemIsNeutralActiveDrop"					"1"
+		"ItemPurchasable"					"0"
+		"ItemSellable"						"0"
+
+		"Model"								"models/props_gameplay/neutral_box.vmdl"
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "cast_range_bonus" "350"
+            "vision_bonus" "350"
+            "mana_regen" "10"
+            "radius" "800"
+            "duration" "5"
+            "slow_pct" "-80"
+        }
+	}
+
+	//=================================================================================================================
+	// Horde Trusty Shovel
+	//=================================================================================================================
+	"item_horde_trusty_shovel"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"								"20111"
+		"BaseClass"							"item_lua"
+		"AbilityTextureName" 				"item_trusty_shovel"
+		"ScriptFile"                    	"items/item_horde_trusty_shovel.lua"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_CHANNELLED | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityCastAnimation"			"ACT_DOTA_GENERIC_CHANNEL_1"
+		
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"250"
+		"AbilityCooldown"				"30.0"
+		"AbilityCastPoint"				"0.1"
+		"AbilityChannelTime"			"1"
+					
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemSellable"					"0"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+		
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_health"			"75"
+			"chance_bounty_rune"	"16"
+			"chance_other_item"		"28"
+			"kobold_duration"		"60"
+		}
+
+	}
+
+	//=================================================================================================================
+	// Winter's Embrace
+	//=================================================================================================================
+	"item_winter_embrace"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20112"
+		"BaseClass"						"item_lua"
+		"AbilityTextureName"			"winter_embrace"
+		"ScriptFile"					"items/neutral/item_winter_embrace"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"100"
+		"AbilityCastPoint"				"0.0"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemPermanent"					"0"
+		"ItemKillable"					"0"
+		"ItemStackable"					"0"
+		"ItemSellable"					"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "required_level" "1"
+            "bonus_armor" "2"
+            "bonus_intelligence" "8"
+            "movespeed_slow" "-30"
+            "attackspeed_slow" "-15"
+            "slow_duration" "3.0"
+        }
+	}
+
+	//=================================================================================================================
+	// Stony Coat
+	//=================================================================================================================
+	"item_stony_coat"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20113"
+		"BaseClass"						"item_lua"
+		"AbilityTextureName"			"stony_coat"
+		"ScriptFile"					"items/neutral/item_stony_coat"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"100"
+		"AbilityCastPoint"				"0.0"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemPermanent"					"0"
+		"ItemKillable"					"0"
+		"ItemStackable"					"0"
+		"ItemSellable"					"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "required_level" "1"
+            "bonus_strength" "15"
+            "bonus_armor" "7"
+            "boulder_chance" "25"
+            "boulder_damage" "180"
+            "boulder_stun_duration" "0.6"
+            "boulder_speed" "800"
+        }
+	}
+
+	//=================================================================================================================
+	// Sign of the Arachnid
+	//=================================================================================================================
+	"item_sign_of_the_arachnid"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20114"
+		"BaseClass"						"item_lua"
+		"AbilityTextureName"			"sign_of_the_arachnid"
+		"ScriptFile"					"items/neutral/item_sign_of_the_arachnid"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"100"
+		"AbilityCastPoint"				"0.0"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemPermanent"					"0"
+		"ItemKillable"					"0"
+		"ItemStackable"					"0"
+		"ItemSellable"					"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "required_level" "1"
+            "bonus_agility" "15"
+            "bonus_move_speed_pct" "10"
+            "attack_speed" "20"
+            "radius" "900"
+        }
+	}
+
+	//=================================================================================================================
+	// Preserved Skull
+	//=================================================================================================================
+	"item_preserved_skull"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20115"
+		"BaseClass"						"item_lua"
+		"AbilityTextureName"			"preserved_skull"
+		"ScriptFile"					"items/neutral/item_preserved_skull"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"100"
+		"AbilityCastPoint"				"0.0"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemPermanent"					"0"
+		"ItemKillable"					"0"
+		"ItemStackable"					"0"
+		"ItemSellable"					"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "required_level" "1"
+            "bonus_intelligence" "15"
+            "cooldown_reduction_pct" "10"
+            "aura_mana_regen" "5"
+            "radius" "900"
+        }
+	}
+
+	//=================================================================================================================
+	// Pelt of the Old Wolf
+	//=================================================================================================================
+	"item_pelt_of_the_old_wolf"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20116"
+		"BaseClass"						"item_lua"
+		"AbilityTextureName"			"pelt_of_the_old_wolf"
+		"ScriptFile"					"items/neutral/item_pelt_of_the_old_wolf"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"100"
+		"AbilityCastPoint"				"0.0"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemPermanent"					"0"
+		"ItemKillable"					"0"
+		"ItemStackable"					"0"
+		"ItemSellable"					"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "required_level" "1"
+            "bonus_armor" "5"
+            "bonus_move_speed" "35"
+            "bonus_evasion" "15"
+        }
+	}
+
+	//=================================================================================================================
+	// Paw of Lucius
+	//=================================================================================================================
+	"item_paw_of_lucius"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20117"
+		"BaseClass"						"item_lua"
+		"AbilityTextureName"			"paw_of_lucius"
+		"ScriptFile"					"items/neutral/item_paw_of_lucius"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"100"
+		"AbilityCastPoint"				"0.0"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemPermanent"					"0"
+		"ItemKillable"					"0"
+		"ItemStackable"					"0"
+		"ItemSellable"					"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "required_level" "1"
+            "bonus_strength" "10"
+            "bonus_attack_speed" "20"
+            "rupture_chance" "25"
+            "movement_damage_pct" "40"
+            "damage_cap_amount" "200"
+            "damage_cap_interval" "0.25"
+            "rupture_duration" "5.0"
+        }
+	}
+
+	//=================================================================================================================
+	// Longclaw's Amulet
+	//=================================================================================================================
+	"item_longclaws_amulet"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20118"
+		"BaseClass"						"item_lua"
+		"AbilityTextureName"			"longclaws_amulet"
+		"ScriptFile"					"items/neutral/item_longclaws_amulet"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+
+		// Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"100"
+		"AbilityCastPoint"				"0.0"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemPermanent"					"0"
+		"ItemKillable"					"0"
+		"ItemStackable"					"0"
+		"ItemSellable"					"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "required_level" "1"
+            "spell_lifesteal_pct" "4"
+            "cooldown_reduction_pct" "8"
+            "mana_cost_reduction_pct" "8"
+        }
+	}
+
+	//=================================================================================================================
+	// Ambient Sorcery
+	//=================================================================================================================
+	"item_ambient_sorcery"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"20119"
+		"BaseClass"						"item_lua"
+		"AbilityTextureName"			"ambient_sorcery"
+		"ScriptFile"					"items/neutral/item_ambient_sorcery"
+
+		"Model"							"models/props_gameplay/neutral_box.vmdl"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Item Info
+		//-------------------------------------------------------------------------------------------------------------
+		"ItemCost"						"0"
+		"ItemShareability"				"ITEM_FULLY_SHAREABLE"
+		"ItemCost"						"0"
+		"ItemIsNeutralActiveDrop"				"1"
+		"ItemPurchasable"				"0"
+		"ItemPermanent"					"0"
+		"ItemKillable"					"0"
+		"ItemStackable"					"0"
+		"ItemSellable"					"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "required_level" "1"
+            "bonus_intelligence" "10"
+            "radius" "900"
+            "aura_magic_reduction" "-8"
+            "aura_magic_reduction_tooltip" "8"
+        }
+	}
+}

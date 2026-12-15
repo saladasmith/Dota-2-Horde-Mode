@@ -1,0 +1,88 @@
+"HeroAntiMage"
+{
+	//=================================================================================================================
+	// Antimage: Mana Break
+	//=================================================================================================================
+	"antimage_horde_mana_break"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50054"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"antimage_mana_break"
+		"ScriptFile"					"heroes/hero_antimage/antimage_horde_mana_break"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"		
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilitySound"					"Hero_Antimage.ManaBreak"
+		"IsBreakable"					"1"
+
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"percent_damage_per_burn"		
+			{
+				"value"						"60"
+				"display_type"				"kDebuffPercentage"
+			}
+			"mana_per_hit"					"25 30 35 40"
+			"mana_per_hit_pct"		
+			{
+				"value"								"1.4 1.6 1.8 2.0"
+				"special_bonus_unique_antimage_7"	"+0.6"
+				"display_type"						"kManaPercentage"
+			}
+			"illusion_percentage"			"25"
+			"empowered_max_burn_pct"
+			{
+				"value"								"0.0"
+				"special_bonus_scepter"				"+20.0"		// NOTE: Update blink empowered_max_burn_pct_tooltip values
+			}
+			"empowered_mana_break_debuff_duration"
+			{
+				"value"						"0"
+				"special_bonus_scepter"		"+6.0"				// NOTE: Update blink empowered_mana_break_debuff_duration_tooltip values
+			}
+			"radius"						"200"
+		}
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Ability: Antimage Counterspell
+	//=================================================================================================================
+	"antimage_counterspell"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"					"1.5"
+			
+		}		
+	}
+
+	//=================================================================================================================
+	// Ability: Antimage Mana Void
+	//=================================================================================================================
+	"antimage_mana_void"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"mana_void_damage_per_mana"		
+			{
+				"value"								"0.7 0.8 0.9"
+				"special_bonus_unique_antimage_6"	"+0.15"
+			}		
+			"mana_void_ministun"			
+			{
+				"value"								"2.0"
+				"special_bonus_unique_antimage_8" 	"+1.0"
+			}
+		}
+	}
+}

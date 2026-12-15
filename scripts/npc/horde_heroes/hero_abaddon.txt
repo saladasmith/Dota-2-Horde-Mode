@@ -1,0 +1,135 @@
+"HeroAbaddon"
+{
+	//=================================================================================================================
+	// Abaddon: Death Coil (mist coil)
+	//=================================================================================================================
+	"abaddon_horde_death_coil"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50186"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_abaddon/abaddon_horde_death_coil"
+		"AbilityTextureName"			"abaddon_death_coil"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_BOTH"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_YES_ENEMIES_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"FightRecapLevel"				"1"
+
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"625"
+		"AbilityCastPoint"				"0.25"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"8 7 6 5"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50 55 60 65"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"self_damage"			
+			{
+				"value"					"40"
+				"DamageTypeTooltip"		"DAMAGE_TYPE_PURE"
+				"CalculateSpellDamageTooltip"		"0"
+			}
+			"missile_speed"				"1300"
+			"target_damage"
+			{
+				"value"								"95 170 245 320"
+				"special_bonus_unique_abaddon_2"	"+35"
+			}
+			"heal_amount"
+			{
+				"value"								"95 170 245 320"
+				"special_bonus_unique_abaddon_2"	"+35"
+			}			
+			"radius"				"250"
+			"effect_radius"
+			{
+				"value"				"0"
+				"special_bonus_unique_abaddon_4"	"+400"
+				"affected_by_aoe_increase"	"1"
+			}
+			"non_hero_heal"					"50"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Ability: Abaddon Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_abaddon_immunity"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50047"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+	}
+
+	//=================================================================================================================
+	// Abaddon: Borrowed Time Avatar
+	//=================================================================================================================
+	"borrowed_time_enhancer"
+	{
+		"ID"						"50048"
+		"BaseClass"					"ability_lua"
+		"ScriptFile"				"heroes/hero_abaddon/borrowed_time_enhancer"
+		"AbilityTextureName"		"abaddon_borrowed_time"
+		"AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"MaxLevel"					"1"
+
+		"AbilityValues"
+		{
+			"duration"			"5"
+			"interval"			"0.25"
+			"singleMax"			"3"	
+		}
+	}
+
+	//=================================================================================================================
+	// Abaddon: Aphotic Shield
+	//=================================================================================================================
+	"abaddon_aphotic_shield"
+	{
+		"AbilityValues"
+		{
+			"damage_absorb"
+			{
+				"value"											"120 175 240 305"
+				"special_bonus_facet_abaddon_mephitic_shroud"	"=170 =235 =310 =385"
+				"special_bonus_unique_abaddon"					"+100"				
+				"DamageTypeTooltip"								"DAMAGE_TYPE_NONE"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Abaddon: Borrowed Time
+	//=================================================================================================================
+	"abaddon_borrowed_time"
+	{		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"								"55.0 45.0 35.0"
+			}
+		}
+	}
+}

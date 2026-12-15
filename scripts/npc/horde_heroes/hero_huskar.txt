@@ -1,0 +1,154 @@
+"HeroHuskar"
+{
+	//=================================================================================================================
+	// Huskar: Burning Spear
+	//=================================================================================================================
+	"huskar_horde_burning_spear"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50092"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_huskar/huskar_horde_burning_spear"
+		"AbilityTextureName"			"huskar_burning_spear"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"450"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"max_health_cost"
+			{
+				"value"												"2"
+				"DamageTypeTooltip"									"DAMAGE_TYPE_MAGICAL"
+			}
+			"burn_damage"
+			{
+				"value"							"5 10 15 20"
+				"special_bonus_unique_huskar_2" "+5"
+			}
+			"burn_damage_max_pct"					
+			{
+				"value"												"0.5"
+				"DamageTypeTooltip"									"DAMAGE_TYPE_MAGICAL"
+			}
+			"aoe_radius"			"225"	
+			"duration"						
+			{
+				"value"						"9"
+				"special_bonus_unique_huskar_5"	"+6"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Huskar: Berserker's Blood
+	//=================================================================================================================
+	"huskar_berserkers_blood"
+	{				
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"hp_threshold_max"				"20"
+
+		}
+	}
+
+	//=================================================================================================================
+	// Huskar: Life Break (Lua version)
+	//=================================================================================================================
+	"huskar_life_break_lua"
+	{
+		// Ability Technical Aspect
+		// base script folder	: scripts/vscripts
+		// base texture folder	: resource/flash3/images/spellicons
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50093"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_huskar/huskar_life_break_lua"
+		"AbilityTextureName"			"huskar_life_break"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"3"
+		"HasScepterUpgrade"				"1"
+
+		// Ability General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"		
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+
+		// Ability Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3"
+		"AbilityDuration"				"3 4 5"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Ability Resource
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"16 14 12"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"health_cost_percent"		"0.32 0.38 0.44"
+			"health_damage"				
+			{
+				"value"							"0.32 0.38 0.44"
+				"special_bonus_unique_huskar" 	"+0.2"
+			}
+			"charge_speed"				"1200"
+			"tooltip_health_damage"				
+			{
+				"value"		"32 38 44"
+				"special_bonus_unique_huskar" "+20"
+			}
+			"tooltip_health_cost_percent"		
+			{
+				"value"			"32 38 44"
+				"CalculateSpellDamageTooltip"		"1"
+				"DamageTypeTooltip"					"DAMAGE_TYPE_MAGICAL"
+			}
+			"movespeed"					"-60"
+			"attack_speed"				"-20 -30 -40"
+			"slow_duration_tooltip"		
+			{
+				"value"				"3 4 5"
+				"special_bonus_unique_huskar_4" "+2"
+			}
+			"max_damage"
+			{
+				"value"							"3000"
+				"special_bonus_scepter"			"+1500"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"taunt_duration"		
+			{
+				"value"					"3.0"
+				"RequiresScepter"		"1"
+			}
+			"AbilityCastRange"
+			{
+				"value"							"550"
+				"special_bonus_scepter"			"+250"
+			}
+		}
+	}
+}

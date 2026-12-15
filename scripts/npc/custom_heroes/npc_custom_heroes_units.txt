@@ -1,0 +1,443 @@
+"CustomHeroesUnits"
+{
+    //=================================================================================================================
+    // HERO: Ceres
+    //=================================================================================================================
+    "npc_dota_hero_ceres"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                 "npc_dota_hero_muerta"
+        "HeroID"                    "124"
+        "Model"                     "models/heroes/muerta/muerta_base.vmdl"
+        "ModelScale"                "1"
+        "IdleExpression"            "scenes/muerta/muerta_exp_idle_01.vcd"
+        "SoundSet"                  "Hero_Muerta"
+        "GibType"                   "default"
+
+        //Picking Screen
+        "IsCustom"                  "1"
+
+        // Armor
+        //-------------------------------------------------------------------------------------------------------------
+        "ArmorPhysical"             "3.0"                                   // Physical protection.
+        "MagicalResistance"         "25"                                    // Magical protection (percentage).
+
+        // Attack
+        //-------------------------------------------------------------------------------------------------------------
+        "AttackCapabilities"        "DOTA_UNIT_CAP_RANGED_ATTACK"
+        "AttackDamageMin"           "26"                                        // Damage range min.
+        "AttackDamageMax"           "38"                                        // Damage range max.
+        "AttackDamageType"          "DAMAGE_TYPE_ArmorPhysical"             // Type of damage dealt. 
+        "AttackRate"                "1.700000"                                 // Speed of attack.
+        "AttackAnimationPoint"      "0.350000"                                  // Normalized time in animation cycle to attack.
+        "AttackSpeedActivityModifiers"
+        {
+            "fast"		"170"
+			"faster"	"250"
+			"fastest"	"300"
+        }
+        "AttackAcquisitionRange"    "775"                                   // Range within a target can be acquired.
+        "AttackRange"               "775"                                   // Range within a target can be attacked.
+        "ProjectileModel"           "particles/units/heroes/hero_muerta/muerta_base_attack.vpcf"
+        "ProjectileSpeed"           "3000"
+
+        // Attributes
+        //-------------------------------------------------------------------------------------------------------------
+        "AttributePrimary"          "DOTA_ATTRIBUTE_AGILITY"    // Primary Attribute
+        "AttributeBaseStrength"     "19"                        // Base strength
+        "AttributeStrengthGain"     "1.5"                       // Strength bonus per level.
+        "AttributeBaseIntelligence" "14"                            // Base intelligence
+        "AttributeIntelligenceGain" "1.6"                       // Intelligence bonus per level.
+        "AttributeBaseAgility"      "20"                        // Base agility
+        "AttributeAgilityGain"      "2.0"                       // Agility bonus per level.
+
+        // Abilities
+        //-------------------------------------------------------------------------------------------------------------
+        "Ability1"                  "ceres_machine_gun"          // Ability 1
+        "Ability2"                  "ceres_headshot"          // Ability 2
+        "Ability3"                  "ceres_lucky_shot"         // Ability 3
+        "Ability4"                  "ceres_gunslinger"                
+        "Ability5"                  "ceres_combat_proficiency"
+        "Ability6"                  "ceres_explosive_bullets"         // Ultimate
+
+        // Talents
+        //-------------------------------------------------------------------------------------------------------------
+        "Ability10"                 "special_bonus_movement_speed_25"
+        "Ability11"                 "special_bonus_agility_10"
+        "Ability12"                 "special_bonus_attack_speed_30"
+        "Ability13"                 "special_bonus_unique_ceres_lucky_shot_armor"
+        "Ability14"                 "special_bonus_unique_ceres_machine_gun_cooldown"
+        "Ability15"                 "special_bonus_unique_ceres_machine_gun_damage_reduction"       
+        "Ability16"                 "special_bonus_unique_ceres_machine_gun_duration"
+        "Ability17"                 "special_bonus_unique_ceres_combat_proficiency"
+
+        // Bounds
+        //-------------------------------------------------------------------------------------------------------------
+        "BoundsHullName"            "DOTA_HULL_SIZE_HERO"
+        "RingRadius"                "70"
+        "HealthBarOffset"           "190"
+
+        // Movement
+        //-------------------------------------------------------------------------------------------------------------
+        "MovementCapabilities"      "DOTA_UNIT_CAP_MOVE_GROUND"
+        "MovementSpeed"             "305"                                   // Speed.
+        "MovementTurnRate"          "0.5"                                   // Turning rate.
+
+        // Status
+        //-------------------------------------------------------------------------------------------------------------
+        "StatusHealth"              "200"                                   // Base health.
+        "StatusHealthRegen"         "2.1"                                   // Health regeneration rate.
+        "StatusMana"                "50"                                    // Base mana.
+        "StatusManaRegen"           "1.0"                                   // Mana regeneration rate.
+
+        // Team
+        //-------------------------------------------------------------------------------------------------------------
+        "TeamName"                  "DOTA_TEAM_GOODGUYS"
+        "CombatClassAttack"         "DOTA_COMBAT_CLASS_ATTACK_HERO"
+        "CombatClassDefend"         "DOTA_COMBAT_CLASS_DEFEND_HERO"
+        "UnitRelationshipClass"     "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_HERO"
+        "HasInventory"              "1" // This KV is required for units file only
+        
+        // Vision
+        //-------------------------------------------------------------------------------------------------------------
+        "VisionDaytimeRange"        "1800"                                  // Range of vision during day light.
+        "VisionNighttimeRange"      "800"                                   // Range of vision at night time.
+
+        "GameSoundsFile"		    "soundevents/game_sounds_heroes/game_sounds_muerta.vsndevts"
+        "VoiceFile"		            "soundevents/voscripts/game_sounds_vo_muerta.vsndevts"
+    }
+
+    //=================================================================================================================
+    // HERO: Accursed Demon
+    //=================================================================================================================
+    "npc_dota_hero_accursed_demon"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                 "npc_dota_hero_juggernaut"
+        "HeroID"                    "130"
+        "Model"                     "models/heroes/juggernaut/juggernaut_arcana.vmdl"//"models/heroes/juggernaut/juggernaut.vmdl"
+        "ModelScale"                "0.850000"
+        "PickSound"                 "AccursedDemon.Picked"
+        "SoundSet"                  "Hero_Juggernaut"
+        "GibType"                   "default"
+
+        //Picking Screen
+        "IsCustom"                  "1"
+
+        // Armor
+        //-------------------------------------------------------------------------------------------------------------
+        "ArmorPhysical"             "5.0"                                   // Physical protection.
+        "MagicalResistance"         "25"                                    // Magical protection (percentage).
+
+        // Attack
+        //-------------------------------------------------------------------------------------------------------------
+        "AttackCapabilities"        "DOTA_UNIT_CAP_MELEE_ATTACK"
+        "AttackDamageMin"           "20"                                        // Damage range min.
+        "AttackDamageMax"           "24"                                        // Damage range max.
+        "AttackDamageType"          "DAMAGE_TYPE_ArmorPhysical"             // Type of damage dealt. 
+        "AttackRate"                "1.500000"                                 // Speed of attack.
+        "AttackAnimationPoint"      "0.330000"                                  // Normalized time in animation cycle to attack.
+        "AttackSpeedActivityModifiers"
+        {
+            "fast"      "200"
+            "faster"    "300"
+            "fastest"   "400"
+        }
+        "AttackAcquisitionRange"    "600"                                   // Range within a target can be acquired.
+        "AttackRange"               "150"                                   // Range within a target can be attacked.
+        "ProjectileModel"           ""
+        "ProjectileSpeed"           "0"
+
+        // Attributes
+        //-------------------------------------------------------------------------------------------------------------
+        "AttributePrimary"          "DOTA_ATTRIBUTE_AGILITY"    // Primary Attribute
+        "AttributeBaseStrength"     "25"                        // Base strength
+        "AttributeStrengthGain"     "1.5"                       // Strength bonus per level.
+        "AttributeBaseIntelligence" "14"                        // Base intelligence
+        "AttributeIntelligenceGain" "1.6"                       // Intelligence bonus per level.
+        "AttributeBaseAgility"      "34"                        // Base agility
+        "AttributeAgilityGain"      "2.0"                       // Agility bonus per level.
+
+        // Abilities
+        //-------------------------------------------------------------------------------------------------------------
+        "Ability1"                  "accursed_demon_dark_prominence"        // Ability 1
+        "Ability2"                  "accursed_demon_dies_irae"              // Ability 2
+        "Ability3"                  "accursed_demon_hellblaze"              // Ability 3
+        "Ability4"                  "accursed_demon_trillion_dark"                
+        "Ability5"                  "accursed_demon_demon_edge"
+        "Ability6"                  "accursed_demon_assault_mode"           // Ultimate
+        "Ability7"                  "accursed_demon_dies_irae_teleport"
+
+        // Talents
+        //-------------------------------------------------------------------------------------------------------------
+        "Ability10"                 "special_bonus_attack_damage_20"
+        "Ability11"                 "special_bonus_attack_speed_25"
+        "Ability12"                 "special_bonus_unique_accursed_demon_dark_prominence_cleave"
+        "Ability13"                 "special_bonus_unique_accursed_demon_dies_irae_stun"
+        "Ability14"                 "special_bonus_unique_accursed_demon_assault_mode_max_ms"
+        "Ability15"                 "special_bonus_unique_accursed_demon_dies_irae_illusion"       
+        "Ability16"                 "special_bonus_unique_accursed_demon_assault_mode_duration"
+        "Ability17"                 "special_bonus_unique_accursed_demon_dies_irae_range"
+
+        // Bounds
+        //-------------------------------------------------------------------------------------------------------------
+        "BoundsHullName"            "DOTA_HULL_SIZE_HERO"
+        "RingRadius"                "70"
+        "HealthBarOffset"           "190"
+
+        // Movement
+        //-------------------------------------------------------------------------------------------------------------
+        "MovementCapabilities"      "DOTA_UNIT_CAP_MOVE_GROUND"
+        "MovementSpeed"             "310"                                   // Speed.
+        "MovementTurnRate"          "0.5"                                   // Turning rate.
+        "MovementSpeedActivityModifiers"
+        {
+            "walk"      "0"
+            "run"       "360"
+            "run_fast"  "400"
+        }
+
+        // Status
+        //-------------------------------------------------------------------------------------------------------------
+        "StatusHealth"              "200"                                   // Base health.
+        "StatusHealthRegen"         "2.3"                                   // Health regeneration rate.
+        "StatusMana"                "100"                                    // Base mana.
+        "StatusManaRegen"           "0.6"                                   // Mana regeneration rate.
+
+        // Team
+        //-------------------------------------------------------------------------------------------------------------
+        "TeamName"                  "DOTA_TEAM_GOODGUYS"
+        "CombatClassAttack"         "DOTA_COMBAT_CLASS_ATTACK_HERO"
+        "CombatClassDefend"         "DOTA_COMBAT_CLASS_DEFEND_HERO"
+        "UnitRelationshipClass"     "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_HERO"
+        "HasInventory"              "1" // This KV is required for units file only
+        
+        // Vision
+        //-------------------------------------------------------------------------------------------------------------
+        "VisionDaytimeRange"        "1800"                                  // Range of vision during day light.
+        "VisionNighttimeRange"      "800"                                   // Range of vision at night time.
+
+        "particle_folder"           "particles/units/heroes/hero_juggernaut"
+        "GameSoundsFile"            "soundevents/game_sounds_heroes/game_sounds_juggernaut.vsndevts"
+        "VoiceFile"		            "soundevents/voscripts/game_sounds_vo_juggernaut.vsndevts"
+    }
+
+    //=================================================================================================================
+    // HERO: Merlin
+    //=================================================================================================================
+    "npc_dota_hero_merlin"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                 "npc_dota_hero_lina"
+        "HeroID"                    "133"
+        "Model"                     "models/heroes/lina/lina.vmdl"
+        "ModelScale"                "0.850000"
+        "PickSound"                 "lina_lina_spawn_01"
+        "SoundSet"                  "Hero_Lina"
+        "GibType"                   "default"
+
+        //Picking Screen
+        "IsCustom"                  "1"
+
+        // Armor
+        //-------------------------------------------------------------------------------------------------------------
+        "ArmorPhysical"             "0.0"                                   // Physical protection.
+        "MagicalResistance"         "25"                                    // Magical protection (percentage).
+
+        // Attack
+        //-------------------------------------------------------------------------------------------------------------
+        "AttackCapabilities"        "DOTA_UNIT_CAP_RANGED_ATTACK"
+        "AttackDamageMin"           "22"                                        // Damage range min.
+        "AttackDamageMax"           "31"                                        // Damage range max.
+        "AttackDamageType"          "DAMAGE_TYPE_ArmorPhysical"             // Type of damage dealt. 
+        "AttackRate"                "1.550000"                                 // Speed of attack.
+        "AttackAnimationPoint"      "0.650000"                                  // Normalized time in animation cycle to attack.
+        "AttackAcquisitionRange"    "800"                                   // Range within a target can be acquired.
+        "AttackRange"               "700"                                   // Range within a target can be attacked.
+        "ProjectileModel"           "particles/econ/events/fall_2021/attack_modifier_fall_2021.vpcf" //kid invo exort
+        "ProjectileSpeed"           "1000"
+
+        // Attributes
+        //-------------------------------------------------------------------------------------------------------------
+        "AttributePrimary"          "DOTA_ATTRIBUTE_INTELLECT"  // Primary Attribute
+        "AttributeBaseStrength"     "20"                        // Base strength
+        "AttributeStrengthGain"     "2.0"                       // Strength bonus per level.
+        "AttributeBaseIntelligence" "31"                        // Base intelligence
+        "AttributeIntelligenceGain" "3.0"                       // Intelligence bonus per level.
+        "AttributeBaseAgility"      "23"                        // Base agility
+        "AttributeAgilityGain"      "2.5"                       // Agility bonus per level.
+
+        // Abilities
+        //-------------------------------------------------------------------------------------------------------------
+        "Ability1"                  "merlin_light_of_annihilation"  // Ability 1
+        "Ability2"                  "merlin_purgatory_orb"          // Ability 2
+        "Ability3"                  "merlin_absolute_cancel"        // Ability 3
+        "Ability4"                  "merlin_infinity"                
+        "Ability5"                  "generic_hidden"
+        "Ability6"                  "merlin_mystic_field"           // Ultimate
+        "Ability7"                  ""
+
+        // Talents
+        //-------------------------------------------------------------------------------------------------------------
+        "Ability10"                 "special_bonus_intelligence_10"
+        "Ability11"                 "special_bonus_unique_merlin_1"
+        "Ability12"                 "special_bonus_spell_amplify_8"
+        "Ability13"                 "special_bonus_unique_merlin_2"
+        "Ability14"                 "special_bonus_unique_merlin_3"
+        "Ability15"                 "special_bonus_unique_merlin_4"       
+        "Ability16"                 "special_bonus_unique_merlin_5"
+        "Ability17"                 "special_bonus_unique_merlin_6"
+
+        // Bounds
+        //-------------------------------------------------------------------------------------------------------------
+        "BoundsHullName"            "DOTA_HULL_SIZE_HERO"
+        "RingRadius"                "70"
+        "HealthBarOffset"           "190"
+
+        // Movement
+        //-------------------------------------------------------------------------------------------------------------
+        "MovementCapabilities"      "DOTA_UNIT_CAP_MOVE_GROUND"
+        "MovementSpeed"             "305"                                   // Speed.
+        "MovementTurnRate"          "0.5"                                   // Turning rate.
+
+        // Status
+        //-------------------------------------------------------------------------------------------------------------
+        "StatusHealth"              "200"                                   // Base health.
+        "StatusHealthRegen"         "2.3"                                   // Health regeneration rate.
+        "StatusMana"                "100"                                    // Base mana.
+        "StatusManaRegen"           "0.6"                                   // Mana regeneration rate.
+
+        // Team
+        //-------------------------------------------------------------------------------------------------------------
+        "TeamName"                  "DOTA_TEAM_GOODGUYS"
+        "CombatClassAttack"         "DOTA_COMBAT_CLASS_ATTACK_HERO"
+        "CombatClassDefend"         "DOTA_COMBAT_CLASS_DEFEND_HERO"
+        "UnitRelationshipClass"     "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_HERO"
+        "HasInventory"              "1" // This KV is required for units file only
+        
+        // Vision
+        //-------------------------------------------------------------------------------------------------------------
+        "VisionDaytimeRange"        "1800"                                  // Range of vision during day light.
+        "VisionNighttimeRange"      "800"                                   // Range of vision at night time.
+
+        "particle_folder"           "particles/units/heroes/hero_lina"
+        "GameSoundsFile"            "soundevents/game_sounds_heroes/game_sounds_lina.vsndevts"
+        "VoiceFile"                 "soundevents/voscripts/game_sounds_vo_lina.vsndevts"
+
+        "RenderablePortrait"
+		{
+			"Particles"
+			{
+				"particles/econ/items/phantom_assassin/phantom_assassin_arcana_elder_smith/pa_arcana_loadout.vpcf"		"loadout"
+			}
+		}
+    }
+
+    //=================================================================================================================
+    // HERO: Undead Bandit
+    //=================================================================================================================
+    "npc_dota_hero_undead_bandit"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "BaseClass"                 "npc_dota_hero_night_stalker"
+        "HeroID"                    "132"
+        "Model"                     "models/heroes/nightstalker/nightstalker.vmdl"
+        "ModelScale"                "0.850000"
+        "PickSound"                 "UndeadBandit.Picked"
+        "SoundSet"                  "Hero_NightStalker"
+        "GibType"                   "default"
+
+        //Picking Screen
+        "IsCustom"                  "1"
+
+        // Armor
+        //-------------------------------------------------------------------------------------------------------------
+        "ArmorPhysical"             "2.0"                                   // Physical protection.
+        "MagicalResistance"         "25"                                    // Magical protection (percentage).
+
+        // Attack
+        //-------------------------------------------------------------------------------------------------------------
+        "AttackCapabilities"        "DOTA_UNIT_CAP_MELEE_ATTACK"
+        "AttackDamageMin"           "20"                                        // Damage range min.
+        "AttackDamageMax"           "24"                                        // Damage range max.
+        "AttackDamageType"          "DAMAGE_TYPE_ArmorPhysical"             // Type of damage dealt. 
+        "AttackRate"                "1.500000"                                 // Speed of attack.
+        "AttackAnimationPoint"      "0.550000"                                  // Normalized time in animation cycle to attack.
+
+
+        "AttackAcquisitionRange"    "600"                                   // Range within a target can be acquired.
+        "AttackRange"               "150"                                   // Range within a target can be attacked.
+        "ProjectileModel"           ""
+        "ProjectileSpeed"           "0"
+
+        // Attributes
+        //-------------------------------------------------------------------------------------------------------------
+        "AttributePrimary"          "DOTA_ATTRIBUTE_STRENGTH"    // Primary Attribute
+        "AttributeBaseStrength"     "32"                        // Base strength
+        "AttributeStrengthGain"     "2.1"                       // Strength bonus per level.
+        "AttributeBaseIntelligence" "14"                        // Base intelligence
+        "AttributeIntelligenceGain" "1.5"                       // Intelligence bonus per level.
+        "AttributeBaseAgility"      "26"                        // Base agility
+        "AttributeAgilityGain"      "1.9"                       // Agility bonus per level.
+
+        // Abilities
+        //-------------------------------------------------------------------------------------------------------------
+        "Ability1"                  "undead_bandit_assault_hunt"        // Ability 1
+        "Ability2"                  "undead_bandit_zero_sign"              // Ability 2
+        "Ability3"                  "undead_bandit_banishing_kill"              // Ability 3
+        "Ability4"                  "undead_bandit_profaned_flame"                
+        "Ability5"                  "undead_bandit_assault_hunt_end"
+        "Ability6"                  "undead_bandit_snatch"           // Ultimate
+
+        // Talents
+        //-------------------------------------------------------------------------------------------------------------
+        "Ability10"                 "special_bonus_unique_undead_bandit_1"
+        "Ability11"                 "special_bonus_unique_undead_bandit_2"
+        "Ability12"                 "special_bonus_unique_undead_bandit_3"
+        "Ability13"                 "special_bonus_unique_undead_bandit_4"
+        "Ability14"                 "special_bonus_unique_undead_bandit_5"
+        "Ability15"                 "special_bonus_unique_undead_bandit_6"
+        "Ability16"                 "special_bonus_unique_undead_bandit_7"
+        "Ability17"                 "special_bonus_unique_undead_bandit_8"
+
+        // Bounds
+        //-------------------------------------------------------------------------------------------------------------
+        "BoundsHullName"            "DOTA_HULL_SIZE_HERO"
+        "RingRadius"                "70"
+        "HealthBarOffset"           "190"
+
+        // Movement
+        //-------------------------------------------------------------------------------------------------------------
+        "MovementCapabilities"      "DOTA_UNIT_CAP_MOVE_GROUND"
+        "MovementSpeed"             "310"                                   // Speed.
+        "MovementTurnRate"          "0.5"                                   // Turning rate.
+
+        // Status
+        //-------------------------------------------------------------------------------------------------------------
+        "StatusHealth"              "200"                                   // Base health.
+        "StatusHealthRegen"         "2.3"                                   // Health regeneration rate.
+        "StatusMana"                "100"                                    // Base mana.
+        "StatusManaRegen"           "0.6"                                   // Mana regeneration rate.
+
+        // Team
+        //-------------------------------------------------------------------------------------------------------------
+        "TeamName"                  "DOTA_TEAM_BADGUYS"
+        "CombatClassAttack"         "DOTA_COMBAT_CLASS_ATTACK_HERO"
+        "CombatClassDefend"         "DOTA_COMBAT_CLASS_DEFEND_HERO"
+        "UnitRelationshipClass"     "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_HERO"
+        "HasInventory"              "1" // This KV is required for units file only
+        
+        // Vision
+        //-------------------------------------------------------------------------------------------------------------
+        "VisionDaytimeRange"        "1800"                                  // Range of vision during day light.
+        "VisionNighttimeRange"      "800"                                   // Range of vision at night time.
+
+        "particle_folder"		    "particles/units/heroes/hero_night_stalker"
+        "GameSoundsFile"		    "soundevents/game_sounds_heroes/game_sounds_nightstalker.vsndevts"
+        "VoiceFile"		            "soundevents/voscripts/game_sounds_vo_nightstalker.vsndevts"
+    }
+}

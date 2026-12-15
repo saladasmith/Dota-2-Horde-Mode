@@ -1,0 +1,374 @@
+"HeroCeres"
+{
+	//=================================================================================================================
+    // Ceres: Gunslinger
+    //=================================================================================================================
+    "ceres_gunslinger"
+    {
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50284"
+        "BaseClass"                     "muerta_gunslinger"
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_3"
+		"MaxLevel"						"1"
+
+		"IsGrantedByScepter"			"1"
+		"HasScepterUpgrade"				"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"double_shot_chance"
+			{
+				"value"					"30"
+				"special_bonus_unique_muerta_gunslinger_double_shot_chance"	"+20"
+			}
+			"target_search_bonus_range"	"150"
+		}
+    }
+
+	//=================================================================================================================
+	// Ceres: Machine Gun
+	//=================================================================================================================
+	"ceres_machine_gun"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50197"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_ceres/ceres_machine_gun"
+		"AbilityTextureName"			"muerta_pierce_the_veil"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"4"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"32 30 28 26"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75 100 125 150"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"range_reduction"		"325 300 275 250"
+			"base_attack_time"		"0.65 0.60 0.55 0.50"
+			"damage_reduction"
+			{
+				"value"							"35"
+				"LinkedSpecialBonus"			"special_bonus_unique_ceres_machine_gun_damage_reduction"
+				"LinkedSpecialBonusOperation"	"SPECIAL_BONUS_SUBTRACT"
+			}
+			"duration"
+			{
+				"value"					"3.5"
+				"LinkedSpecialBonus"	"special_bonus_unique_ceres_machine_gun_duration"
+			}
+			"transform_duration"		"0.35"
+		}
+	}
+
+	//=================================================================================================================
+	// Ceres: Headshot
+	//=================================================================================================================
+	"ceres_headshot"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50198"
+		"BaseClass"						"sniper_headshot"
+		"AbilityTextureName"			"ceres_headshot"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"							"20 40 60 80"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "slow_duration" "0.5"
+            "proc_chance" "40"
+            "knockback_distance"
+            {
+                "value" "5"
+                "LinkedSpecialBonus" "special_bonus_unique_sniper_3"
+            }
+            "slow" "-100"
+        }
+	}
+
+	//=================================================================================================================
+	// Ceres: Lucky Shot
+	//=================================================================================================================
+	"ceres_lucky_shot"
+	{
+		"ID"							"50199"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_ceres/ceres_lucky_shot"
+		"AbilityTextureName"			"ceres_lucky_shot"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "chance_pct" "17"
+            "duration" "1.5"
+            "armor"
+            {
+                "value" "4 6 8 10"
+                "LinkedSpecialBonus" "special_bonus_unique_ceres_lucky_shot_armor"
+            }
+        }
+	}
+
+	//=================================================================================================================
+	// Ceres: Combat Proficiency
+	//=================================================================================================================
+	"ceres_combat_proficiency"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50200"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_ceres/ceres_combat_proficiency"
+		"AbilityTextureName"			"ceres_combat_proficiency_alt"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"MaxLevel"						"1"
+		"FightRecapLevel"				"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "agi_per_kill"
+            {
+                "value" "0.2"
+                "LinkedSpecialBonus" "special_bonus_unique_ceres_combat_proficiency"
+            }
+        }
+	}
+
+	//=================================================================================================================
+	// Ceres: Explosive Bullets
+	//=================================================================================================================
+	"ceres_explosive_bullets"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50201"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_ceres/ceres_explosive_bullets"
+		"AbilityTextureName"			"ceres_explosive_bullets_alt3"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"FightRecapLevel"				"2"
+
+		"HasShardUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "base_damage_pct" "25 45 65"
+            "radius" "200"
+            "shard_projectile_speed" "2800"
+            "shard_crit" "200 325 450"
+            "shard_reload_time" "0.8"
+            "shard_bullets" "3"
+            "shard_range" "1000"
+            "shard_duration" "6"
+            "cooldown" "30"
+        }
+	}
+
+	//=================================================================================================================
+	// Ceres: Airstrike ( scepter ability )
+	//=================================================================================================================
+	"ceres_airstrike"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50207"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_ceres/ceres_airstrike"
+		"AbilityTextureName"			"ceres_airstrike"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"1"
+
+		"IsGrantedByScepter"			"1"
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"1200"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"25.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"90"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "distance" "1200"
+            "base_damage" "400"
+            "agility_damage" "200"
+            "puddle_radius" "250"
+            "slow" "40"
+            "puddle_base_damage" "100"
+            "puddle_dps" "1"
+            "debuff_duration" "0.5"
+            "puddle_duration" "5.5"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Ceres Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_ceres_machine_gun_cooldown"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50202"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "4"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Ceres Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_ceres_lucky_shot_armor"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50203"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "4"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Ceres Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_ceres_machine_gun_duration"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50204"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "1"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Ceres Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_ceres_machine_gun_damage_reduction"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50205"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "10"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Ceres Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_ceres_combat_proficiency"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50206"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "0.1"
+        }
+	}
+}

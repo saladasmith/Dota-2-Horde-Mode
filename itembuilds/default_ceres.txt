@@ -1,0 +1,63 @@
+"itembuilds"
+{
+	"author"		"Nocturne of Shadows"
+	"hero"			"npc_dota_hero_ceres"
+	"Title"			"Recommended items for Wrathsfury"
+	
+	"Items"
+	{		
+		"#DOTA_Item_Build_Starting_Items"
+		{
+			"item"		"item_clarity"
+			"item"		"item_branches"
+			"item"		"item_branches"
+			"item"		"item_horde_magic_stick"
+			"item"		"item_horde_orb_of_venom"
+		}
+		
+		"#DOTA_Item_Build_Early_Game"
+		{	
+			"item"		"item_horde_magic_wand"
+			"item"		"item_horde_orb_of_corrosion"
+			"item"		"item_mask_of_madness"
+			"item"		"item_boots"
+		}
+		
+		"#DOTA_Item_Build_Mid_Items"
+		{
+			"item"		"item_boots_of_power"
+			"item"		"item_horde_maelstrom"
+			"item"		"item_mask_of_insanity"
+			"item"		"item_horde_desolator"
+			"item"		"item_horde_lance_2"
+		}
+		
+		"#DOTA_Item_Build_Late_Items"
+		{	
+			"item"		"item_boots_of_agility"
+			"item"		"item_exalted_mjollnir"
+			"item"		"item_horde_infernal_desolator"
+			"item"		"item_horde_lance_6"
+			"item"		"item_horde_rhyziks_eye"
+			"item"		"item_greater_crit"
+		}
+		
+		"#DOTA_Item_Build_More_Items"
+		{
+			"item"		"item_pegasus_boots"
+			"item"		"item_boots_of_travel_3"
+			"item"		"item_ultimate_scepter"
+			"item"		"item_manta_2"
+			"item"		"item_hallowed_durandal"
+			"item"		"item_trident"
+			"item"		"item_foulfells_satanic"
+			"item"		"item_aghanims_shard"
+			"item"		"item_sacred_trident"
+			"item"		"item_swift_blink"
+			"item"		"item_hand_of_midas"
+			"item"		"item_horde_moon_shard"
+			"item"		"item_exalted_silver_edge"
+			"item"		"item_cursed_rapier"
+		}
+	}
+}

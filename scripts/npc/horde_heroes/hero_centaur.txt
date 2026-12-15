@@ -1,0 +1,145 @@
+"HeroCentaur"
+{
+	//=================================================================================================================
+	// Centaur Warchief: Hoof Stomp
+	//=================================================================================================================
+	"centaur_hoof_stomp"
+	{	
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"stomp_damage"
+			{
+				"value"			"120 200 280 360"
+				"CalculateSpellDamageTooltip" "1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Centaur Warchief: Double Edge
+	//=================================================================================================================
+	"centaur_horde_double_edge"
+	{
+		"ID"							"50068"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_centaur/centaur_horde_double_edge"
+		"AbilityTextureName"			"centaur_double_edge"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Centaur.DoubleEdge"
+		
+        "HasShardUpgrade"            	"1"
+
+		// Stats		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"3.5"
+		"AbilityCastRange"				"150 150 150 150"
+		"AbilityCastPoint"				"0.25"
+
+		//------------------------------------------------------------------------------
+		"AbilityManaCost"				"0 0 0 0"
+
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{	
+			"edge_damage"					
+			{
+				"value"							"120 180 240 300"			
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"strength_damage"
+			{
+				"value"								"60 90 120 150"
+				"special_bonus_unique_centaur_4" 	"+50"
+			}
+			"stack_duration"		
+			{
+				"value"				"0"
+				"special_bonus_facet_centaur_counter_strike"		"=6"
+			}
+			"pct_of_incoming_damage_as_bonus"  
+			{
+				"value"				"0"
+				"special_bonus_facet_centaur_counter_strike"		"=25"
+			}
+			"max_damage_increase_pct"
+			{
+				"value"				"0"
+				"special_bonus_facet_centaur_counter_strike"		"=100"
+			}
+			"radius"
+			{
+				"value"						"220"
+				"affected_by_aoe_increase"	"1"
+			}
+			"shard_str_pct"
+			{
+				"special_bonus_shard"		"+2"
+			}
+			"shard_str_duration"
+			{
+				"special_bonus_shard"		"+15"
+			}
+			"shard_max_stacks"
+			{
+				"special_bonus_shard"		"+25"
+			}
+			"shard_slow"
+			{
+				"special_bonus_shard"		"+25"
+			}
+			"shard_slow_duration"
+			{
+				"special_bonus_shard"		"+2"
+			}
+		}
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Centaur Warchief: Return (Retaliate)
+	//=================================================================================================================
+	"centaur_return"
+	{	
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"return_damage_str"			"20 30 40 50"
+		}
+	}
+
+	//=================================================================================================================
+	// Centaur: Stampede
+	//=================================================================================================================
+	"centaur_stampede"
+	{			
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"			
+			{
+				"value"								"4 4.5 5.0"
+			}
+			"strength_damage"	
+			{
+				"value"							"2.0 4.0 6.0"			
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"AbilityCooldown"
+			{
+				"value"					"60 50 40"
+				"special_bonus_unique_centaur_5"	"-15"
+			}
+		}
+	}
+}

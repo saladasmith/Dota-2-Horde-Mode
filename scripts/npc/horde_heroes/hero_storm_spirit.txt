@@ -1,0 +1,173 @@
+"HeroStormSpirit"
+{
+	//=================================================================================================================
+	// Storm: Bloodstorm
+	//=================================================================================================================
+	"storm_spirit_horde_galvanized"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50310"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_storm_spirit/storm_spirit_horde_galvanized"
+		"AbilityTextureName"			"storm_spirit_galvanized"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_SKIP_FOR_KEYBINDS"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"1"
+		"Innate"						"1"
+		"IsBreakable"					"1"
+
+		"AbilityValues"
+		{
+			"mp_per_kill"			"0.1"
+			"charges_per_ult"		"6"
+			"aoe"					
+			{
+				"value"		"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			"charges_per_death"		"30"
+			"max_charges"			"300"
+		}
+	}
+
+	//=================================================================================================================
+	// Storm Spirit: Overload
+	//=================================================================================================================
+	"storm_spirit_horde_overload"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50251"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_storm_spirit/storm_spirit_horde_overload"
+		"AbilityTextureName"			"storm_spirit_overload"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"					"Hero_StormSpirit.Overload"
+
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_5"
+
+		"AbilityDuration"				"0.8"
+		"HasShardUpgrade"				"1"
+		"IsBreakable"					"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"overload_aoe"
+			{
+				"value"			"300"		
+				"affected_by_aoe_increase"	"1"
+			}
+			"overload_move_slow"		"-80"
+			"overload_attack_slow"		"-80"
+			"overload_damage"
+			{
+				"value"						"50 80 110 140"
+				"special_bonus_unique_storm_spirit_overload_aspd"		"+20.0"				
+			}
+			"shard_activation_radius"
+			{
+				"value"						"750"
+				"affected_by_aoe_increase"	"1"
+				"RequiresShard"				"1"
+			}
+			"shard_activation_charges"
+			{
+				"value"						"6"
+				"RequiresShard"				"1"
+			}
+			"shard_activation_duration"
+			{
+				"value"						"12"
+				"RequiresShard"				"1"
+			}
+			"shard_manacost"
+			{
+				"value"						"150"
+				"RequiresShard"				"1"
+			}
+			"shard_cooldown"
+			{
+				"value"						"10"
+				"RequiresShard"				"1"
+			}
+			"shard_attack_speed_bonus"
+			{
+				"value"						"40"
+				"RequiresShard"				"1"
+			}
+			"overload_cast_range"
+			{
+				"value"												"0"
+				"special_bonus_unique_storm_spirit_overload_aspd"	"+150.0"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Storm Spirit
+	//=================================================================================================================
+	"storm_spirit_static_remnant"
+	{
+		"AbilityValues"
+		{
+			"static_remnant_damage_radius"	
+			{
+				"value"			"360"
+				"DamageTypeTooltip"			"DAMAGE_TYPE_NONE"
+				"affected_by_aoe_increase"	"1"
+			}
+			"static_remnant_damage"			
+			{
+				"value"									"140 200 260 320"
+				"special_bonus_unique_storm_spirit_5"	"+60"
+			}
+		}
+	}
+	//=================================================================================================================
+	// Ability: Electric Vortex
+	//=================================================================================================================
+	"storm_spirit_electric_vortex"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"16 14 12 10"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{		
+			"electric_vortex_self_slow"	"-10"
+			"AbilityDuration"				
+			{
+				"value"				"1.4 2.0 2.6 3.2"
+				"special_bonus_unique_storm_spirit"	"+0.4"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Storm Spirit Ball Lightning
+	//=================================================================================================================
+	"storm_spirit_ball_lightning"
+	{
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"12 16 20"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"ball_lightning_initial_mana_percentage"		"5"
+			"ball_lightning_travel_cost_percent"			"0.45"		
+		}
+	}
+}

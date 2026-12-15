@@ -1,0 +1,145 @@
+"HeroVenomancer"
+{
+	//=================================================================================================================
+	// Venomancer: Venomous Gale
+	//=================================================================================================================
+	"venomancer_horde_venomous_gale"
+	{
+		"ID"							"50157"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_venomancer/venomancer_horde_venomous_gale"
+		"AbilityTextureName"			"venomancer_venomous_gale"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Venomancer.VenomousGale"
+		"HasShardUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+ 		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_1"
+		"AbilityCastGestureSlot"		"DEFAULT"
+		"AbilityCastRange"				"800"
+		"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+		
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"125"
+		
+		// Special	
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"				"5"
+			"strike_damage"			
+			{
+				"value"					"70 140 210 280"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"tick_damage"			
+			{
+				"value"					"30 60 90 120"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"tick_interval"			"1.0"
+			"movement_slow"			"-50 -60 -70 -80"
+			"radius"				
+			{
+				"value"		"125"
+				"affected_by_aoe_increase"	"1"
+			}
+			"speed"					"1200 1200 1200 1200"
+			"create_wards"
+			{
+				"value"												"0"
+				"special_bonus_facet_venomancer_plague_carrier"		"+1"	// NOTE: boolean, not a uint that is the number of wards created
+			}
+			"num_created_wards_tooltip"
+			{
+				"value"												"0"
+				"special_bonus_facet_venomancer_plague_carrier"		"+2"	// NOTE: tooltip only
+			}
+			"AbilityCooldown"
+			{
+				"value"												"18 16 14 12"
+				"special_bonus_unique_venomancer_3"					"-5"
+			}
+			"vision_radius"			"280"
+
+			"explosion_damage"		
+			{
+				"special_bonus_shard"	"300"
+			}
+			"explosion_stun_duration"	
+			{
+				"special_bonus_shard"	"1.6"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Venomancer: Latent Toxicity
+	//=================================================================================================================
+	"venomancer_latent_poison"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"10"
+	}
+
+	//=================================================================================================================
+	// Venomancer: Venomous Gale
+	//=================================================================================================================
+	"venomancer_venomous_gale"
+	{
+		"AbilityCooldown"               "15"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"strike_damage"			"80 100 125 150"
+		}
+	}
+	//=================================================================================================================
+	// Venomancer: Poison Sting
+	//=================================================================================================================
+	"venomancer_poison_sting"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"
+			{
+				"value"				"10 25 40 55"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+		}
+	}
+	//=================================================================================================================
+	// Venomancer: Poison Nova
+	//=================================================================================================================
+	"venomancer_poison_nova"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"					"2"
+		}
+	}
+
+	//=================================================================================================================
+	// Venomancer: Noxious Plague
+	//=================================================================================================================
+	"venomancer_noxious_plague"
+	{
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"70"
+	}
+}

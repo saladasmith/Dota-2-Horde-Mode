@@ -1,0 +1,395 @@
+"Donator_Pets"
+{
+
+	//=================================================================================
+	// Pet
+	//=================================================================================
+	"npc_donator_pet"
+	{
+		// General
+		//----------------------------------------------------------------
+		"BaseClass"					"npc_dota_base_additive"
+		"Model"						"models/courier/doom_demihero_courier/doom_demihero_courier.vmdl"        
+		"Level"						"1"
+		"ModelScale"				"1.0"
+		"UnitLabel"					"donator_companion"        
+
+		// Abilities
+		//----------------------------------------------------------------
+		"Ability1"					"neutral_spell_immunity"
+
+		// Armor
+		//----------------------------------------------------------------
+		"ArmorPhysical"             "0"
+		"MagicalResistance"         "0"
+
+		// Attack
+		//----------------------------------------------------------------
+		"AttackCapabilities"        "DOTA_UNIT_CAP_NO_ATTACK"
+		"AttackDamageMin"           "0"
+		"AttackDamageMax"           "0"
+		"AttackRate"                "0.0"
+		"AttackRange"               "0"
+
+		// Bounds
+		//----------------------------------------------------------------
+		"HealthBarOffset"           "240"
+		"BoundsHullName"            "DOTA_HULL_SIZE_SMALL"
+
+		// Bounty
+		//----------------------------------------------------------------
+		"BountyXP"                  "0"
+		"BountyGoldMin"             "0"
+		"BountyGoldMax"             "0"
+
+		// Movement
+		//----------------------------------------------------------------
+		"MovementCapabilities"      "DOTA_UNIT_CAP_MOVE_GROUND"
+		"MovementSpeed"             "480"
+		"MovementTurnRate"          "0.5"
+
+		// Status
+		//----------------------------------------------------------------
+		"StatusHealth"				"1"
+		"StatusHealthRegen"			"0.0"
+		"StatusMana"				"0"
+		"StatusManaRegen"			"0.0"
+
+		// Team
+		//----------------------------------------------------------------
+		"TeamName"                  "DOTA_TEAM_NEUTRALS"
+		"CombatClassAttack"         "DOTA_COMBAT_CLASS_ATTACK_BASIC"
+		"CombatClassDefend"         "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+		"UnitRelationshipClass"     "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_WARD"
+
+		// Vision
+		//----------------------------------------------------------------
+		"VisionDaytimeRange"        "0"
+		"VisionNighttimeRange"      "0"
+	}
+
+	"npc_donator_pet_devourling"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/devourling/devourling.vmdl"
+	}
+
+	"npc_donator_pet_doomling"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/doom_demihero_courier/doom_demihero_courier.vmdl"
+	}
+
+	"npc_donator_pet_huntling"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/huntling/huntling.vmdl"
+	}
+
+	"npc_donator_pet_krobeling"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/krobeling/krobeling.vmdl"
+	}
+
+	"npc_donator_pet_seekling"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/seekling/seekling.vmdl"
+	}
+
+	"npc_donator_pet_venoling"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/venoling/venoling.vmdl"
+	}
+
+	//Golden version
+	"npc_donator_pet_devourling_golden"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/devourling/devourling.vmdl"
+	}
+
+	"npc_donator_pet_doomling_golden"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/doom_demihero_courier/doom_demihero_courier.vmdl"
+	}
+
+	"npc_donator_pet_huntling_golden"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/huntling/huntling.vmdl"
+	}
+
+	"npc_donator_pet_krobeling_golden"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/krobeling_gold/krobeling_gold.vmdl"
+	}
+
+	"npc_donator_pet_seekling_golden"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/seekling/seekling.vmdl"
+	}
+
+	"npc_donator_pet_venoling_golden"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/venoling/venoling.vmdl"
+	}
+	//////
+
+	"npc_donator_pet_itsy"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/itsy/itsy.vmdl"
+	}
+
+	"npc_donator_pet_scuttling_scotty"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/scuttling_scotty_penguin/scuttling_scotty_penguin.vmdl"
+	}
+
+	"npc_donator_pet_corsair"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/corsair_ship/corsair_ship.vmdl"
+	}
+
+	"npc_donator_pet_inky_the_hexapus"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/g1_courier/g1_courier.vmdl"
+	}
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	"npc_donator_pet_hakobi_and_tenneko"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/shibe_dog_cat/shibe_dog_cat.vmdl"
+	}
+
+
+	"npc_donator_pet_boooofus"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/boooofus_courier/boooofus_courier.vmdl"
+	}
+
+	"npc_donator_pet_fraidy_jack"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/little_fraid_the_courier_of_simons_retribution/little_fraid_the_courier_of_simons_retribution.vmdl"
+	}
+
+	"npc_donator_pet_coral_the_furryfish"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/coral_furryfish/coral_furryfish.vmdl"
+	}
+
+	"npc_donator_pet_hwytty_and_shyzzyrd"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/donkey_crummy_wizard_2014/donkey_crummy_wizard_2014.vmdl"
+	}
+
+	"npc_donator_pet_jumo"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/jumo/jumo.vmdl"
+	}
+
+	"npc_donator_pet_waldi_the_faithful"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/waldi_the_faithful/waldi_the_faithful.vmdl"
+	}
+
+	"npc_donator_pet_amaterasu"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/amaterasu/amaterasu.vmdl"
+	}
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	"npc_donator_pet_gold_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan.vmdl"
+	}
+
+	"npc_donator_pet_platinum_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan.vmdl"
+	}
+
+	"npc_donator_pet_lava_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan_elemental.vmdl"
+	}
+
+	"npc_donator_pet_ice_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan_elemental.vmdl"
+	}
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	"npc_donator_pet_spiteful_djinn_golem"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/warlock/golem/warlock_the_infernal_master_golem/warlock_the_infernal_master_golem.vmdl"
+	}
+
+	"npc_donator_pet_tribal_pathways_golem"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/warlock/golem/ti9_cache_warlock_tribal_warlock_golem/ti9_cache_warlock_tribal_golem_alt.vmdl"
+	}
+
+	"npc_donator_pet_hellsworn_construct_golem"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/warlock/golem/hellsworn_golem/hellsworn_golem.vmdl"
+	}
+
+	"npc_donator_pet_beholden_of_the_banished_ones_golem"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/warlock/golem/puppet_summoner_golem/puppet_summoner_golem.vmdl"
+	}
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	"npc_donator_pet_faceless_rex"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/faceless_rex/faceless_rex.vmdl"
+	}
+
+	"npc_donator_pet_darkmoon_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan.vmdl"
+	}
+
+	"npc_donator_pet_desert_sands_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan.vmdl"
+	}
+
+	"npc_donator_pet_jade_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan.vmdl"
+	}
+
+	"npc_donator_pet_honey_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan_ti9.vmdl"
+	}
+
+	"npc_donator_pet_aghanim_roshan"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/courier/baby_rosh/babyroshan_ti10.vmdl"
+	}
+
+	"npc_donator_pet_cat_lvl1"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/courier_ti10_radiant/courier_ti10_radiant_lvl1/courier_ti10_radiant_lvl1.vmdl"
+	}
+
+	"npc_donator_pet_cat_lvl2"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/courier_ti10_radiant/courier_ti10_radiant_lvl2/courier_ti10_radiant_lvl2.vmdl"
+	}
+
+	"npc_donator_pet_cat_lvl3"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/courier_ti10_radiant/courier_ti10_radiant_lvl3/courier_ti10_radiant_lvl3.vmdl"
+	}
+
+	"npc_donator_pet_cat_lvl4"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/courier_ti10_radiant/courier_ti10_radiant_lvl4/courier_ti10_radiant_lvl4.vmdl"
+	}
+
+	"npc_donator_pet_cat_lvl5"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/courier_ti10_radiant/courier_ti10_radiant_lvl5/courier_ti10_radiant_lvl5.vmdl"
+	}
+
+	"npc_donator_pet_cat_lvl6"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/courier_ti10_radiant/courier_ti10_radiant_lvl6/courier_ti10_radiant_lvl6.vmdl"
+	}
+
+	"npc_donator_pet_cat_lvl7"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/items/courier/courier_ti10_radiant/courier_ti10_radiant_lvl7/courier_ti10_radiant_lvl7.vmdl"
+	}
+
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+															// Demi Heroes //
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+	//*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/
+
+	"npc_donator_pet_hero_nevermore"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/heroes/nevermore/nevermore.vmdl"
+	}
+
+	"npc_donator_pet_hero_demon_marauder"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/heroes/terrorblade/terrorblade.vmdl"
+	}
+
+	"npc_donator_pet_hero_rylai"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/heroes/crystal_maiden/crystal_maiden.vmdl"
+	}
+
+	"npc_donator_pet_hero_wisp"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/heroes/wisp/wisp.vmdl"
+	}
+
+	"npc_donator_pet_hero_lina"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/heroes/lina/lina.vmdl"
+	}
+	
+	"npc_donator_pet_hero_butcher"
+	{
+		"BaseClass"					"npc_donator_pet"
+		"Model"						"models/heroes/pudge/pudge.vmdl"
+	}
+}

@@ -1,0 +1,216 @@
+"HeroWitchDoctor"
+{
+	//=================================================================================================================
+	// Witch Doctor: Paralyzing Cask
+	//=================================================================================================================
+	"witch_doctor_horde_paralyzing_cask"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50164"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_witch_doctor/witch_doctor_horde_paralyzing_cask"
+		"AbilityTextureName"			"witch_doctor_paralyzing_cask"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_WitchDoctor.Paralyzing_Cask_Cast"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0.35 0.35 0.35 0.35"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"20.0 18.0 16.0 14.0"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"70"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"80 100 120 140"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"				"0.8"
+			"base_damage"				
+			{
+				"value"					"50"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"bounce_range"			
+			{	
+				"value"		"575 575 575 575"
+				"affected_by_aoe_increase"	"1"
+			}
+			"bounces"				
+			{ 
+				"value"									"3 5 7 9"
+				"special_bonus_unique_witch_doctor_3"	"+2"
+			}
+			"speed"					"1200"
+			"bounce_delay"			"0.1"
+			"bounce_bonus_damage"
+			{
+				"value"							"0"
+				"CalculateSpellDamageTooltip"	"1"
+				"special_bonus_facet_witch_doctor_headhunter"	"+30"
+				"RequiresFacet"				"witch_doctor_headhunter"
+			}
+			"radius"			
+			{	
+				"value"		"250"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+
+	//=================================================================================================================
+	// Witch Doctor: Maledict
+	//=================================================================================================================
+	"witch_doctor_maledict"
+	{
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_CREEP"
+	}
+	
+	//=================================================================================================================
+	// Witch Doctor: Voodoo Switcheroo (Shard Ability)
+	//=================================================================================================================
+	"witch_doctor_horde_voodoo_switcheroo"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50165"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_witch_doctor/witch_doctor_horde_voodoo_switcheroo"
+		"AbilityTextureName"			"witch_doctor_voodoo_switcheroo"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_SHOW_IN_GUIDES"
+		"MaxLevel"						"1"
+		"IsGrantedByShard"				"1"
+		"HasShardUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"15"
+
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"250"
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{	
+			"duration"						"3"
+			"bonus_accuracy"				"50"
+			"attack_speed_reduction"		"30"
+			"base_attack_time"				"0.314"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+
+	//=================================================================================================================
+	// Witch Doctor: Death Ward
+	//=================================================================================================================
+	"witch_doctor_horde_death_ward"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50166"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_witch_doctor/witch_doctor_horde_death_ward"
+		"AbilityTextureName"			"witch_doctor_death_ward"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_CHANNELLED"
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES | DOTA_UNIT_TARGET_FLAG_NOT_ATTACK_IMMUNE | DOTA_UNIT_TARGET_FLAG_FOW_VISIBLE | DOTA_UNIT_TARGET_FLAG_NO_INVIS"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"FightRecapLevel"				"2"
+		"HasScepterUpgrade"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"500"
+		"AbilityCastPoint"				"0.35"
+
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"40 30 20"
+		"AbilityChannelTime"			"8"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"200"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"
+			{
+				"value"							"90 150 210"
+				"CalculateSpellDamageTooltip"   "0"
+			}
+			"base_attack_time"				"0.22"
+			"attack_range"					"700 775 850"
+			"channel_time_tooltip"			"8.0"
+			"bounces"
+			{
+				"value"							"2"
+				"special_bonus_scepter"			"+2 +4 +6"
+			}
+			"bounce_radius"					"650"
+			"bonus_accuracy"
+			{
+				"value"							"50"
+				"special_bonus_scepter"			"+50"
+				"RequiresScepter"				"1"
+			}
+			"replicate_items"
+			{
+				"value"										"0"
+				"special_bonus_unique_witch_doctor_items"	"+1"
+			}
+			"no_channel"
+			{
+				"value"					"0"
+				"special_bonus_facet_witch_doctor_cleft_death"	"=1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Witch Doctor Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_witch_doctor_items"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50167"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

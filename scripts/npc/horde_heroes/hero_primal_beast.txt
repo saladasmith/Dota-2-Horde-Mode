@@ -1,0 +1,169 @@
+"HeroPrimalBeast"
+{
+	//=================================================================================================================
+	// Primal Beast: Onslaught
+	//=================================================================================================================
+	"primal_beast_onslaught"
+	{
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"20 17 14 11"
+	}
+
+	//=================================================================================================================
+	//Primal Beast: Trample
+	//=================================================================================================================
+	"primal_beast_trample"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"													"14"
+				"special_bonus_unique_primal_beast_trample_cooldown"	"-5"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Primal Beast: Uproar
+	//=================================================================================================================
+	"primal_beast_horde_uproar"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50292"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_primal_beast/primal_beast_horde_uproar"
+		"AbilityTextureName"			"primal_beast_uproar"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"AbilityCooldown"				"0"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_3"
+		"AbilityCastGestureSlot"		"DEFAULT"
+
+		"HasScepterUpgrade" 			"1"
+		"IsBreakable"					"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_damage"				"10 15 20 25"
+			"bonus_damage_per_stack"	"10 16 22 28"
+			"stack_limit"				"8"
+			"damage_limit"				"10"
+			"stack_duration"			"20"
+			"move_slow_per_stack"		"6"
+			"slow_duration"				"3.0"
+			"damage_min"				"20"
+			"damage_max"				"2000"
+			"radius"					
+			{
+				"value"			"900"
+				"affected_by_aoe_increase"	"1"	
+			}
+			"roared_bonus_armor"
+			{
+				"value"												"0.6 1.2 1.8 2.4"
+				"special_bonus_unique_primal_beast_uproar_armor"	"+2.5"
+			}
+			"roar_duration"				"7"
+			"should_dispell"
+			{
+				"special_bonus_unique_primal_beast_roar_dispells"	"+1"
+			}
+			//Scepter
+			"projectiles_per_stack"			
+			{
+				"value"					"2"
+				"RequiresScepter"		"1"
+			}
+            "projectile_distance"        
+            {
+				"value"					"1400"
+				"RequiresScepter"		"1"
+				"affected_by_aoe_increase"	"1"
+			}
+            "projectile_width"           
+            {
+				"value"					"75"
+				"RequiresScepter"		"1"
+				"affected_by_aoe_increase"	"1"
+			}
+            "projectile_damage"          
+            {
+				"value"							"100"
+				"RequiresScepter"				"1"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_MAGICAL"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+			"projectile_damage_strength"          
+            {
+				"value"							"25"
+				"RequiresScepter"				"1"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_MAGICAL"
+				"CalculateSpellDamageTooltip"	"1"
+			}
+            "projectile_speed"           
+            {
+				"value"				"500"
+				"RequiresScepter"	"1"
+			}
+            "splinter_angle"                      
+            {
+				"value"				"30"
+				"RequiresScepter"	"1"
+			}
+            "max_split_amount"                  
+            {
+				"value"				"2"
+				"RequiresScepter"	"1"
+			}
+            "split_delay"                	  
+            {
+				"value"				"1.25"
+				"RequiresScepter"	"1"
+			}
+            "projectile_break_duration"			
+            {
+				"value"				"2.5"
+				"RequiresScepter"	"1"
+			}
+			"projectile_waves"
+			{
+				"value"				"3"
+				"RequiresScepter"	"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Pulverize
+	//=================================================================================================================
+	"primal_beast_pulverize"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"
+			{
+				"value"						"180 255 330"
+			}
+		}
+	}
+
+	//=================================================================================================================
+    // Primal Beast: Rock Throw (Shard)
+    //=================================================================================================================
+    "primal_beast_rock_throw"
+    {
+        // Time     
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityCooldown"               "15"
+    }
+}

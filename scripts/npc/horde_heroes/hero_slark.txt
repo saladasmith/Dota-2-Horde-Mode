@@ -1,0 +1,189 @@
+"HeroSlark"
+{
+	//=================================================================================================================
+	// Slark: Dark Pact
+	//=================================================================================================================
+	"slark_dark_pact"
+	{
+		"AbilityValues"
+		{	
+			"total_damage"			
+			{
+				"value"					"105 185 265 345"
+				"special_bonus_unique_slark_2" "+70"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Slark: Essence Shift
+	//=================================================================================================================
+	"slark_horde_essence_shift"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50136"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_slark/slark_horde_essence_shift"
+		"AbilityTextureName"			"slark_essence_shift"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"MaxLevel"						"1"
+		"IsBreakable"					"1"
+		"Innate"						"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"agi_gain"				"2"
+			"damage_loss"			"2"
+			"attack_speed_loss"		"0.5"
+			"duration"				"10 20 30 40"
+			"agi_per_stack"			"1"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+
+	//=================================================================================================================
+	// Ability: Slark Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_slark_essence_shift"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50137"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "900"
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus (Agi per Essence Shift stack)
+	//=================================================================================================================
+	"special_bonus_unique_slark_5"
+	{	
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value"
+            {
+                "value" "0.5"
+                "ad_linked_abilities" "slark_essence_shift"
+            }
+        }
+	}
+
+
+	//=================================================================================================================
+	// Slark: Pounce
+	//=================================================================================================================
+	"slark_horde_pounce"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50138"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_slark/slark_horde_pounce"
+		"AbilityTextureName"			"slark_pounce"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"16 14 12 10"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"75 75 75 75"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"pounce_distance"			"700"
+			"pounce_speed"				"933.33"
+			"pounce_acceleration"		"7000.0"
+			"pounce_radius"			
+			{
+				"value"		"120"
+				//"affected_by_aoe_increase"	"1"
+			}
+			"leash_duration"		
+			{
+				"value"					"2.5 2.75 3 3.25"
+				"special_bonus_unique_slark" "+0.5"
+			}
+			"leash_radius"				"400"
+			"leash_attacks"
+			{
+				"value"								"3 4 5 6"
+				"special_bonus_unique_slark_pounce"	"+3"
+			}
+			"leash_attacks_radius"		"300"
+			"essence_stacks"
+			{
+				"value"						"0"
+				"special_bonus_facet_slark_leeching_leash"	"1"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Slark: Saltwater Shiv
+	//=================================================================================================================
+	"slark_saltwater_shiv"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_ATTACK | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING | DOTA_ABILITY_BEHAVIOR_AUTOCAST"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+	}
+
+	//=================================================================================================================
+	// Ability: Slark Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_slark_pounce"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50139"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+
+	//=================================================================================================================
+	// Ability: Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_slark_4"
+	{		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value"
+            {
+                "value" "16"
+                "ad_linked_abilities" "slark_essence_shift"
+            }
+        }
+	}
+
+}

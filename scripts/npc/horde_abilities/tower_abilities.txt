@@ -1,0 +1,169 @@
+"Towers"
+{
+
+    //=================================================================================================================
+    // Mega Tower: Strafe
+    //=================================================================================================================
+    "mega_tower_strafe"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50000"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"					"units/towers/mega_tower_strafe"
+        "AbilityTextureName"			"clinkz_strafe"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "1"
+
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "attack_speed_bonus" "200"
+            "damage_block" "50"
+            "hp_percent" "1"
+            "true_strike" "25"
+            "bash_chance" "25"
+        }
+    }
+
+    //=================================================================================================================
+    // Dire Tower: Anti Long-Range
+    //=================================================================================================================
+    "tower_anti_sniper"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50001"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"					"units/towers/tower_anti_sniper"
+        "AbilityTextureName"			"tower_anti_sniper"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "1"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "reset" "5"
+        }
+
+    }
+
+    //=================================================================================================================
+    // Radiant Tower: Multi-Shot
+    //=================================================================================================================
+    "tower_radiant_multi_shot"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50002"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"					"units/towers/tower_radiant_multi_shot"
+        "AbilityTextureName"			"radiant_multi_shot"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "4"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "split_count" "3 6 9 12"
+        }
+
+    }
+
+    //=================================================================================================================
+    // Tower: Buff/Debuff Aura
+    //=================================================================================================================
+    "tower_effect_aura"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50003"
+        "BaseClass"                     "ability_lua"
+        "ScriptFile"					"units/towers/tower_effect_aura"
+        "AbilityTextureName"            "tower_effect_aura"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "4"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "aura_radius" "1200"
+            "magic_resistance" "5 10 15 20"
+            "armor" "2 4 6 8"
+            "truestrike" "15 30 45 60"
+        }
+
+    }
+
+    //=================================================================================================================
+    // Tower: Bonus Attributes
+    //=================================================================================================================
+    "tower_enhancer"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50004"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"					"units/towers/tower_enhancer"
+        "AbilityTextureName"            "tower_enhance"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"               "1"
+        "MaxLevel"                      "10"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_armor" "4 8 12 16 20 24 28 32 36 40"
+            "bonus_health" "100 200 300 400 500 600 700 800 900 1000"
+            "bonus_health_regen_pct" "0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1"
+            "bonus_damage" "20 40 60 80 100 120 140 160 180 200"
+            "bonus_attack_speed" "20 40 60 80 100 120 140 160 180 200"
+        }
+
+    }
+
+    //=================================================================================================================
+    // Tower: Global Offense Penalty
+    //=================================================================================================================
+    "tower_offense_penalty"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                            "50005"
+        "BaseClass"					    "ability_lua"
+        "ScriptFile"					"units/towers/tower_offense_penalty"
+        "AbilityTextureName"            "global_debuff"
+
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"					"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"				"1"
+        "MaxLevel"                      "1"
+    }
+
+}

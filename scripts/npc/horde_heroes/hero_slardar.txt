@@ -1,0 +1,66 @@
+"HeroSlardar"
+{
+	//=================================================================================================================
+	// Slardar: Slithereen Crush
+	//=================================================================================================================
+	"slardar_slithereen_crush"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"crush_damage"			
+			{
+				"value"							"150 200 250 300"
+				"special_bonus_unique_slardar"	"+125"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Slardar: Bash of the Deep
+	//=================================================================================================================
+	"slardar_horde_bash"
+	{
+		"ID"							"50135"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_slardar/slardar_horde_bash"
+		"AbilityTextureName"			"slardar_bash"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"AbilitySound"					"Hero_Slardar.Bash"
+		"IsBreakable"					"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_damage"			
+			{
+				"value"								"75 125 175 225"
+				"special_bonus_unique_slardar_2"	"+50"
+			}
+			"duration"				"1.0"
+			"attack_count"			"3"
+			"radius"				"250"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+
+	//=================================================================================================================
+	// Ability: Slardar Amplify Damage (corrosive haze)
+	//=================================================================================================================
+	"slardar_amplify_damage"
+	{		
+		"AbilityValues"
+		{
+			"duration"
+			{
+				"value"					"25"
+			}
+		}
+	}
+}

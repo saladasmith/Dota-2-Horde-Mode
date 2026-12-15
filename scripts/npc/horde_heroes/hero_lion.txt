@@ -1,0 +1,268 @@
+"HeroLion"
+{
+	//=================================================================================================================
+	// Lion: Finger of Death (nyx?)
+	//=================================================================================================================
+	"lion_finger_of_death"
+	{
+		"AbilityCooldown"				"50.0 40.0 30.0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"					
+			{
+				"value"						"600 850 1100"
+				"special_bonus_scepter"		"+100"
+			}
+		}
+	}
+
+
+	//=================================================================================================================
+	// Lion: Impale
+	//=================================================================================================================
+	"lion_impale"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"			
+			{
+				"value"							"100 180 270 360"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Lion: Hex
+	//=================================================================================================================
+	"lion_horde_voodoo"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50098"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_lion/lion_horde_voodoo"
+		"AbilityTextureName"			"lion_voodoo"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES_STRONG"
+		"FightRecapLevel"				"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"575 600 625 650"
+		"AbilityCastPoint"				"0 0 0 0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"110 140 170 200"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"							"24 20 16 12"
+				"special_bonus_unique_lion_5"	"-2"
+			}
+			"int_damage"
+			{
+				"value"							"150"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_MAGICAL"
+				"CalculateSpellDamageTooltip"	"1"
+			}				
+			"duration"					"2 2.4 2.8 3.2"
+			"movespeed"					"120"
+			"radius"
+			{
+				"value"							"250"
+				"special_bonus_unique_lion_4"	"+250"
+				"affected_by_aoe_increase"		"1"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+
+	//=================================================================================================================
+	// Lion: Finger of Death
+	//=================================================================================================================
+	"lion_horde_finger_of_death"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50099"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"lion_finger_of_death"
+		"ScriptFile"					"heroes/hero_lion/lion_horde_finger_of_death"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"FightRecapLevel"				"2"
+
+		"HasScepterUpgrade"				"1"
+		
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"900"
+		"AbilityCastPoint"				"0.3 0.3 0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"50.0 40.0 30.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"200 400 600"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"					
+			{
+				"value"						"600 800 1000"
+				"special_bonus_scepter"		"+200"
+			}
+			"damage_per_use"					
+			{
+				"value"							"20"
+				"special_bonus_unique_lion_8"	"+15"
+				"CalculateSpellDamageTooltip"	"0"
+			}
+			"punch_bonus_damage_per_stack"
+			{
+				"value"						"5"
+			}
+			"cooldown_scepter"			
+			{
+				"value"							"36 24 12"
+				"RequiresScepter"				"1"
+			}
+			"punch_duration"
+			{
+				"value"						"20"
+				"special_bonus_scepter"		"+10"
+			}
+			"punch_bonus_movespeed"			"30"
+			"punch_attack_range"			"250"
+			"punch_bonus_damage_base"
+			{
+				"value"							"20 30 40"
+				"CalculateSpellDamageTooltip"	"0"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_PHYSICAL"
+			}
+			"cleave_damage"
+			{
+				"value"							"25"
+				"special_bonus_scepter"			"+25"
+				"CalculateSpellDamageTooltip"	"0"
+				"DamageTypeTooltip"				"DAMAGE_TYPE_PHYSICAL"
+			}
+			"punch_grace_period"
+			{
+				"value"						"3"
+			}
+			"cleave_starting_width"
+			{
+				"value"						"150"
+				"affected_by_aoe_increase"	"1"
+			}
+			"cleave_ending_width"
+			{
+				"value"						"350"
+				"affected_by_aoe_increase"	"1"
+			}
+			"cleave_distance"
+			{
+				"value"						"650"
+				"affected_by_aoe_increase"	"1"
+			}
+			"splash_radius_scepter"			
+			{
+				"value"							"325"
+				"affected_by_aoe_increase"		"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Lion: Mana Drain
+	//=================================================================================================================
+	"lion_mana_drain"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"shard_bonus_targets"			
+			{
+				"value"						"4"
+				"RequiresShard"				"1"
+			}		
+			"damage_pct"					
+			{
+				"value"											"0"		
+				"special_bonus_facet_lion_essence_eater"		"+400"
+				"RequiresFacet"									"lion_essence_eater"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+
+	//=================================================================================================================
+	// Ability: Lion Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_lion_finger"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50100"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "value" "15"
+        }
+	}
+
+	//=================================================================================================================
+	// Lion Innate To Hell and Back
+	//=================================================================================================================
+	"lion_to_hell_and_back"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"spell_amp"
+			{
+				"value"							"20"
+				"special_bonus_unique_lion_11"	"+20"
+			}
+			"debuff_amp"
+			{
+				"value"							"20"
+				"special_bonus_unique_lion_11"	"+20"
+			}
+		}
+	}
+}

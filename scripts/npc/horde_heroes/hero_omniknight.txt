@@ -1,0 +1,130 @@
+"HeroOmniknight"
+{
+	//=================================================================================================================
+	// Omniknight: Purification
+	//=================================================================================================================
+	"omniknight_purification"
+	{
+		"AbilityValues"
+		{
+			"heal"					
+			{
+				"value"								"110 200 290 380"
+				"DamageTypeTooltip"					"DAMAGE_TYPE_PURE"
+				"CalculateSpellDamageTooltip" 		"1"
+				"special_bonus_unique_omniknight_1" "+160"
+			}
+			"radius"				
+			{
+				"value"								"350"
+				"affected_by_aoe_increase"			"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Omniknight: Degen Aura
+	//=================================================================================================================
+	"omniknight_degen_lua"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50177"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"omniknight_degen_aura"
+		"ScriptFile"					"heroes/hero_omniknight/omniknight_degen_lua"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ALLIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"FightRecapLevel"				"1"
+		"AbilitySound"					"Hero_Omniknight.Repel"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0"
+		"AbilityCastRange"				"1200"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"24 20 16 12"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"50 75 100 125"
+
+		// Precache
+		//-------------------------------------------------------------------------------------------------------------
+		"precache"
+		{
+			"soundfile"					"soundevents/game_sounds_heroes/game_sounds_omniknight.vsndevts"
+			"soundfile"					"soundevents/voscripts/game_sounds_vo_omniknight.vsndevts"
+		}
+
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "duration" "4 5.5 7 8.5"
+            "aura_radius" "300"
+            "ms_slow_pct" "10 20 30 40"
+            "as_slow" "10 20 30 40"
+            "linger_duration" "1"
+            "active_aoe" "1200"
+        }
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Omniknight: Hammer of Purity (Shard)
+	//=================================================================================================================
+	"omniknight_horde_hammer_of_purity"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50192"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_omniknight/omniknight_horde_hammer_of_purity"
+		"AbilityTextureName"			"omniknight_hammer_of_purity"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK | DOTA_ABILITY_BEHAVIOR_IGNORE_SILENCE | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"AbilitySound"					"Hero_Omniknight.Repel"
+		"IsBreakable"					"1"
+        
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"150"
+		"AbilityCastPoint"				"0.3"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"				"13 10 7 4"
+				"special_bonus_unique_omniknight_3"		"-0.5"
+				//note: AbilityChargeRestoreTime uses these values when it grants the charge
+			}
+			"base_damage"	
+			{
+				"value"								"55 70 85 100"
+				"special_bonus_unique_omniknight_4"	"+75"
+			}
+			"bonus_damage"		"30 60 90 120"
+			"radius"			"250 300 350 400"
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+}

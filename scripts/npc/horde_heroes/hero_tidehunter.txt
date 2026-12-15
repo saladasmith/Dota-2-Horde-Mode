@@ -1,0 +1,131 @@
+"HeroTidehunter"
+{
+	//=================================================================================================================
+	// Tidehunter: Defishency
+	//=================================================================================================================
+	"tidehunter_horde_blubber"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50305"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_tidehunter/tidehunter_horde_blubber"
+		"AbilityTextureName"			"tidehunter_blubber"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_INNATE_UI"
+		"Innate"						"1"
+		"MaxLevel"						"1"
+		"IsBreakable"					"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage_cleanse"
+			{
+				"value"		"500"
+			}
+			"smash_on_purge"
+			{
+				"special_bonus_unique_tidehunter_smash_on_blubber"		"1"
+			}
+			"damage_reset_interval"	"7.0"
+		
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+	
+	//=================================================================================================================
+	// Tidehunter: Kraken Shell
+	//=================================================================================================================
+	"tidehunter_horde_kraken_shell"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50250"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_tidehunter/tidehunter_horde_kraken_shell"
+		"AbilityTextureName"			"tidehunter_kraken_shell"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilitySound"					"Hero_Tidehunter.KrakenShell"
+		"IsBreakable"					"1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_2"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage_reduction"
+			{
+				"value"				"15 35 55 75"
+			}
+			"bonus_reduction_per_kill"
+			{
+				"value"	"0"
+				"special_bonus_facet_tidehunter_kraken_swell"  "0.2"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Tidehunter: Gush
+	//=================================================================================================================
+	"tidehunter_gush"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "gush_damage"
+            {
+                "value" "110 220 330 440"
+                "special_bonus_unique_tidehunter_2" "+100"
+            }
+            "aoe_scepter"
+            {
+                "value" "240 280 320 360"
+				"affected_by_aoe_increase"	"1"
+                "RequiresScepter" "1"
+            }
+        }
+	}
+	//=================================================================================================================
+	// Tidehunter: Anchor Smash
+	//=================================================================================================================
+	"tidehunter_anchor_smash"
+	{
+		"AbilityValues"
+		{
+			"damage_reduction"		
+			{
+				"value"										"-10 -15 -20 -25"
+				"special_bonus_unique_tidehunter_3"			"-5"
+				"CalculateSpellDamageTooltip"				"0"
+				"DamageTypeTooltip"							"DAMAGE_TYPE_NONE"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Tidehunter: Ravage
+	//=================================================================================================================
+	"tidehunter_ravage"
+	{
+		"AbilityDamage"					"350 600 900"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"				"65.0 60.0 55.0"
+				"special_bonus_unique_tidehunter_ravage_cooldown" "-10"
+			}
+		}
+	}
+}

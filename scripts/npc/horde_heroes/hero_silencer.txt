@@ -1,0 +1,340 @@
+"HeroSilencer"
+{
+	//=================================================================================================================
+	// Ability: Silencer Oppressive Silence
+	//=================================================================================================================
+	"silencer_oppressive_silence"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_HIDDEN"
+		"MaxLevel"						"4"
+		"DependentOnAbility"			"silencer_horde_global_silence"
+		"IsBreakable"					"1"
+		"AbilityValues"
+		{
+			"damage_pct"				"8 12 16 20"
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Silencer Mind Eater
+	//=================================================================================================================
+	"silencer_horde_brain_drain"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50303"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_silencer/silencer_horde_brain_drain"
+		"AbilityTextureName"			"silencer_brain_drain"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE"
+		"MaxLevel"						"1"
+		"Innate"						"1"
+
+		"AbilityValues"
+		{
+			"permanent_int_steal_range"	
+			{
+				"value"						"925"			
+				"affected_by_aoe_increase"	"1"
+			}
+			"permanent_int_steal_amount"
+			{
+				"value"						"0.1"
+				//"special_bonus_shard"		"+0.1"
+			}
+			"damage_pct"
+			{	
+				"value"						"5"
+				"hero_levelup"				"+0.5"			
+				"special_bonus_unique_silencer_brain_drain_damage"		"+7"
+			}	
+			"max_stacks"					"1000"
+		}
+	}
+
+	//=================================================================================================================
+	// Silencer: Glaives of Wisdom
+	//=================================================================================================================
+	"silencer_horde_glaives_of_wisdom"
+	{
+		"ID"							"50128"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_silencer/silencer_horde_glaives_of_wisdom"
+		"AbilityTextureName"			"silencer_glaives_of_wisdom"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"HasShardUpgrade"				"1"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDuration"				"0.0 0.0 0.0 0.0"
+		"AbilityCastRange"				"600"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"14 16 18 20"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"intellect_damage_pct"
+			{
+				"value"								"20 30 40 50"
+				"special_bonus_unique_silencer_3"	"+10"
+			}
+			"int_steal"		
+			{
+				"value"						"0.5 1 1.5 2"
+				"special_bonus_shard"		"+0.5"
+			}
+			"int_steal_duration"		
+			{
+				"value"						"20 25 30 35"
+				"special_bonus_unique_silencer_5"	"+10"
+			}
+			"bounce_range"
+			{
+				"special_bonus_shard"							"450"
+				"affected_by_aoe_increase"						"1"
+			}
+			"bounce_count"
+			{
+				"special_bonus_shard"	"1"
+			}
+			"bonus_glaive_damage"
+			{
+				"value"											"30"
+				"special_bonus_unique_silencer_global_damage"	"+40"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Silencer: Glaives of Wisdom
+	//=================================================================================================================
+	"silencer_horde_glaives_of_wisdom_synaptic"
+	{
+		"ID"							"50313"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_silencer/silencer_horde_glaives_of_wisdom_synaptic"
+		"AbilityTextureName"			"silencer_glaives_of_wisdom"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"
+		"MaxLevel"						"5"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDuration"				"0.0 0.0 0.0 0.0 0.0"
+		"AbilityCastRange"				"600"
+		
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"14 16 18 20 20"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"max_level"
+			{
+				"value"												"4"
+				"special_bonus_facet_silencer_spread_the_knowledge" "+1"
+			}
+			"max_level_tooltip"
+			{
+				"special_bonus_facet_silencer_spread_the_knowledge" "=5"
+			}
+			"intellect_damage_pct"
+			{
+				"value"								"20 30 40 50 50"
+				"special_bonus_unique_silencer_3"	"+10"
+			}
+			"int_steal"		
+			{
+				"value"		"0.5 1 1.5 2 2"
+				//"special_bonus_shard"		"+0.5"
+			}
+			"int_steal_duration"		
+			{
+				"value"						"20 25 30 35 35"
+				//"special_bonus_shard"		"+5"
+				"special_bonus_unique_silencer_5"	"+10"
+			}
+			"bounce_range"
+			{
+				"value"													"0"
+				"special_bonus_facet_silencer_spread_the_knowledge"		"=0 =0 =0 =0 =450"
+				"affected_by_aoe_increase"								"1"
+			}
+			"bounce_range_tooltip"
+			{
+				"special_bonus_facet_silencer_spread_the_knowledge"		"+450"
+			}
+			"bounce_count"
+			{
+				"value"													"0"
+				"special_bonus_facet_silencer_spread_the_knowledge"		"=0 =0 =0 =0 =1"
+			}
+			"bounce_count_tooltip"
+			{
+				"special_bonus_facet_silencer_spread_the_knowledge"		"+1"
+			}
+			"bonus_glaive_damage"
+			{
+				"value"											"30"
+				"special_bonus_unique_silencer_global_damage"	"+40"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_2"
+	}
+
+	//=================================================================================================================
+	// Silencer: Global Silence
+	//=================================================================================================================
+	"silencer_horde_global_silence"
+	{
+		"ID"							"50130"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_silencer/silencer_horde_global_silence"
+		"AbilityTextureName"			"silencer_global_silence"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"2"
+		"HasScepterUpgrade"				"1"
+	
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.3 0.3 0.3"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"300 450 600"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"								"65"
+				"special_bonus_unique_silencer_7"	"-20"
+			}
+			"AbilityDuration"
+			{
+				"value"					"4.5 6.5 8.5"
+				"special_bonus_facet_silencer_reverberating_silence"	"=0"
+			}
+			
+			"apply_twice"
+			{
+				"special_bonus_facet_silencer_reverberating_silence" "1"
+			}
+
+			"first_duration"
+			{
+				"special_bonus_facet_silencer_reverberating_silence" "3 4.5 6"
+			}
+
+			"second_duration"
+			{
+				"special_bonus_facet_silencer_reverberating_silence" "1.5 2 2.5"
+			}
+
+			"applies_curse"
+			{
+				"special_bonus_scepter"		"+1"
+			}
+			"curse_radius"
+			{
+				"special_bonus_scepter"		"+1200"
+			}
+
+
+			"bonus_glaive_damage"
+			{
+				"value"											"30"
+				"special_bonus_unique_silencer_global_damage"	"+40"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Silencer: Arcane Curse
+	//=================================================================================================================
+	"silencer_curse_of_the_silent"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"
+			{
+				"value"							"28 44 60 76"
+				"special_bonus_unique_silencer"		"+20"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Silencer: Last Word
+	//=================================================================================================================
+	"silencer_last_word"
+	{
+		// Time
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"13.0 11.0 9.0 7.0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "int_multiplier"
+            {
+                "value" "0.75 1.0 1.25 1.5"
+            }
+            "debuff_duration"
+            {
+                "value" "4"
+            }
+        }
+	}
+
+	//=================================================================================================================
+	// Ability: Silencer Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_silencer_global_damage"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50129"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

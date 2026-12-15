@@ -1,0 +1,206 @@
+"HeroViper"
+{
+	//=================================================================================================================
+	// Viper: Poison Attack
+	//=================================================================================================================
+	"viper_horde_poison_attack"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50158"
+		"BaseClass"						"ability_lua"
+		"AbilityTextureName"			"viper_poison_attack"
+		"ScriptFile"					"heroes/hero_viper/viper_horde_poison_attack"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_AUTOCAST | DOTA_ABILITY_BEHAVIOR_ATTACK"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+
+        "HasShardUpgrade"               "1"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"600"
+		"AbilityCastPoint"				"0"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"0.0"
+
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"0 0 0 0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"10 15 20 25"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"						"4"
+			"damage"					
+			{
+				"value"					"4 8 12 16"
+				"special_bonus_unique_viper_7"	"+25%"
+			}
+			"movement_speed"			
+			{
+				"value"					"3 6 9 12"
+				"special_bonus_unique_viper_7"	"+25%"
+			}
+			"magic_resistance"			
+			{
+				"value"							"3 5 7 9"
+				"special_bonus_unique_viper_4"	"+2"
+			}
+			"max_stacks"					"5"
+			"bonus_range"					"25"
+			"shard_armor_reduction"			"1.0"
+			"shard_max_stacks"				"7"
+			"poison_aoe"					"225"		
+			"accumulated_damage_explosion_pct"		
+			{
+				"special_bonus_facet_viper_poison_burst"			"=100"
+			}
+		}
+
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_1"
+	}
+
+	//=================================================================================================================
+	// Ability: Viper Special Bonus
+	//=================================================================================================================
+	"special_bonus_unique_viper_poison"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50159"
+		"BaseClass"						"special_bonus_undefined"
+		"ScriptFile"					"heroes/hero_viper/viper_poison_attack_talent"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+            "stacks" "1"
+        }
+	}
+
+	//=================================================================================================================
+	// Viper: Nethertoxin
+	//=================================================================================================================
+	"viper_nethertoxin"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"max_damage"
+			{
+				"value"			"50 80 110 140"
+				"LinkedSpecialBonus"	"special_bonus_unique_viper_3"
+			}
+		}
+	}
+
+
+	//=================================================================================================================
+	// Viper: Viper Strike
+	//=================================================================================================================
+	"viper_horde_viper_strike"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50160"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_viper/viper_horde_viper_strike"
+		"AbilityTextureName"			"viper_viper_strike"
+		"FightRecapLevel"				"2"
+		"MaxLevel"						"3"
+
+		// Ability General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_AOE"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellDispellableType"			"SPELL_DISPELLABLE_NO"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+
+		// Ability Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700 800 900"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCastAnimation"			"ACT_DOTA_CAST_ABILITY_4"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"			
+			{
+				"value"								"5"
+				"special_bonus_unique_viper_4"		"+1"
+			}
+
+			"damage"
+			{
+				"value"				"80 120 160"
+				"special_bonus_unique_viper_2"	"+80"
+			}
+			"bonus_movement_speed"	"-60 -70 -80"
+			"bonus_attack_speed"	"-40 -60 -80"
+			"AbilityCooldown"
+			{
+				"value"				"50 40 30"
+				"special_bonus_unique_viper_8"		"-50%"
+			}
+			"AbilityManaCost"
+			{
+				"value"				"100 150 200"
+				"special_bonus_unique_viper_8"		"-50%"
+			}
+			"projectile_speed"		"1200"
+
+			"strike_aoe"							
+			{
+				"value"				"400"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Viper: Nose Dive
+	//=================================================================================================================
+	"viper_nose_dive"
+	{
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"17.0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"dive_speed"						
+			{
+				"value"			"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+		}
+	}
+}

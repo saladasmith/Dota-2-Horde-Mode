@@ -1,0 +1,254 @@
+"HeroAxe"
+{
+	//=================================================================================================================
+	// Ability: Axe Coat of Blood
+	//=================================================================================================================
+	"axe_horde_coat_of_blood"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50295"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_axe/axe_horde_coat_of_blood"
+		"AbilityTextureName"			"axe_coat_of_blood"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_INNATE_UI"
+		"MaxLevel"						"4"
+		"Innate"						"1"
+		"DependentOnAbility"			"axe_horde_culling_blade"
+
+		"AbilityValues"
+		{
+			"armor_per_kill"			"0.1 0.2 0.3 0.4"
+			"culling_blade_multiplier"	"3"
+			"max_stacks"				"80"
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Axe Berserker's Call
+	//=================================================================================================================
+	"axe_berserkers_call"
+	{
+		"HasShardUpgrade"               "0"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_armor"	
+			{
+				"value"							"16 19 22 25"
+				"special_bonus_unique_axe_7"	"+10"
+			}
+			"duration"				"2.3 2.8 3.3 3.8"
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Axe Battle Rage
+	//=================================================================================================================
+	"axe_horde_battle_rage"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50058"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_axe/axe_horde_battle_rage"
+		"AbilityTextureName"			"axe_horde_battle_rage"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_MAGICAL"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_NO"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"1"
+		
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+ 		"AbilityCastAnimation"			"ACT_DOTA_OVERRIDE_ABILITY_2"
+		"AbilityCastGestureSlot"		"DEFAULT"
+		"AbilityCastPoint"				"0.3 0.3 0.3 0.3"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"30 28 26 24"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"70 85 100 115"		
+		
+		// Cast Range
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"700 775 850 925"
+
+		"HasShardUpgrade"               "1"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"duration"					"20 30 40 50"
+			"heal_multiplier"
+			{
+				"value"							"6 8 10 12"
+				"special_bonus_unique_axe"		"+2"
+			}
+			"radius"					"700"
+			"speed_bonus"
+			{
+				"special_bonus_unique_axe_8"	"=10"
+			}
+			"purge"
+			{
+				"special_bonus_shard"			"1"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Axe: Counter Helix
+	//=================================================================================================================
+	"axe_horde_counter_helix"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50056"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_axe/axe_horde_counter_helix"
+		"AbilityTextureName"			"axe_counter_helix"
+
+		"FightRecapLevel"				"1"
+		"MaxLevel"						"4"
+		
+		// Ability General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityType"					"ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"IsBreakable"					"1"
+
+		"HasScepterUpgrade"				"1"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"
+			{
+				"value"					"0.3"
+				"special_bonus_scepter"	"-0.3"
+			}
+			"damage"
+			{
+				"value"							"100 120 140 160"
+				"special_bonus_unique_axe_4" 	"+30"
+			}
+			"radius"
+			{
+				"value"										"300"
+				"special_bonus_unique_axe_helix_radius"		"+300"
+				"affected_by_aoe_increase"					"1"
+			}
+			"trigger_attacks"			"7 6 5 4"
+			"str_damage"
+			{
+				"value"										"75"
+				"CalculateSpellDamageTooltip"				"0"
+			}
+			"shard_damage_reduction"
+			{
+				"special_bonus_scepter"		"+4"
+			}
+			"shard_max_stacks"
+			{
+				"special_bonus_scepter"		"+10"	
+			}
+			"shard_duration"
+			{
+				"special_bonus_scepter"		"+6.0"
+			}
+		}
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_3"
+	}
+
+	//=================================================================================================================
+	// Axe: Culling Blade
+	//=================================================================================================================
+	"axe_horde_culling_blade"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50185"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_axe/axe_horde_culling_blade"
+		"AbilityTextureName"			"axe_culling_blade"
+
+		"AbilityType"					"ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"		
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilityUnitTargetFlags"		"DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PURE"	
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"FightRecapLevel"				"2"
+
+		"AbilitySound"					"Hero_Axe.Culling_Blade_Success"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastPoint"				"0.0"
+
+		// Time		
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"22.0 20.0 18.0"
+
+		// Cost
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityManaCost"				"100 125 150"		
+		
+		// Cast Range
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"500 600 700"
+		
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"damage"					
+			{	
+				"value"							"250 350 450"
+				"special_bonus_unique_axe_5"	"+150"
+			}
+			"speed_bonus"				"20 25 30"
+			"armor_bonus"				"20 25 30"
+			"speed_duration"			
+			{
+				"value"														"6"
+				"special_bonus_unique_axe_culling_blade_speed_duration"		"+4"
+			}
+			"speed_aoe"					"900"
+			"charge_speed"				"1200"
+			"leap_distance"				"500 600 700"
+			"leap_radius"				"225 275 325"
+			"armor_per_kill"			"0.1 0.2 0.3 0.4"
+			"max_stacks"				"80"
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Axe Special Bonus (Counter Helix Radius)
+	//=================================================================================================================
+	"special_bonus_unique_axe_helix_radius"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50057"
+		"BaseClass"						"special_bonus_undefined"
+		"AbilityType"					"ABILITY_TYPE_ATTRIBUTES"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+	}
+}

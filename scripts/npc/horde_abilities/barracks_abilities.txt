@@ -1,0 +1,81 @@
+"Barracks"
+{
+
+    //=================================================================================================================
+    // Barracks: Global Defense Penalty
+    //=================================================================================================================
+    "barracks_defense_penalty"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                        "50040"
+        "BaseClass"					"ability_lua"
+        "ScriptFile"				"units/barracks/barracks_defense_penalty"
+        "AbilityTextureName"		"global_armor_debuff"
+
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"				"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"			"1"
+        "MaxLevel"					"1"
+    }
+
+    //=================================================================================================================
+    // Melee Barracks: Creep Spawn Numbers
+    //=================================================================================================================
+    "barracks_creep_number"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                        "50041"
+        "BaseClass"					"ability_lua"
+        "AbilityTextureName"		"creep_numbers"
+        "ScriptFile"				"units/barracks/barracks_creep_number"
+
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"				"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"			"1"
+        "MaxLevel"					"5"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "total_creeps" "7 8 9 10 11"
+            "creeps_per_wave" "5 6 7 8 9"
+        }
+
+    }
+
+    //=================================================================================================================
+    // Ranged Barracks: Creep Attributes
+    //=================================================================================================================
+    "barracks_creep_attributes"
+    {
+
+        // General
+        //-------------------------------------------------------------------------------------------------------------
+        "ID"                        "50042"
+        "BaseClass"					"ability_lua"
+        "AbilityTextureName"		"creep_enhancer"
+        "ScriptFile"				"units/barracks/barracks_creep_attributes"
+
+        "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType"				"ABILITY_TYPE_BASIC"
+        "FightRecapLevel"			"1"
+        "MaxLevel"					"10"
+
+        // Special
+        //-------------------------------------------------------------------------------------------------------------
+        "AbilityValues"
+        {
+            "bonus_damage" "10 20 30 40 50 60 70 80 90 100"
+            "bonus_attack_speed" "8 16 24 32 40 48 56 64 72 80"
+            "bonus_armor" "4 8 12 16 20 24 28 32 36 40"
+            "bonus_health" "100 200 300 400 500 600 700 800 900 1000"
+            "damage_block" "10 20 30 40 50 60 70 80 90 100"
+        }
+    }
+
+}

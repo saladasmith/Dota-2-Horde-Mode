@@ -1,0 +1,155 @@
+"HeroShadowFiend"
+{
+	//=================================================================================================================
+	// Ability: Nevermore Necromastery
+	//=================================================================================================================
+	"nevermore_necromastery"
+	{
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+        {
+			"necromastery_damage_per_soul"	
+			{
+				"value"					"1.35"
+				"hero_levelup"			"+0.2"
+
+				"CalculateSpellDamageTooltip"	"0"
+				//"special_bonus_unique_nevermore_1"			"+2"
+			}
+        }
+	}
+	//=================================================================================================================
+	// Ability: Nevermore Shadowraze #1
+	//=================================================================================================================
+	"nevermore_shadowraze1"
+	{
+		"AbilityManaCost"				"60"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"movement_speed_debuff"
+			{
+				"value"											"0 0 0 0"
+				"special_bonus_facet_nevermore_shadowmire"		"=3 =4 =5 =6"
+			}
+			"attack_speed_debuff"
+			{
+				"value"											"0 0 0 0"
+				"special_bonus_facet_nevermore_shadowmire"		"=3 =4 =5 =6"
+			}
+		}
+	}
+	//=================================================================================================================
+	// Ability: Nevermore Shadowraze #2
+	//=================================================================================================================
+	"nevermore_shadowraze2"
+	{
+		"AbilityManaCost"				"60"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"movement_speed_debuff"
+			{
+				"value"											"0 0 0 0"
+				"special_bonus_facet_nevermore_shadowmire"		"=3 =4 =5 =6"
+			}
+			"attack_speed_debuff"
+			{
+				"value"											"0 0 0 0"
+				"special_bonus_facet_nevermore_shadowmire"		"=3 =4 =5 =6"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Ability: Nevermore Shadowraze #3
+	//=================================================================================================================
+	"nevermore_shadowraze3"
+	{
+		"AbilityManaCost"				"60"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"movement_speed_debuff"
+			{
+				"value"											"0 0 0 0"
+				"special_bonus_facet_nevermore_shadowmire"		"=3 =4 =5 =6"
+			}
+			"attack_speed_debuff"
+			{
+				"value"											"0 0 0 0"
+				"special_bonus_facet_nevermore_shadowmire"		"=3 =4 =5 =6"
+			}
+		}
+	}
+
+	//=================================================================================================================
+	// Shadow Fiend: Presence of the Dark Lord
+	//=================================================================================================================
+	"nevermore_horde_dark_lord"
+	{
+		// General
+		//-------------------------------------------------------------------------------------------------------------
+		"ID"							"50289"
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"heroes/hero_shadow_fiend/nevermore_horde_dark_lord"
+		"AbilityTextureName"			"nevermore_dark_lord"
+
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_AURA"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"SpellImmunityType"				"SPELL_IMMUNITY_ENEMIES_YES"
+		"OnCastbar"						"0"
+
+		// Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"			"1200"
+		"AbilityCastAnimation"		"ACT_DOTA_CAST_ABILITY_5"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"presence_armor_reduction"
+			{
+				"value"									"-4 -5 -6 -7"
+				"special_bonus_unique_nevermore_3"		"-2"
+			}
+			"presence_radius"				
+			{
+				"value"			"1200"
+				"affected_by_aoe_increase"	"1"
+			}
+			//"bonus_armor_per_stack"			"0.2"
+			//"kill_buff_duration"			"20"
+		}
+	}
+
+
+	//=================================================================================================================
+	// Ability: Nevermore Requiem of Souls
+	//=================================================================================================================
+	"nevermore_requiem"
+	{
+		// Damage.
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityDamage"					"160 240 360"
+
+		// Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"AbilityCooldown"				
+			{
+				"value"						"100 80 60"
+				"special_bonus_scepter"		"-40"
+			}
+		}
+	}
+}
