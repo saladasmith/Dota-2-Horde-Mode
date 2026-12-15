@@ -16,7 +16,7 @@ function item_upgrade_tower_attribute:CastFilterResultTarget(hTarget)
 		return UF_FAIL_CUSTOM
 	elseif blessing == nil then
 		return UF_FAIL_CUSTOM
-	elseif blessing:GetLevel() > 9 then
+	elseif blessing:GetLevel() > 49 then
 		return UF_FAIL_CUSTOM
 	else
 		return UF_SUCCESS
@@ -32,7 +32,7 @@ function item_upgrade_tower_attribute:GetCustomCastErrorTarget(hTarget)
 		return message[2]
 	elseif blessing == nil then
 		return message[3]
-	elseif blessing:GetLevel() > 9 then
+	elseif blessing:GetLevel() > 49 then
 		return message[0]
 	end
 end

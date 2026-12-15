@@ -100,10 +100,6 @@
 		"ItemRequiresCharges" 		"1"
 		"ItemStackable" 			"1"
 
-		"ItemStockInitial"			"0"
-		"ItemStockMax"				"24"
-		"ItemStockTime"				"60.0"			  
-		"ItemInitialStockTime"		"180.0"
 
 
 		"AbilityCastRange"			"1200"

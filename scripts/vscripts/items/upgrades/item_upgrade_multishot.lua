@@ -16,7 +16,7 @@ function item_upgrade_multishot:CastFilterResultTarget(hTarget)
 		return UF_FAIL_CUSTOM
 	elseif blessing == nil then
 		return UF_FAIL_CUSTOM
-	elseif blessing:GetLevel() > 3 then
+	elseif blessing:GetLevel() > 4 then
 		return UF_FAIL_CUSTOM
 	else
 		return UF_SUCCESS
@@ -32,7 +32,7 @@ function item_upgrade_multishot:GetCustomCastErrorTarget(hTarget)
 		return message[2]
 	elseif blessing == nil then
 		return message[3]
-	elseif blessing:GetLevel() > 3 then
+	elseif blessing:GetLevel() > 4 then
 		return message[0]
 	end
 end

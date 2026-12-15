@@ -96,3 +96,5 @@ function Activate()
 end
 
 
+
+require("tower_buff") -- v7.1
