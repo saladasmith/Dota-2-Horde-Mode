@@ -36,14 +36,14 @@
         "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
         "AbilityType"				"ABILITY_TYPE_BASIC"
         "FightRecapLevel"			"1"
-        "MaxLevel"					"5"
+        "MaxLevel"					"7"
 
         // Special
         //-------------------------------------------------------------------------------------------------------------
         "AbilityValues"
         {
-            "total_creeps" "7 8 9 10 11"
-            "creeps_per_wave" "5 6 7 8 9"
+            "total_creeps" "7 8 9 10 11 12 13"
+            "creeps_per_wave" "5 6 7 8 9 10 11"
         }
 
     }
@@ -64,7 +64,7 @@
         "AbilityBehavior"			"DOTA_ABILITY_BEHAVIOR_PASSIVE"
         "AbilityType"				"ABILITY_TYPE_BASIC"
         "FightRecapLevel"			"1"
-        "MaxLevel"					"10"
+        "MaxLevel"					"20"
 
         // Special
         //-------------------------------------------------------------------------------------------------------------
@@ -78,4 +78,26 @@
         }
     }
 
+    "aura_chief_warrior"
+    {
+        "ID" "50043"
+        "BaseClass" "ability_lua"
+        "ScriptFile" "units/friendly_creeps/aura_chief_warrior"
+        "AbilityTextureName" "creep_enhancer"
+        "AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType" "ABILITY_TYPE_BASIC"
+        "MaxLevel" "1"
+        "AbilityValues" { "radius" "900" "hp_regen" "3" "armor" "7" }
+    }
+    "aura_mage_creep"
+    {
+        "ID" "50044"
+        "BaseClass" "ability_lua"
+        "ScriptFile" "units/friendly_creeps/aura_mage_creep"
+        "AbilityTextureName" "creep_enhancer"
+        "AbilityBehavior" "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+        "AbilityType" "ABILITY_TYPE_BASIC"
+        "MaxLevel" "1"
+        "AbilityValues" { "radius" "900" "mana_regen" "3" "magic_resist" "7" }
+    }
 }

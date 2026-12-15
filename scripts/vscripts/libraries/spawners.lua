@@ -312,6 +312,36 @@ function Spawner:SpawnFriend(keys)
             spawned_units = spawned_units + 1
         end
     end
+    -- [barracas v1] creep especial (20%)
+    if meleeLevel > 0 and RandomInt(1,100) <= 20 then
+        local hChief = CreateUnitByName(unit, point, true, nil, nil, DOTA_TEAM_GOODGUYS)
+        if hChief then
+            pcall(function()
+                hChief:SetModelScale(hChief:GetModelScale() * 1.5, 0)
+                local nm = math.floor(hChief:GetMaxHealth() * 3)
+                hChief:SetBaseMaxHealth(nm); hChief:SetMaxHealth(nm); hChief:SetHealth(nm)
+                hChief:SetBaseDamageMin(math.floor(hChief:GetBaseDamageMin()*2))
+                hChief:SetBaseDamageMax(math.floor(hChief:GetBaseDamageMax()*2))
+            end)
+            hChief:AddAbility("aura_chief_warrior")
+            local a = hChief:FindAbilityByName("aura_chief_warrior"); if a then a:SetLevel(1) end
+            hChief.targetWaypoint = waypointEntity
+            ExecuteOrderFromTable({UnitIndex=hChief:GetEntityIndex(), OrderType=DOTA_UNIT_ORDER_ATTACK_MOVE, Position=waypoint, Queue=true})
+        end
+    end
+    if rangedLevel > 0 and GameRules:GetDOTATime(false,false) > 420 and RandomInt(1,100) <= 20 then
+        local hMage = CreateUnitByName(unit, point, true, nil, nil, DOTA_TEAM_GOODGUYS)
+        if hMage then
+            pcall(function()
+                local nm = math.floor(hMage:GetMaxHealth() * 2)
+                hMage:SetBaseMaxHealth(nm); hMage:SetMaxHealth(nm); hMage:SetHealth(nm)
+            end)
+            hMage:AddAbility("aura_mage_creep")
+            local a = hMage:FindAbilityByName("aura_mage_creep"); if a then a:SetLevel(1) end
+            hMage.targetWaypoint = waypointEntity
+            ExecuteOrderFromTable({UnitIndex=hMage:GetEntityIndex(), OrderType=DOTA_UNIT_ORDER_ATTACK_MOVE, Position=waypoint, Queue=true})
+        end
+    end
     Spawner:CheckLycanFriends(keys)
 end
 
